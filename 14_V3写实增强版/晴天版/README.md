@@ -101,7 +101,7 @@ tar -xf blender-5.3.1-linux-x64.tar.xz
 
 # 4) 下载仓库
 git clone https://github.com/lalalasihao/fuyang-normal-university-west-lake-3d-assets.git
-cd fuyang-normal-university-west-lake-3d-assets/13_V3写实增强版/晴天版
+cd fuyang-normal-university-west-lake-3d-assets/14_V3写实增强版/晴天版
 sha256sum -c SHA256SUMS                               # 校验文件完整
 ```
 
@@ -110,7 +110,7 @@ sha256sum -c SHA256SUMS                               # 校验文件完整
 ### 4.2 渲染命令
 
 ```bash
-cd 13_V3写实增强版/晴天版
+cd 14_V3写实增强版/晴天版
 export BLENDER=~/apps/blender-5.3.1-linux-x64/blender
 
 # 先渲一帧测试（GPU 1，第 300 帧，输出到 render_output/test/）
@@ -188,7 +188,7 @@ render_output/
 BL=~/apps/blender-5.3.1-linux-x64/blender
 "$BL" -b --python-expr "import subprocess,sys; subprocess.check_call([sys.executable,'-m','ensurepip']); subprocess.check_call([sys.executable,'-m','pip','install','shapely','pillow'])"
 
-cd 13_V3写实增强版/公共资源/scripts
+cd 14_V3写实增强版/公共资源/scripts
 "$BL" -b --python xihu_v3.py -- ../../晴天版 --animate --blend-only \
     --blend-name 西湖校区3D模型_V3_晴天版.blend --track-dir ../../晴天版/动画轨迹
 ```
