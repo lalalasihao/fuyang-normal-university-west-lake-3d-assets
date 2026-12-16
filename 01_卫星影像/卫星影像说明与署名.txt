@@ -1,0 +1,11 @@
+影像来源：Esri World Imagery
+来源署名：Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community
+服务：https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer
+请求URL：https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=115.770%2C32.886%2C115.787%2C32.901&bboxSR=4326&imageSR=4326&size=2400%2C2400&format=jpg&f=image
+下载日期：2026-12-16
+原始输出：2400×2400 JPEG，WGS84（请求 bboxSR=4326、imageSR=4326）。
+请求框（经纬度）：115.770,32.886 至 115.787,32.901，地图服务可能为匹配显示比例调整实际边界；未取得准确 export extent，不能作为精确配准坐标。
+高德校区位置参考（地图坐标，非同一坐标系）：32.890879,115.783816
+链接：https://ditu.amap.com/place/B06160RD5C
+其余3张PNG来自同一原图裁剪，未进行超分、AI补全或图像生成，不能视为独立时相影像。
+像元精度、拍摄日期未核验；仅供校园模型的布局参照，请勿视为测绘级成果或直接商用。
