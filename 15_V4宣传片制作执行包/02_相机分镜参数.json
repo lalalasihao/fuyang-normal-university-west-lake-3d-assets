@@ -1,0 +1,1760 @@
+{
+  "version": "4.0-draft",
+  "fps": 30,
+  "resolution": [
+    3840,
+    2160
+  ],
+  "duration_seconds": 120,
+  "frame_count": 3600,
+  "coordinate_system": {
+    "source": "14_V3写实增强版/晴天版/动画轨迹/camera_path.json",
+    "axes": "+X east,+Y north,+Z up",
+    "units": "metres (V3 approximate; validate)",
+    "sensor_width_mm": 36,
+    "warning": "Draft waypoints; validate in actual scene and adjust clearances"
+  },
+  "phase_seconds": {
+    "sunny": 45,
+    "transition": 25,
+    "snowy": 50
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "phase": "晴天",
+      "start_s": 0,
+      "end_s": 6,
+      "duration_s": 6,
+      "start_frame": 1,
+      "end_frame": 180,
+      "position": "校园南侧高空·建立全景",
+      "motion": "高位无人机缓慢前推下降",
+      "lens_mm": 30,
+      "camera_waypoints_m": [
+        [
+          -92,
+          -745,
+          372
+        ],
+        [
+          -85,
+          -705,
+          350
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          10,
+          -10,
+          0
+        ],
+        [
+          10,
+          -10,
+          0
+        ]
+      ],
+      "subject": "校区完整轮廓与城市地平线；留出天空和道路；宏观开场",
+      "weather": "晴朗、低暖阳，远景空气透视；标题在画面稳定后出现",
+      "audio": "音乐轻起；环境风",
+      "campus_ref_ids": [
+        "map",
+        "sat",
+        "south2"
+      ],
+      "campus_reference_paths": [
+        "09_补充核对资料/西湖校区_官方校园平面图_学校官网.png",
+        "01_卫星影像/西湖校区_卫星影像_校园及周边_WGS84_2400px.jpg",
+        "02_航拍实景/西湖校区_南大门与教学楼群_高位正面宽幅航拍_招生网横幅_113.jpg"
+      ],
+      "media_ids": [
+        "V06",
+        "V07"
+      ],
+      "next_transition": "淡入0.5s；下一镜直接切",
+      "max_nominal_speed_m_s": 7.7
+    },
+    {
+      "id": "S02",
+      "phase": "晴天",
+      "start_s": 6,
+      "end_s": 10,
+      "duration_s": 4,
+      "start_frame": 181,
+      "end_frame": 300,
+      "position": "北门外清河西路一侧",
+      "motion": "航拍降低高度、缓慢推近",
+      "lens_mm": 24,
+      "camera_waypoints_m": [
+        [
+          81.51,
+          492.32,
+          48
+        ],
+        [
+          89.51,
+          444.32,
+          25
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          67.51,
+          322.32,
+          12
+        ],
+        [
+          65.51,
+          302.32,
+          14
+        ]
+      ],
+      "subject": "北门和景行楼同轴，正确识别南北校门",
+      "weather": "日照侧光，车辆与绿化稀疏自然",
+      "audio": "音乐进入节拍",
+      "campus_ref_ids": [
+        "gates",
+        "north",
+        "corrections",
+        "campusClip"
+      ],
+      "campus_reference_paths": [
+        "09_补充核对资料/西湖校区_南北校门实景对照_原素材拼图.jpg",
+        "02_航拍实景/西湖校区_景行楼及旧式入口广场_高位正面全景_2021媒体迎新_119.jpg",
+        "09_补充核对资料/校门与楼宇定位核对说明.md",
+        "06_全景与视频/西湖校区_南大门及周边道路航拍_官方你好大学宣传片开头节选_无音轨.mp4"
+      ],
+      "media_ids": [
+        "V06"
+      ],
+      "next_transition": "切至同方向细节",
+      "max_nominal_speed_m_s": 13.46
+    },
+    {
+      "id": "S03",
+      "phase": "晴天",
+      "start_s": 10,
+      "end_s": 13,
+      "duration_s": 3,
+      "start_frame": 301,
+      "end_frame": 390,
+      "position": "北门门柱与校名牌外侧",
+      "motion": "短距离横移，前景遮挡制造视差",
+      "lens_mm": 50,
+      "camera_waypoints_m": [
+        [
+          89.51,
+          396.32,
+          11
+        ],
+        [
+          84.51,
+          393.32,
+          10
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          67.51,
+          332.32,
+          10
+        ],
+        [
+          64.51,
+          332.32,
+          10
+        ]
+      ],
+      "subject": "校名字牌与挑檐实景造型；避免低精度文字进入画面",
+      "weather": "真实墙面粗糙度，阴影自然",
+      "audio": "轻微环境声",
+      "campus_ref_ids": [
+        "northDetail",
+        "northSign",
+        "gates"
+      ],
+      "campus_reference_paths": [
+        "03_建筑实景/西湖校区_旧式入口挑檐与门柱_斜侧仰视_2021媒体迎新_121.jpg",
+        "03_建筑实景/西湖校区_校门_门柱校名字牌与入口顶棚_斜侧近景_2023学校迎新_083.jpg",
+        "09_补充核对资料/西湖校区_南北校门实景对照_原素材拼图.jpg"
+      ],
+      "media_ids": [
+        "V07"
+      ],
+      "next_transition": "动作方向一致切",
+      "max_nominal_speed_m_s": 1.97
+    },
+    {
+      "id": "S04",
+      "phase": "晴天",
+      "start_s": 13,
+      "end_s": 17,
+      "duration_s": 4,
+      "start_frame": 391,
+      "end_frame": 510,
+      "position": "北门进入校园方向",
+      "motion": "低位稳定推入，轻抬镜头",
+      "lens_mm": 24,
+      "camera_waypoints_m": [
+        [
+          57.51,
+          354.32,
+          8
+        ],
+        [
+          56.51,
+          334.32,
+          8.5
+        ],
+        [
+          56.51,
+          315.32,
+          10.5
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          55.95,
+          235.7,
+          15
+        ],
+        [
+          54.95,
+          211.7,
+          20
+        ]
+      ],
+      "subject": "从入口看向景行楼；安全距离不足改走门外抬升路径",
+      "weather": "晴天长阴影，路面不塑料反光",
+      "audio": "风声轻，节拍推进",
+      "campus_ref_ids": [
+        "north",
+        "jing",
+        "gates"
+      ],
+      "campus_reference_paths": [
+        "02_航拍实景/西湖校区_景行楼及旧式入口广场_高位正面全景_2021媒体迎新_119.jpg",
+        "03_建筑实景/西湖校区_景行楼_教学主楼全幅正面与广场_2023学校迎新_078.jpg",
+        "09_补充核对资料/西湖校区_南北校门实景对照_原素材拼图.jpg"
+      ],
+      "media_ids": [
+        "V06"
+      ],
+      "next_transition": "建筑立面匹配切",
+      "max_nominal_speed_m_s": 9.78
+    },
+    {
+      "id": "S05",
+      "phase": "晴天",
+      "start_s": 17,
+      "end_s": 21,
+      "duration_s": 4,
+      "start_frame": 511,
+      "end_frame": 630,
+      "position": "景行楼西北至北侧广场",
+      "motion": "短弧横移抬升，揭示门式轮廓",
+      "lens_mm": 30,
+      "camera_waypoints_m": [
+        [
+          16.95,
+          301.7,
+          12
+        ],
+        [
+          35,
+          306,
+          24
+        ],
+        [
+          49.95,
+          309.7,
+          32
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          54.95,
+          223.7,
+          18
+        ],
+        [
+          54.95,
+          201.7,
+          16
+        ]
+      ],
+      "subject": "中央玻璃连廊、两侧翼楼、顶部构架与红电子屏（有图才复原）",
+      "weather": "玻璃反射、浅灰而非纯白墙、真实窗口",
+      "audio": "音乐第一小高潮",
+      "campus_ref_ids": [
+        "jing",
+        "jing2",
+        "north"
+      ],
+      "campus_reference_paths": [
+        "03_建筑实景/西湖校区_景行楼_教学主楼全幅正面与广场_2023学校迎新_078.jpg",
+        "03_建筑实景/西湖校区_景行楼_中央玻璃连廊与两侧立柱正面_2023学校迎新_080.jpg",
+        "02_航拍实景/西湖校区_景行楼及旧式入口广场_高位正面全景_2021媒体迎新_119.jpg"
+      ],
+      "media_ids": [
+        "V06"
+      ],
+      "next_transition": "切至校园轴线",
+      "max_nominal_speed_m_s": 9.86
+    },
+    {
+      "id": "S06",
+      "phase": "晴天",
+      "start_s": 21,
+      "end_s": 25,
+      "duration_s": 4,
+      "start_frame": 631,
+      "end_frame": 750,
+      "position": "景行楼南向中轴高位",
+      "motion": "缓慢直推、轻微升高",
+      "lens_mm": 28,
+      "camera_waypoints_m": [
+        [
+          23.85,
+          198,
+          28
+        ],
+        [
+          22.85,
+          153,
+          36
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          20.85,
+          48,
+          24
+        ],
+        [
+          20.85,
+          48,
+          30
+        ]
+      ],
+      "subject": "正行楼、连续路网和真实树列；建筑间距保留",
+      "weather": "树冠有变化、路面接缝真实",
+      "audio": "音乐延续",
+      "campus_ref_ids": [
+        "center",
+        "center2",
+        "map"
+      ],
+      "campus_reference_paths": [
+        "03_建筑实景/西湖校区_正行楼_中心道路与综合楼正面宽幅_招生网横幅_111.jpg",
+        "02_航拍实景/西湖校区_中心广场与正行楼方向_高位俯视全景_2023学校迎新_079.jpg",
+        "09_补充核对资料/西湖校区_官方校园平面图_学校官网.png"
+      ],
+      "media_ids": [
+        "V06",
+        "V07"
+      ],
+      "next_transition": "前景树形匹配切",
+      "max_nominal_speed_m_s": 11.43
+    },
+    {
+      "id": "S07",
+      "phase": "晴天",
+      "start_s": 25,
+      "end_s": 29,
+      "duration_s": 4,
+      "start_frame": 751,
+      "end_frame": 870,
+      "position": "图书馆广场方向",
+      "motion": "斜侧横移并略下降",
+      "lens_mm": 35,
+      "camera_waypoints_m": [
+        [
+          -35.744,
+          -160.935,
+          34
+        ],
+        [
+          -23,
+          -119,
+          24
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          3.6065,
+          -12.4211,
+          12
+        ],
+        [
+          3.6065,
+          -12.4211,
+          13
+        ]
+      ],
+      "subject": "逸夫图书馆台阶、日晷/水景以实景为准，勿虚构",
+      "weather": "玻璃/石材细节、风致水面微波",
+      "audio": "音乐舒展",
+      "campus_ref_ids": [
+        "library",
+        "library2",
+        "library3"
+      ],
+      "campus_reference_paths": [
+        "03_建筑实景/西湖校区_逸夫图书馆_北广场与台阶正面_2023安徽共青团_118.png",
+        "03_建筑实景/西湖校区_逸夫图书馆及日晷水景_正面轴线_2020媒体图文_117.jpg",
+        "02_航拍实景/西湖校区_逸夫图书馆及后方高层综合楼_高位斜视_学校教育基金会_116.png"
+      ],
+      "media_ids": [
+        "V07"
+      ],
+      "next_transition": "节拍切",
+      "max_nominal_speed_m_s": 11.24
+    },
+    {
+      "id": "S08",
+      "phase": "晴天",
+      "start_s": 29,
+      "end_s": 33,
+      "duration_s": 4,
+      "start_frame": 871,
+      "end_frame": 990,
+      "position": "西北蓝色田径场外侧高位",
+      "motion": "平移略下降，操场显露",
+      "lens_mm": 35,
+      "camera_waypoints_m": [
+        [
+          -230,
+          280,
+          90
+        ],
+        [
+          -212,
+          263,
+          84
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          -104.6,
+          203.2,
+          0
+        ],
+        [
+          -104.6,
+          203.2,
+          0
+        ]
+      ],
+      "subject": "蓝色跑道、看台、周边楼群，颜色对照现状素材",
+      "weather": "轨道纹理与跑道标线正确，不重复人群",
+      "audio": "轻节奏",
+      "campus_ref_ids": [
+        "track",
+        "sports",
+        "map",
+        "sat"
+      ],
+      "campus_reference_paths": [
+        "04_道路景观/西湖校区_田径场_改造后蓝色跑道与侧方楼宇_2025施工单位_161.png",
+        "03_建筑实景/西湖校区_校园操场与教学建筑楼群_横向宽幅全景_招生网横幅_110.jpg",
+        "09_补充核对资料/西湖校区_官方校园平面图_学校官网.png",
+        "01_卫星影像/西湖校区_卫星影像_校园及周边_WGS84_2400px.jpg"
+      ],
+      "media_ids": [
+        "V06"
+      ],
+      "next_transition": "短切",
+      "max_nominal_speed_m_s": 6.37
+    },
+    {
+      "id": "S09",
+      "phase": "晴天",
+      "start_s": 33,
+      "end_s": 37,
+      "duration_s": 4,
+      "start_frame": 991,
+      "end_frame": 1110,
+      "position": "西侧追梦桥外侧高位",
+      "motion": "斜俯横移，桥面与栏杆视差",
+      "lens_mm": 35,
+      "camera_waypoints_m": [
+        [
+          -375,
+          -45,
+          55
+        ],
+        [
+          -345,
+          -58,
+          50
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          -298,
+          -18,
+          10
+        ],
+        [
+          -298,
+          -18,
+          10
+        ]
+      ],
+      "subject": "追梦桥与道路/楼群关系；以平面和桥面实图校准",
+      "weather": "栏杆、顶棚、道路材质分别处理",
+      "audio": "音乐轻扬",
+      "campus_ref_ids": [
+        "bridge",
+        "bridge2",
+        "map",
+        "sat"
+      ],
+      "campus_reference_paths": [
+        "04_道路景观/西湖校区_追梦桥_桥面栏杆与两侧建筑_2024宣传部_016.jpg",
+        "04_道路景观/西湖校区_追梦桥_带顶棚步梯与栏杆_2024宣传部_017.jpg",
+        "09_补充核对资料/西湖校区_官方校园平面图_学校官网.png",
+        "01_卫星影像/西湖校区_卫星影像_校园及周边_WGS84_2400px.jpg"
+      ],
+      "media_ids": [
+        "V07"
+      ],
+      "next_transition": "短切",
+      "max_nominal_speed_m_s": 8.27
+    },
+    {
+      "id": "S10",
+      "phase": "晴天",
+      "start_s": 37,
+      "end_s": 41,
+      "duration_s": 4,
+      "start_frame": 1111,
+      "end_frame": 1230,
+      "position": "笃行楼西南侧·建筑群观察",
+      "motion": "外侧弧形侧移",
+      "lens_mm": 35,
+      "camera_waypoints_m": [
+        [
+          -404.32,
+          -380.29,
+          92
+        ],
+        [
+          -384,
+          -407,
+          88
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          -214.32,
+          -230.29,
+          8
+        ],
+        [
+          -209.32,
+          -225.29,
+          8
+        ]
+      ],
+      "subject": "笃行楼与组团空间；墙色/电子屏待实图核验；不做无依据特写",
+      "weather": "明暗层次真实，树冠非球体",
+      "audio": "节拍推进",
+      "campus_ref_ids": [
+        "map",
+        "corrections",
+        "dorm",
+        "gong"
+      ],
+      "campus_reference_paths": [
+        "09_补充核对资料/西湖校区_官方校园平面图_学校官网.png",
+        "09_补充核对资料/校门与楼宇定位核对说明.md",
+        "03_建筑实景/西湖校区_学生公寓楼群_斜侧面及入口广场_2008招生网_002.png",
+        "09_补充核对资料/西湖校区_躬行A-F楼组团_官方平面图局部放大.png"
+      ],
+      "media_ids": [
+        "V06"
+      ],
+      "next_transition": "短切",
+      "max_nominal_speed_m_s": 8.45
+    },
+    {
+      "id": "S11",
+      "phase": "晴天",
+      "start_s": 41,
+      "end_s": 45,
+      "duration_s": 4,
+      "start_frame": 1231,
+      "end_frame": 1350,
+      "position": "南门外西湖大道方向",
+      "motion": "斜侧缓降前推",
+      "lens_mm": 30,
+      "camera_waypoints_m": [
+        [
+          -126.14,
+          -473.49,
+          40
+        ],
+        [
+          -102.14,
+          -459.49,
+          28
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          -77.14,
+          -345.49,
+          6
+        ],
+        [
+          -77.14,
+          -347.49,
+          5
+        ]
+      ],
+      "subject": "南门现代造型和校内中轴；构图带天空",
+      "weather": "仍晴；末帧云量开始少量增加",
+      "audio": "音乐降一层",
+      "campus_ref_ids": [
+        "south",
+        "south2",
+        "gates"
+      ],
+      "campus_reference_paths": [
+        "02_航拍实景/西湖校区_南大门与校内中轴_高位航拍正面_2024宣传部_003.jpg",
+        "02_航拍实景/西湖校区_南大门与教学楼群_高位正面宽幅航拍_招生网横幅_113.jpg",
+        "09_补充核对资料/西湖校区_南北校门实景对照_原素材拼图.jpg"
+      ],
+      "media_ids": [
+        "V01",
+        "V06"
+      ],
+      "next_transition": "与12号为连续相机（无切）",
+      "max_nominal_speed_m_s": 7.57
+    },
+    {
+      "id": "S12",
+      "phase": "晴转雪",
+      "start_s": 45,
+      "end_s": 50,
+      "duration_s": 5,
+      "start_frame": 1351,
+      "end_frame": 1500,
+      "position": "南门外·延续11号机位",
+      "motion": "继续极慢前推；镜头内天气变化",
+      "lens_mm": 30,
+      "camera_waypoints_m": [
+        [
+          -102.14,
+          -459.49,
+          28
+        ],
+        [
+          -95,
+          -453,
+          24
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          -77.14,
+          -347.49,
+          5
+        ],
+        [
+          -77.14,
+          -347.49,
+          5
+        ]
+      ],
+      "subject": "南门建筑始终同位置，天空遮云与日影淡化",
+      "weather": "45–50秒云量上升、日照减弱、先无雪；禁止切换整场景",
+      "audio": "音乐柔化，风声微升",
+      "campus_ref_ids": [
+        "south",
+        "gates"
+      ],
+      "campus_reference_paths": [
+        "02_航拍实景/西湖校区_南大门与校内中轴_高位航拍正面_2024宣传部_003.jpg",
+        "09_补充核对资料/西湖校区_南北校门实景对照_原素材拼图.jpg"
+      ],
+      "media_ids": [
+        "V01",
+        "V05"
+      ],
+      "next_transition": "连续镜头，50秒才切",
+      "max_nominal_speed_m_s": 2.09
+    },
+    {
+      "id": "S13",
+      "phase": "晴转雪",
+      "start_s": 50,
+      "end_s": 55,
+      "duration_s": 5,
+      "start_frame": 1501,
+      "end_frame": 1650,
+      "position": "中轴上空·校舍轮廓与天空",
+      "motion": "轻仰/慢移，突出云层及屋顶",
+      "lens_mm": 35,
+      "camera_waypoints_m": [
+        [
+          23.85,
+          198,
+          28
+        ],
+        [
+          22.85,
+          180,
+          32
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          20.85,
+          48,
+          30
+        ],
+        [
+          20.85,
+          48,
+          45
+        ]
+      ],
+      "subject": "云层压低、校园仍清晰，不做灰蒙蒙末日",
+      "weather": "50–53阴云；53秒开始少量雪花；天空由 HDRI+体积云控制",
+      "audio": "音乐留白、微风",
+      "campus_ref_ids": [
+        "center2",
+        "jingSnow",
+        "centerSnow"
+      ],
+      "campus_reference_paths": [
+        "02_航拍实景/西湖校区_中心广场与正行楼方向_高位俯视全景_2023学校迎新_079.jpg",
+        "02_航拍实景/西湖校区_景行楼正面及校园中轴_高位雪景航拍_2025招生网_128.jpg",
+        "02_航拍实景/西湖校区_正行楼及后方楼群_中轴高位雪景航拍_2025招生网_137.jpg"
+      ],
+      "media_ids": [
+        "V01",
+        "V02",
+        "V05"
+      ],
+      "next_transition": "云影/天空切",
+      "max_nominal_speed_m_s": 3.69
+    },
+    {
+      "id": "S14",
+      "phase": "晴转雪",
+      "start_s": 55,
+      "end_s": 60,
+      "duration_s": 5,
+      "start_frame": 1651,
+      "end_frame": 1800,
+      "position": "图书馆广场近中景",
+      "motion": "低速度横移，观察落雪",
+      "lens_mm": 40,
+      "camera_waypoints_m": [
+        [
+          -17.337,
+          -100.156,
+          20
+        ],
+        [
+          -13,
+          -96,
+          20
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          3.6065,
+          -12.4211,
+          13
+        ],
+        [
+          3.6065,
+          -12.4211,
+          13
+        ]
+      ],
+      "subject": "近中远雪花大小与速度自然；积雪从水平面出现",
+      "weather": "55–60稀疏至中等雪，湿润道路，草/台阶先积雪",
+      "audio": "风声淡入，钢琴音渐暖",
+      "campus_ref_ids": [
+        "library",
+        "library2"
+      ],
+      "campus_reference_paths": [
+        "03_建筑实景/西湖校区_逸夫图书馆_北广场与台阶正面_2023安徽共青团_118.png",
+        "03_建筑实景/西湖校区_逸夫图书馆及日晷水景_正面轴线_2020媒体图文_117.jpg"
+      ],
+      "media_ids": [
+        "V02",
+        "V03",
+        "V04"
+      ],
+      "next_transition": "匹配白色元素切",
+      "max_nominal_speed_m_s": 1.2
+    },
+    {
+      "id": "S15",
+      "phase": "晴转雪",
+      "start_s": 60,
+      "end_s": 65,
+      "duration_s": 5,
+      "start_frame": 1801,
+      "end_frame": 1950,
+      "position": "景行楼北广场·铺装及绿化",
+      "motion": "安全中低位短横移，向下看地表",
+      "lens_mm": 50,
+      "camera_waypoints_m": [
+        [
+          16.95,
+          301.7,
+          8
+        ],
+        [
+          23,
+          298,
+          8
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          60,
+          274,
+          0
+        ],
+        [
+          57,
+          272,
+          0
+        ]
+      ],
+      "subject": "草沿、铺装边缘、灌木顶面渐白；有条件才留脚印",
+      "weather": "60–65积雪延时增长；车行道保持湿色与车辙，墙不变白",
+      "audio": "风声轻，音乐渐升",
+      "campus_ref_ids": [
+        "jing",
+        "north",
+        "center2"
+      ],
+      "campus_reference_paths": [
+        "03_建筑实景/西湖校区_景行楼_教学主楼全幅正面与广场_2023学校迎新_078.jpg",
+        "02_航拍实景/西湖校区_景行楼及旧式入口广场_高位正面全景_2021媒体迎新_119.jpg",
+        "02_航拍实景/西湖校区_中心广场与正行楼方向_高位俯视全景_2023学校迎新_079.jpg"
+      ],
+      "media_ids": [
+        "V02",
+        "V03",
+        "V04"
+      ],
+      "next_transition": "切至高位雪景",
+      "max_nominal_speed_m_s": 1.42
+    },
+    {
+      "id": "S16",
+      "phase": "晴转雪",
+      "start_s": 65,
+      "end_s": 70,
+      "duration_s": 5,
+      "start_frame": 1951,
+      "end_frame": 2100,
+      "position": "景行楼北侧中高位",
+      "motion": "轻微升高与环移，校园银白揭示",
+      "lens_mm": 30,
+      "camera_waypoints_m": [
+        [
+          49.95,
+          309.7,
+          32
+        ],
+        [
+          61,
+          309.7,
+          38
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          54.95,
+          223.7,
+          18
+        ],
+        [
+          54.95,
+          201.7,
+          16
+        ]
+      ],
+      "subject": "树冠/屋顶/地块均已逐步积雪，远处楼群可见",
+      "weather": "65–70中雪后逐渐减弱；积雪覆盖近终态",
+      "audio": "音乐抬升；风声下降",
+      "campus_ref_ids": [
+        "jingSnow",
+        "jingSnow2",
+        "centerSnow"
+      ],
+      "campus_reference_paths": [
+        "02_航拍实景/西湖校区_景行楼正面及校园中轴_高位雪景航拍_2025招生网_128.jpg",
+        "03_建筑实景/西湖校区_景行楼_街道对面正立面雨雪景_2025招生网_132.jpg",
+        "02_航拍实景/西湖校区_正行楼及后方楼群_中轴高位雪景航拍_2025招生网_137.jpg"
+      ],
+      "media_ids": [
+        "V02",
+        "V03",
+        "V04"
+      ],
+      "next_transition": "与17全景匹配切",
+      "max_nominal_speed_m_s": 2.51
+    },
+    {
+      "id": "S17",
+      "phase": "雪天",
+      "start_s": 70,
+      "end_s": 75,
+      "duration_s": 5,
+      "start_frame": 2101,
+      "end_frame": 2250,
+      "position": "校园南侧高空·晴雪呼应",
+      "motion": "高位同方向前推，复用01轨迹范围",
+      "lens_mm": 30,
+      "camera_waypoints_m": [
+        [
+          -92,
+          -745,
+          372
+        ],
+        [
+          -85,
+          -705,
+          350
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          10,
+          -10,
+          0
+        ],
+        [
+          10,
+          -10,
+          0
+        ]
+      ],
+      "subject": "同一地理轮廓的雪后全景，与开篇同角度",
+      "weather": "雪后阴天天空，能见度稍恢复；落雪变稀",
+      "audio": "音乐第二主题进入",
+      "campus_ref_ids": [
+        "map",
+        "sat",
+        "south2",
+        "jingSnow",
+        "centerSnow"
+      ],
+      "campus_reference_paths": [
+        "09_补充核对资料/西湖校区_官方校园平面图_学校官网.png",
+        "01_卫星影像/西湖校区_卫星影像_校园及周边_WGS84_2400px.jpg",
+        "02_航拍实景/西湖校区_南大门与教学楼群_高位正面宽幅航拍_招生网横幅_113.jpg",
+        "02_航拍实景/西湖校区_景行楼正面及校园中轴_高位雪景航拍_2025招生网_128.jpg",
+        "02_航拍实景/西湖校区_正行楼及后方楼群_中轴高位雪景航拍_2025招生网_137.jpg"
+      ],
+      "media_ids": [
+        "V03",
+        "V04",
+        "V06"
+      ],
+      "next_transition": "短切",
+      "max_nominal_speed_m_s": 9.24
+    },
+    {
+      "id": "S18",
+      "phase": "雪天",
+      "start_s": 75,
+      "end_s": 80,
+      "duration_s": 5,
+      "start_frame": 2251,
+      "end_frame": 2400,
+      "position": "北门外高位·雪后入口",
+      "motion": "同02机位方向慢推",
+      "lens_mm": 24,
+      "camera_waypoints_m": [
+        [
+          81.51,
+          492.32,
+          48
+        ],
+        [
+          89.51,
+          444.32,
+          25
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          67.51,
+          322.32,
+          12
+        ],
+        [
+          65.51,
+          302.32,
+          14
+        ]
+      ],
+      "subject": "入口顶面与地面积雪，校名字牌依然清晰",
+      "weather": "真实雪的接触阴影，地面非通体白",
+      "audio": "音乐舒缓",
+      "campus_ref_ids": [
+        "gates",
+        "north",
+        "jingSnow2"
+      ],
+      "campus_reference_paths": [
+        "09_补充核对资料/西湖校区_南北校门实景对照_原素材拼图.jpg",
+        "02_航拍实景/西湖校区_景行楼及旧式入口广场_高位正面全景_2021媒体迎新_119.jpg",
+        "03_建筑实景/西湖校区_景行楼_街道对面正立面雨雪景_2025招生网_132.jpg"
+      ],
+      "media_ids": [
+        "V03",
+        "V04",
+        "V06"
+      ],
+      "next_transition": "切至景行楼",
+      "max_nominal_speed_m_s": 10.76
+    },
+    {
+      "id": "S19",
+      "phase": "雪天",
+      "start_s": 80,
+      "end_s": 85,
+      "duration_s": 5,
+      "start_frame": 2401,
+      "end_frame": 2550,
+      "position": "景行楼北侧广场",
+      "motion": "同05短弧抬升，保持立面识别",
+      "lens_mm": 30,
+      "camera_waypoints_m": [
+        [
+          16.95,
+          301.7,
+          12
+        ],
+        [
+          35,
+          306,
+          24
+        ],
+        [
+          49.95,
+          309.7,
+          32
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          54.95,
+          223.7,
+          18
+        ],
+        [
+          54.95,
+          201.7,
+          16
+        ]
+      ],
+      "subject": "真实雪图中的景行楼白色地表与深色道路",
+      "weather": "玻璃不被雪整体覆盖，树枝有积雪而非白球",
+      "audio": "音乐舒缓",
+      "campus_ref_ids": [
+        "jingSnow",
+        "jingSnow2",
+        "jing",
+        "jing2"
+      ],
+      "campus_reference_paths": [
+        "02_航拍实景/西湖校区_景行楼正面及校园中轴_高位雪景航拍_2025招生网_128.jpg",
+        "03_建筑实景/西湖校区_景行楼_街道对面正立面雨雪景_2025招生网_132.jpg",
+        "03_建筑实景/西湖校区_景行楼_教学主楼全幅正面与广场_2023学校迎新_078.jpg",
+        "03_建筑实景/西湖校区_景行楼_中央玻璃连廊与两侧立柱正面_2023学校迎新_080.jpg"
+      ],
+      "media_ids": [
+        "V03",
+        "V04"
+      ],
+      "next_transition": "匹配切",
+      "max_nominal_speed_m_s": 7.89
+    },
+    {
+      "id": "S20",
+      "phase": "雪天",
+      "start_s": 85,
+      "end_s": 90,
+      "duration_s": 5,
+      "start_frame": 2551,
+      "end_frame": 2700,
+      "position": "正行楼及中心轴线",
+      "motion": "同06平推微升",
+      "lens_mm": 28,
+      "camera_waypoints_m": [
+        [
+          23.85,
+          198,
+          28
+        ],
+        [
+          22.85,
+          153,
+          36
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          20.85,
+          48,
+          24
+        ],
+        [
+          20.85,
+          48,
+          30
+        ]
+      ],
+      "subject": "雪景中轴，校园广场层次与实景雪图一致",
+      "weather": "保留步道/车道差异，雪边不规则",
+      "audio": "音乐扩展",
+      "campus_ref_ids": [
+        "centerSnow",
+        "center",
+        "center2"
+      ],
+      "campus_reference_paths": [
+        "02_航拍实景/西湖校区_正行楼及后方楼群_中轴高位雪景航拍_2025招生网_137.jpg",
+        "03_建筑实景/西湖校区_正行楼_中心道路与综合楼正面宽幅_招生网横幅_111.jpg",
+        "02_航拍实景/西湖校区_中心广场与正行楼方向_高位俯视全景_2023学校迎新_079.jpg"
+      ],
+      "media_ids": [
+        "V04",
+        "V06"
+      ],
+      "next_transition": "短切",
+      "max_nominal_speed_m_s": 9.14
+    },
+    {
+      "id": "S21",
+      "phase": "雪天",
+      "start_s": 90,
+      "end_s": 95,
+      "duration_s": 5,
+      "start_frame": 2701,
+      "end_frame": 2850,
+      "position": "逸夫图书馆与北广场",
+      "motion": "同07斜移，揭示前景雪面",
+      "lens_mm": 35,
+      "camera_waypoints_m": [
+        [
+          -35.744,
+          -160.935,
+          34
+        ],
+        [
+          -23,
+          -119,
+          24
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          3.6065,
+          -12.4211,
+          12
+        ],
+        [
+          3.6065,
+          -12.4211,
+          13
+        ]
+      ],
+      "subject": "图书馆墙体与台阶；冬季水面状态未证实，不默认结冰",
+      "weather": "积雪台阶但保留踏步结构；少量落雪",
+      "audio": "音乐舒展",
+      "campus_ref_ids": [
+        "library",
+        "library2",
+        "library3"
+      ],
+      "campus_reference_paths": [
+        "03_建筑实景/西湖校区_逸夫图书馆_北广场与台阶正面_2023安徽共青团_118.png",
+        "03_建筑实景/西湖校区_逸夫图书馆及日晷水景_正面轴线_2020媒体图文_117.jpg",
+        "02_航拍实景/西湖校区_逸夫图书馆及后方高层综合楼_高位斜视_学校教育基金会_116.png"
+      ],
+      "media_ids": [
+        "V03",
+        "V04",
+        "V07"
+      ],
+      "next_transition": "短切",
+      "max_nominal_speed_m_s": 8.99
+    },
+    {
+      "id": "S22",
+      "phase": "雪天",
+      "start_s": 95,
+      "end_s": 100,
+      "duration_s": 5,
+      "start_frame": 2851,
+      "end_frame": 3000,
+      "position": "笃行楼西南侧·雪后组团",
+      "motion": "同10外侧弧形侧移",
+      "lens_mm": 35,
+      "camera_waypoints_m": [
+        [
+          -404.32,
+          -380.29,
+          92
+        ],
+        [
+          -384,
+          -407,
+          88
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          -214.32,
+          -230.29,
+          8
+        ],
+        [
+          -209.32,
+          -225.29,
+          8
+        ]
+      ],
+      "subject": "建筑群，避免无照片依据的正面广告牌/新字",
+      "weather": "屋顶积雪、窗户仍清晰、道路湿雪",
+      "audio": "音乐继续",
+      "campus_ref_ids": [
+        "map",
+        "corrections",
+        "gong",
+        "dorm"
+      ],
+      "campus_reference_paths": [
+        "09_补充核对资料/西湖校区_官方校园平面图_学校官网.png",
+        "09_补充核对资料/校门与楼宇定位核对说明.md",
+        "09_补充核对资料/西湖校区_躬行A-F楼组团_官方平面图局部放大.png",
+        "03_建筑实景/西湖校区_学生公寓楼群_斜侧面及入口广场_2008招生网_002.png"
+      ],
+      "media_ids": [
+        "V04",
+        "V06"
+      ],
+      "next_transition": "短切",
+      "max_nominal_speed_m_s": 6.76
+    },
+    {
+      "id": "S23",
+      "phase": "雪天",
+      "start_s": 100,
+      "end_s": 105,
+      "duration_s": 5,
+      "start_frame": 3001,
+      "end_frame": 3150,
+      "position": "躬行楼组团南偏东上空",
+      "motion": "高位侧移，表现组团空间",
+      "lens_mm": 35,
+      "camera_waypoints_m": [
+        [
+          -41.98,
+          -272.54,
+          150
+        ],
+        [
+          -76.98,
+          -307.54,
+          145
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          -191.98,
+          -112.54,
+          0
+        ],
+        [
+          -196.98,
+          -102.54,
+          0
+        ]
+      ],
+      "subject": "躬行A-F楼的真实组团，不将旧编号断言为新编号",
+      "weather": "雪分层覆盖楼顶，地面有明确路网",
+      "audio": "音乐延续",
+      "campus_ref_ids": [
+        "gong",
+        "dorm",
+        "map",
+        "corrections"
+      ],
+      "campus_reference_paths": [
+        "09_补充核对资料/西湖校区_躬行A-F楼组团_官方平面图局部放大.png",
+        "03_建筑实景/西湖校区_学生公寓楼群_斜侧面及入口广场_2008招生网_002.png",
+        "09_补充核对资料/西湖校区_官方校园平面图_学校官网.png",
+        "09_补充核对资料/校门与楼宇定位核对说明.md"
+      ],
+      "media_ids": [
+        "V06"
+      ],
+      "next_transition": "短切",
+      "max_nominal_speed_m_s": 9.95
+    },
+    {
+      "id": "S24",
+      "phase": "雪天",
+      "start_s": 105,
+      "end_s": 110,
+      "duration_s": 5,
+      "start_frame": 3151,
+      "end_frame": 3300,
+      "position": "南操场及校园运动区高位",
+      "motion": "缓慢侧向平移，运动场全形",
+      "lens_mm": 35,
+      "camera_waypoints_m": [
+        [
+          155,
+          -400,
+          112
+        ],
+        [
+          125,
+          -385,
+          100
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          52.96,
+          -306.51,
+          0
+        ],
+        [
+          52.96,
+          -306.51,
+          0
+        ]
+      ],
+      "subject": "南操场低雪层、周边建筑；若无现状图则仅远景且校准卫星",
+      "weather": "跑道部分显露，雪覆盖遵实际季节形态",
+      "audio": "音乐渐起",
+      "campus_ref_ids": [
+        "map",
+        "sat",
+        "sports",
+        "track"
+      ],
+      "campus_reference_paths": [
+        "09_补充核对资料/西湖校区_官方校园平面图_学校官网.png",
+        "01_卫星影像/西湖校区_卫星影像_校园及周边_WGS84_2400px.jpg",
+        "03_建筑实景/西湖校区_校园操场与教学建筑楼群_横向宽幅全景_招生网横幅_110.jpg",
+        "04_道路景观/西湖校区_田径场_改造后蓝色跑道与侧方楼宇_2025施工单位_161.png"
+      ],
+      "media_ids": [
+        "V04",
+        "V06"
+      ],
+      "next_transition": "短切",
+      "max_nominal_speed_m_s": 7.12
+    },
+    {
+      "id": "S25",
+      "phase": "雪天",
+      "start_s": 110,
+      "end_s": 115,
+      "duration_s": 5,
+      "start_frame": 3301,
+      "end_frame": 3450,
+      "position": "南门外西湖大道方向·晴雪呼应",
+      "motion": "复用11机位，略慢下降",
+      "lens_mm": 30,
+      "camera_waypoints_m": [
+        [
+          -126.14,
+          -473.49,
+          40
+        ],
+        [
+          -102.14,
+          -459.49,
+          28
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          -77.14,
+          -345.49,
+          6
+        ],
+        [
+          -77.14,
+          -347.49,
+          5
+        ]
+      ],
+      "subject": "南门雪后稳定构图，回扣天气转折场景",
+      "weather": "雪后清透天空；柔和阴影、少量雪",
+      "audio": "音乐到达尾声",
+      "campus_ref_ids": [
+        "south",
+        "south2",
+        "gates"
+      ],
+      "campus_reference_paths": [
+        "02_航拍实景/西湖校区_南大门与校内中轴_高位航拍正面_2024宣传部_003.jpg",
+        "02_航拍实景/西湖校区_南大门与教学楼群_高位正面宽幅航拍_招生网横幅_113.jpg",
+        "09_补充核对资料/西湖校区_南北校门实景对照_原素材拼图.jpg"
+      ],
+      "media_ids": [
+        "V03",
+        "V04"
+      ],
+      "next_transition": "节拍切至终景",
+      "max_nominal_speed_m_s": 6.05
+    },
+    {
+      "id": "S26",
+      "phase": "雪天",
+      "start_s": 115,
+      "end_s": 120,
+      "duration_s": 5,
+      "start_frame": 3451,
+      "end_frame": 3600,
+      "position": "校园南侧远端高空·结束",
+      "motion": "稳健后拉升高，校区全貌定格",
+      "lens_mm": 30,
+      "camera_waypoints_m": [
+        [
+          -92,
+          -745,
+          372
+        ],
+        [
+          -122,
+          -810,
+          407
+        ]
+      ],
+      "target_waypoints_m": [
+        [
+          10,
+          -10,
+          0
+        ],
+        [
+          10,
+          -10,
+          0
+        ]
+      ],
+      "subject": "校园全貌留白；正式片名/校名与制作说明淡入，不冒充官方片",
+      "weather": "减少前景雪花，保持雪后覆盖",
+      "audio": "音乐淡出；片尾保留1秒安静",
+      "campus_ref_ids": [
+        "map",
+        "sat",
+        "south2",
+        "jingSnow",
+        "centerSnow"
+      ],
+      "campus_reference_paths": [
+        "09_补充核对资料/西湖校区_官方校园平面图_学校官网.png",
+        "01_卫星影像/西湖校区_卫星影像_校园及周边_WGS84_2400px.jpg",
+        "02_航拍实景/西湖校区_南大门与教学楼群_高位正面宽幅航拍_招生网横幅_113.jpg",
+        "02_航拍实景/西湖校区_景行楼正面及校园中轴_高位雪景航拍_2025招生网_128.jpg",
+        "02_航拍实景/西湖校区_正行楼及后方楼群_中轴高位雪景航拍_2025招生网_137.jpg"
+      ],
+      "media_ids": [
+        "V06"
+      ],
+      "next_transition": "118–120秒尾卡/淡出，保持总时长",
+      "max_nominal_speed_m_s": 15.94
+    }
+  ],
+  "weather": [
+    {
+      "seconds": 0,
+      "frame": 1,
+      "cloud": 0.1,
+      "overcast_mix": 0,
+      "sun_multiplier": 1,
+      "snow_intensity": 0,
+      "roof_cover": 0,
+      "grass_cover": 0,
+      "shrub_cover": 0,
+      "paving_cover": 0,
+      "road_cover": 0,
+      "road_wetness": 0.02,
+      "wind": 0.04,
+      "mist": 0.05
+    },
+    {
+      "seconds": 40,
+      "frame": 1201,
+      "cloud": 0.1,
+      "overcast_mix": 0,
+      "sun_multiplier": 1,
+      "snow_intensity": 0,
+      "roof_cover": 0,
+      "grass_cover": 0,
+      "shrub_cover": 0,
+      "paving_cover": 0,
+      "road_cover": 0,
+      "road_wetness": 0.02,
+      "wind": 0.04,
+      "mist": 0.05
+    },
+    {
+      "seconds": 45,
+      "frame": 1351,
+      "cloud": 0.18,
+      "overcast_mix": 0.08,
+      "sun_multiplier": 0.9,
+      "snow_intensity": 0,
+      "roof_cover": 0,
+      "grass_cover": 0,
+      "shrub_cover": 0,
+      "paving_cover": 0,
+      "road_cover": 0,
+      "road_wetness": 0.04,
+      "wind": 0.05,
+      "mist": 0.06
+    },
+    {
+      "seconds": 48,
+      "frame": 1441,
+      "cloud": 0.52,
+      "overcast_mix": 0.45,
+      "sun_multiplier": 0.5,
+      "snow_intensity": 0,
+      "roof_cover": 0,
+      "grass_cover": 0,
+      "shrub_cover": 0,
+      "paving_cover": 0,
+      "road_cover": 0,
+      "road_wetness": 0.1,
+      "wind": 0.08,
+      "mist": 0.1
+    },
+    {
+      "seconds": 50,
+      "frame": 1501,
+      "cloud": 0.75,
+      "overcast_mix": 0.82,
+      "sun_multiplier": 0.2,
+      "snow_intensity": 0,
+      "roof_cover": 0,
+      "grass_cover": 0,
+      "shrub_cover": 0,
+      "paving_cover": 0,
+      "road_cover": 0,
+      "road_wetness": 0.18,
+      "wind": 0.14,
+      "mist": 0.15
+    },
+    {
+      "seconds": 53,
+      "frame": 1591,
+      "cloud": 0.9,
+      "overcast_mix": 0.95,
+      "sun_multiplier": 0.1,
+      "snow_intensity": 0.08,
+      "roof_cover": 0,
+      "grass_cover": 0,
+      "shrub_cover": 0,
+      "paving_cover": 0,
+      "road_cover": 0,
+      "road_wetness": 0.3,
+      "wind": 0.18,
+      "mist": 0.18
+    },
+    {
+      "seconds": 55,
+      "frame": 1651,
+      "cloud": 0.92,
+      "overcast_mix": 1,
+      "sun_multiplier": 0.08,
+      "snow_intensity": 0.18,
+      "roof_cover": 0.02,
+      "grass_cover": 0.03,
+      "shrub_cover": 0.01,
+      "paving_cover": 0.01,
+      "road_cover": 0,
+      "road_wetness": 0.42,
+      "wind": 0.22,
+      "mist": 0.2
+    },
+    {
+      "seconds": 58,
+      "frame": 1741,
+      "cloud": 0.94,
+      "overcast_mix": 1,
+      "sun_multiplier": 0.06,
+      "snow_intensity": 0.4,
+      "roof_cover": 0.12,
+      "grass_cover": 0.18,
+      "shrub_cover": 0.08,
+      "paving_cover": 0.04,
+      "road_cover": 0.01,
+      "road_wetness": 0.52,
+      "wind": 0.26,
+      "mist": 0.27
+    },
+    {
+      "seconds": 60,
+      "frame": 1801,
+      "cloud": 0.95,
+      "overcast_mix": 1,
+      "sun_multiplier": 0.05,
+      "snow_intensity": 0.62,
+      "roof_cover": 0.28,
+      "grass_cover": 0.38,
+      "shrub_cover": 0.23,
+      "paving_cover": 0.12,
+      "road_cover": 0.03,
+      "road_wetness": 0.6,
+      "wind": 0.33,
+      "mist": 0.35
+    },
+    {
+      "seconds": 63,
+      "frame": 1891,
+      "cloud": 0.96,
+      "overcast_mix": 1,
+      "sun_multiplier": 0.05,
+      "snow_intensity": 0.75,
+      "roof_cover": 0.55,
+      "grass_cover": 0.65,
+      "shrub_cover": 0.42,
+      "paving_cover": 0.23,
+      "road_cover": 0.08,
+      "road_wetness": 0.64,
+      "wind": 0.42,
+      "mist": 0.42
+    },
+    {
+      "seconds": 65,
+      "frame": 1951,
+      "cloud": 0.96,
+      "overcast_mix": 1,
+      "sun_multiplier": 0.05,
+      "snow_intensity": 0.64,
+      "roof_cover": 0.75,
+      "grass_cover": 0.83,
+      "shrub_cover": 0.6,
+      "paving_cover": 0.4,
+      "road_cover": 0.13,
+      "road_wetness": 0.65,
+      "wind": 0.48,
+      "mist": 0.42
+    },
+    {
+      "seconds": 68,
+      "frame": 2041,
+      "cloud": 0.93,
+      "overcast_mix": 1,
+      "sun_multiplier": 0.08,
+      "snow_intensity": 0.4,
+      "roof_cover": 0.9,
+      "grass_cover": 0.94,
+      "shrub_cover": 0.76,
+      "paving_cover": 0.56,
+      "road_cover": 0.2,
+      "road_wetness": 0.59,
+      "wind": 0.4,
+      "mist": 0.3
+    },
+    {
+      "seconds": 70,
+      "frame": 2101,
+      "cloud": 0.88,
+      "overcast_mix": 1,
+      "sun_multiplier": 0.12,
+      "snow_intensity": 0.15,
+      "roof_cover": 0.94,
+      "grass_cover": 0.96,
+      "shrub_cover": 0.82,
+      "paving_cover": 0.64,
+      "road_cover": 0.23,
+      "road_wetness": 0.48,
+      "wind": 0.28,
+      "mist": 0.23
+    },
+    {
+      "seconds": 80,
+      "frame": 2401,
+      "cloud": 0.85,
+      "overcast_mix": 1,
+      "sun_multiplier": 0.14,
+      "snow_intensity": 0.11,
+      "roof_cover": 0.94,
+      "grass_cover": 0.96,
+      "shrub_cover": 0.82,
+      "paving_cover": 0.64,
+      "road_cover": 0.23,
+      "road_wetness": 0.46,
+      "wind": 0.24,
+      "mist": 0.18
+    },
+    {
+      "seconds": 100,
+      "frame": 3001,
+      "cloud": 0.8,
+      "overcast_mix": 1,
+      "sun_multiplier": 0.16,
+      "snow_intensity": 0.08,
+      "roof_cover": 0.94,
+      "grass_cover": 0.96,
+      "shrub_cover": 0.82,
+      "paving_cover": 0.64,
+      "road_cover": 0.23,
+      "road_wetness": 0.42,
+      "wind": 0.2,
+      "mist": 0.12
+    },
+    {
+      "seconds": 118,
+      "frame": 3541,
+      "cloud": 0.78,
+      "overcast_mix": 1,
+      "sun_multiplier": 0.17,
+      "snow_intensity": 0.03,
+      "roof_cover": 0.94,
+      "grass_cover": 0.96,
+      "shrub_cover": 0.82,
+      "paving_cover": 0.64,
+      "road_cover": 0.23,
+      "road_wetness": 0.4,
+      "wind": 0.15,
+      "mist": 0.1
+    },
+    {
+      "seconds": 120,
+      "frame": 3600,
+      "cloud": 0.78,
+      "overcast_mix": 1,
+      "sun_multiplier": 0.17,
+      "snow_intensity": 0,
+      "roof_cover": 0.94,
+      "grass_cover": 0.96,
+      "shrub_cover": 0.82,
+      "paving_cover": 0.64,
+      "road_cover": 0.23,
+      "road_wetness": 0.4,
+      "wind": 0.15,
+      "mist": 0.1
+    }
+  ]
+}
