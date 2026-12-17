@@ -1,0 +1,93 @@
+name: Collect verified animated campus people
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/collect-animated-campus-people.yml']
+  workflow_dispatch:
+permissions: {}
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            .github/scripts/animated-campus-export.ts
+          persist-credentials: false
+          path: task
+      - uses: actions/checkout@v4
+        with:
+          repository: TuriaArt/3d-gen-TU
+          ref: 3d78dcad462feeeb64db7fe667a7c34105a10a45
+          persist-credentials: false
+          path: generator
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Build CC0 character assets
+        working-directory: generator
+        run: |
+          npm ci --no-audit --no-fund
+          npm run setup-assets
+      - name: Export complete skinned characters
+        working-directory: generator
+        run: |
+          cp ../task/.github/scripts/animated-campus-export.ts scripts/animated-campus-export.ts
+          export OUTPUT_DIR="$RUNNER_TEMP/animated-models"
+          npx tsx scripts/animated-campus-export.ts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: makehuman-characters
+          path: ${{ runner.temp }}/animated-models/*.glb
+          if-no-files-found: warn
+  backups:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - name: Download original CC0 GLB conversions
+        shell: bash
+        run: |
+          mkdir models
+          base=https://huggingface.co/datasets/codepawl/quaternius-glb/resolve/main/engine
+          curl --fail --location --retry 2 --max-time 100 "$base/animatedmen__Male_Casual/animatedmen__Male_Casual.glb" -o models/B01_Male_Casual.glb
+          curl --fail --location --retry 2 --max-time 100 "$base/animatedwomen__Female_Casual/animatedwomen__Female_Casual.glb" -o models/B02_Female_Casual.glb
+          curl --fail --location --retry 2 --max-time 100 "$base/animatedwomen__Smooth_Female_Alternative/animatedwomen__Smooth_Female_Alternative.glb" -o models/B03_Female_Alternative_Smooth.glb
+          curl --fail --location --retry 2 --max-time 100 "$base/animatedwomen__Smooth_Female_Dress/animatedwomen__Smooth_Female_Dress.glb" -o models/B04_Female_Dress_Smooth.glb
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quaternius-characters
+          path: models/*.glb
+          if-no-files-found: warn
+  publish:
+    needs: [generate, backups]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            .github/scripts/verify-animated-campus.py
+            README.md
+            18_CC0动态人物模型
+      - uses: actions/download-artifact@v4
+        with:
+          path: incoming
+      - name: Verify actual binary skeletal animation
+        run: python .github/scripts/verify-animated-campus.py
+      - name: Publish verified files only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md "18_CC0动态人物模型"
+          git diff --cached --quiet && exit 0
+          git commit -m "Add validated rigged and walking campus characters"
+          git push origin HEAD:main
