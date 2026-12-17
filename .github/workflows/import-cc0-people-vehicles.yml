@@ -1,4 +1,4 @@
-name: Import CC0 people and vehicle GLB assets
+name: Import CC0 people and vehicle GLB assets (validated supplement)
 on:
   push:
     branches: [main]
