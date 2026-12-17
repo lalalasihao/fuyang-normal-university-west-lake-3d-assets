@@ -1,6 +1,24 @@
-# 写实渲染素材（CC0）
+# 西湖校区写实渲染素材（CC0）
 
-已下载真实建筑PBR材质贴图，来源 Poly Haven，CC0 1.0，允许公开再分发。完整离线素材包正在整理到此目录。
+来源：[Poly Haven](https://polyhaven.com/)，其素材采用 [CC0 1.0](https://polyhaven.com/license)，允许使用、修改和公开再分发。这里是通用材质和附属设施，并非校区现场测绘成果。
 
-- 许可：https://polyhaven.com/license
-- 各子目录保留原始素材 ID；BaseColor 为颜色，NormalGL 为法线，Roughness 为粗糙度，Height 为高度，请在 Blender 中正确绑定。
+本目录由已提交的建筑贴图和一次性导入任务组成。**实际上传数量以 `导入结果.json`、`素材来源和用途.csv` 与 `SHA256SUMS` 为准**。如果这些文件尚不存在，说明补传尚未完成。仓库中已有文件可以直接使用，不需要 Duet 访问外部网站。
+
+## 素材分类
+
+- `01_建筑墙面/`：5 套混凝土、石材、抹灰、外墙砖 PBR。
+- `02_道路广场/`：5 套铺装、沥青、塑胶跑道 PBR。
+- `03_绿化与树皮/`：5 套草地、树皮 PBR，以及 2 组真实枝叶/松针贴图（非完整树模型）。
+- `04_雪景/`：4 套新雪、足迹、车辙、积雪沥青 PBR。
+- `05_HDRI天空/`：2K 晴天散云、阴天纯天空 HDR。
+- `06_可导入3D资产/`：木长椅、路灯、草丛的完整 glTF + 网格和贴图。
+
+## Blender 使用
+
+BaseColor 使用 sRGB；NormalGL、Roughness、Height 使用 Non-Color，分别接 Normal Map、Principled BSDF Roughness、Bump/Displacement。根据实景校对 UV 比例、颜色、纹理方向和边缘几何。HDR 连接 World Environment Texture。glTF 须保留同级 bin 文件与 textures 子目录，一并导入。树叶与针叶仅为材质图像，用 Alpha 裁切叶片平面或配合现有树木生成器。请勿用通用资产编造地标细节。
+
+- 不覆盖已有晴天、雪天及 V3 工程；新建版本，保留相机轨迹、脚本和说明。
+- 先按实景改善几何，再改善材质和照明。
+- 用 `sha256sum -c SHA256SUMS` 验证素材；来源表记录原始下载网址和处理情况。
+
+杜绝使用未授权贴图。源码：`tools/import_polyhaven.py`，只用于从官方 CC0 来源补传，不是 Duet 运行场景的依赖。
