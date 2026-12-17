@@ -1,0 +1,32 @@
+name: Import CC0 people and vehicle GLB assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-cc0-people-vehicles.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: import-cc0-people-vehicles
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify GLB assets
+        run: python3 '17_CC0人物与车辆模型/tools/import_models.py'
+      - name: Commit verified binary assets only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- '17_CC0人物与车辆模型/'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add validated CC0 people and vehicles with textures and animation'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Validate full requested asset set
+        run: python3 -c 'import json; x=json.load(open("17_CC0人物与车辆模型/导入核验结果.json")); assert all(y["status"]=="verified" for y in x), [y["id"] for y in x if y["status"]!="verified"]'
