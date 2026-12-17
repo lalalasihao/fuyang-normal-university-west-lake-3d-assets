@@ -1,0 +1,296 @@
+﻿Blender材质,贴图集,13目录路径,用法/投影,说明
+ac_unit,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+ac_unit,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+apron#3456a6,track,13_写实渲染素材_CC0/02_道路广场/05_塑胶跑道_rubberized_track,planar,
+apron#3456a6,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+apron#3456a6,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+apron#9aa08f,track,13_写实渲染素材_CC0/02_道路广场/05_塑胶跑道_rubberized_track,planar,
+apron#9aa08f,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+apron#9aa08f,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+asphalt,asphalt,13_写实渲染素材_CC0/02_道路广场/03_清洁沥青_clean_asphalt,planar,
+asphalt,snow_asphalt,13_写实渲染素材_CC0/04_雪景/04_积雪沥青_asphalt_snow,planar,
+asphalt,snow_asphalt,13_写实渲染素材_CC0/04_雪景/04_积雪沥青_asphalt_snow,road,积雪层（类别 road，覆盖率由天气关键帧驱动）
+axis_paving,pavement,13_写实渲染素材_CC0/02_道路广场/01_灰色步道铺装_pavement_01,planar,
+axis_paving,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,planar,
+axis_paving,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+bench_iron,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+bench_iron,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+bench_wood,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+bench_wood,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+bike_2f7fd0,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+bike_2f7fd0,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+bike_5b8f4d,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+bike_5b8f4d,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+bike_black,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+bike_black,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+bike_e7c321,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+bike_e7c321,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+bike_f07d1a,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+bike_f07d1a,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+bridge_rubber,track,13_写实渲染素材_CC0/02_道路广场/05_塑胶跑道_rubberized_track,planar,
+bridge_rubber,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+bridge_rubber,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+canopy_alu,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+canopy_alu,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+canopy_cream,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+canopy_cream,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+canopy_top,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+canopy_top,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+canopy_top,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+canopy_translucent,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+canopy_translucent,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+car_paint,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+car_paint,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+car_trim,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+car_trim,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+car_tyre,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+car_tyre,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+carve,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+carve,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+coffer3,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+coffer3,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+coffer3,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+court_acrylic,track,13_写实渲染素材_CC0/02_道路广场/05_塑胶跑道_rubberized_track,planar,
+court_acrylic,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+court_acrylic,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+dark_metal,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+dark_metal,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_dorm,facadetile,13_写实渲染素材_CC0/01_建筑墙面/04_矩形外墙砖_rectangular_facade_tiles,box,
+fac_dorm,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_dorm,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_duxing,facadetile,13_写实渲染素材_CC0/01_建筑墙面/04_矩形外墙砖_rectangular_facade_tiles,box,
+fac_duxing,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_duxing,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_gatehouse,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+fac_gatehouse,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_gatehouse,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_generic,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+fac_generic,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_generic,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_guard,plaster,13_写实渲染素材_CC0/01_建筑墙面/03_白色抹灰_white_plaster_02,box,
+fac_guard,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_guard,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_gym,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+fac_gym,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_gym,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_jingxing,tilefacade,13_写实渲染素材_CC0/01_建筑墙面/02_浅灰石材拼缝_concrete_tile_facade,box,
+fac_jingxing,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_jingxing,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_library,tilefacade,13_写实渲染素材_CC0/01_建筑墙面/02_浅灰石材拼缝_concrete_tile_facade,box,
+fac_library,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_library,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_res_v3,facadetile,13_写实渲染素材_CC0/01_建筑墙面/04_矩形外墙砖_rectangular_facade_tiles,box,
+fac_res_v3,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_res_v3,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_shop_v3,plaster,13_写实渲染素材_CC0/01_建筑墙面/03_白色抹灰_white_plaster_02,box,
+fac_shop_v3,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_shop_v3,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_tower_v3,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+fac_tower_v3,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_tower_v3,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_village_v3,facadetile,13_写实渲染素材_CC0/01_建筑墙面/04_矩形外墙砖_rectangular_facade_tiles,box,
+fac_village_v3,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_village_v3,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_zhengxing,facadetile,13_写实渲染素材_CC0/01_建筑墙面/04_矩形外墙砖_rectangular_facade_tiles,box,
+fac_zhengxing,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_zhengxing,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_zx_pod,tilefacade,13_写实渲染素材_CC0/01_建筑墙面/02_浅灰石材拼缝_concrete_tile_facade,box,
+fac_zx_pod,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_zx_pod,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+fac_zx_wing,facadetile,13_写实渲染素材_CC0/01_建筑墙面/04_矩形外墙砖_rectangular_facade_tiles,box,
+fac_zx_wing,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+fac_zx_wing,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+gate_stripe,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+gate_stripe,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+gold,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+gold,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+granite,granite,13_写实渲染素材_CC0/01_建筑墙面/05_花岗岩石材_granite_tile_03,box,
+granite,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+granite,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+granite_dark,granite,13_写实渲染素材_CC0/01_建筑墙面/05_花岗岩石材_granite_tile_03,box,
+granite_dark,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+granite_dark,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+granite_gate,granite,13_写实渲染素材_CC0/01_建筑墙面/05_花岗岩石材_granite_tile_03,box,
+granite_gate,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+granite_gate,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+grass,grass,13_写实渲染素材_CC0/03_绿化与树皮/01_草地地表_grass_ground,planar,
+grass,withered,13_写实渲染素材_CC0/03_绿化与树皮/03_冬季枯草_withered_grass,planar,
+grass,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+grass,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,grass,积雪层（类别 grass，覆盖率由天气关键帧驱动）
+grass_medium_01,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+grass_medium_01,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,grass,积雪层（类别 grass，覆盖率由天气关键帧驱动）
+green_roof,leafygrass,13_写实渲染素材_CC0/03_绿化与树皮/02_落叶草地_leafy_grass,planar,
+green_roof,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+green_roof,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,grass,积雪层（类别 grass，覆盖率由天气关键帧驱动）
+grey_cladding,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+grey_cladding,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+hedge,leafygrass,13_写实渲染素材_CC0/03_绿化与树皮/02_落叶草地_leafy_grass,box,
+hedge,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+hedge,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,shrub,积雪层（类别 shrub，覆盖率由天气关键帧驱动）
+ink,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+ink,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+lamp_metal,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+lamp_metal,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+line_white,snow_asphalt,13_写实渲染素材_CC0/04_雪景/04_积雪沥青_asphalt_snow,planar,
+line_white,snow_asphalt,13_写实渲染素材_CC0/04_雪景/04_积雪沥青_asphalt_snow,road,积雪层（类别 road，覆盖率由天气关键帧驱动）
+marking_white,snow_asphalt,13_写实渲染素材_CC0/04_雪景/04_积雪沥青_asphalt_snow,planar,
+marking_white,snow_asphalt,13_写实渲染素材_CC0/04_雪景/04_积雪沥青_asphalt_snow,road,积雪层（类别 road，覆盖率由天气关键帧驱动）
+marking_yellow,snow_asphalt,13_写实渲染素材_CC0/04_雪景/04_积雪沥青_asphalt_snow,planar,
+marking_yellow,snow_asphalt,13_写实渲染素材_CC0/04_雪景/04_积雪沥青_asphalt_snow,road,积雪层（类别 road，覆盖率由天气关键帧驱动）
+marking_yellow_grid,snow_asphalt,13_写实渲染素材_CC0/04_雪景/04_积雪沥青_asphalt_snow,planar,
+marking_yellow_grid,snow_asphalt,13_写实渲染素材_CC0/04_雪景/04_积雪沥青_asphalt_snow,road,积雪层（类别 road，覆盖率由天气关键帧驱动）
+painted_wooden_bench,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+painted_wooden_bench,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+parapet,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+parapet,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+parapet,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+plaza,pavement,13_写实渲染素材_CC0/02_道路广场/01_灰色步道铺装_pavement_01,planar,
+plaza,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,planar,
+plaza,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+plaza_granite,granite,13_写实渲染素材_CC0/01_建筑墙面/05_花岗岩石材_granite_tile_03,planar,
+plaza_granite,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,planar,
+plaza_granite,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+plaza_ring,sandstone,13_写实渲染素材_CC0/02_道路广场/02_红褐色砂岩铺装_red_sandstone_pavement,planar,
+plaza_ring,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,planar,
+plaza_ring,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+plaza_ring_v3,sandstone,13_写实渲染素材_CC0/02_道路广场/02_红褐色砂岩铺装_red_sandstone_pavement,planar,
+plaza_ring_v3,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,planar,
+plaza_ring_v3,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+plaza_v3,granite,13_写实渲染素材_CC0/01_建筑墙面/05_花岗岩石材_granite_tile_03,planar,
+plaza_v3,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,planar,
+plaza_v3,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+police_blue,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+police_blue,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+pool_edge,granite,13_写实渲染素材_CC0/01_建筑墙面/05_花岗岩石材_granite_tile_03,box,
+pool_edge,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+pool_edge,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+pool_stone,granite,13_写实渲染素材_CC0/01_建筑墙面/05_花岗岩石材_granite_tile_03,box,
+pool_stone,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+pool_stone,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+roof,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,planar,
+roof,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+roof,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+roof_blue,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,planar,
+roof_blue,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+roof_blue,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+roof_box,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+roof_box,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+roof_box,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+roof_city,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,planar,
+roof_city,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+roof_city,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+roof_lt,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,planar,
+roof_lt,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+roof_lt,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+roof_sat,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,planar,
+roof_sat,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+roof_sat,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+roof_tin,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,planar,
+roof_tin,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+roof_tin,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+sat,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+sat,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,grass,积雪层（类别 grass，覆盖率由天气关键帧驱动）
+sat_far,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+sat_far,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,grass,积雪层（类别 grass，覆盖率由天气关键帧驱动）
+seat_blue,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+seat_blue,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+seat_white,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+seat_white,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+sidewalk,pavement,13_写实渲染素材_CC0/02_道路广场/01_灰色步道铺装_pavement_01,planar,
+sidewalk,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,planar,
+sidewalk,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+steel,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+steel,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+stone_lt,tilefacade,13_写实渲染素材_CC0/01_建筑墙面/02_浅灰石材拼缝_concrete_tile_facade,box,
+stone_lt,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+stone_lt,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+stone_w,tilefacade,13_写实渲染素材_CC0/01_建筑墙面/02_浅灰石材拼缝_concrete_tile_facade,box,
+stone_w,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+stone_w,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+street_lamp_01,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+street_lamp_01,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+stripe_dark,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+stripe_dark,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+tile_0,facadetile,13_写实渲染素材_CC0/01_建筑墙面/04_矩形外墙砖_rectangular_facade_tiles,box,
+tile_0,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+tile_0,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+tile_1,facadetile,13_写实渲染素材_CC0/01_建筑墙面/04_矩形外墙砖_rectangular_facade_tiles,box,
+tile_1,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+tile_1,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+tile_2,facadetile,13_写实渲染素材_CC0/01_建筑墙面/04_矩形外墙砖_rectangular_facade_tiles,box,
+tile_2,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+tile_2,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+tile_3,facadetile,13_写实渲染素材_CC0/01_建筑墙面/04_矩形外墙砖_rectangular_facade_tiles,box,
+tile_3,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+tile_3,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+tile_w,facadetile,13_写实渲染素材_CC0/01_建筑墙面/04_矩形外墙砖_rectangular_facade_tiles,box,
+tile_w,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+tile_w,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+track#3a63b8,track,13_写实渲染素材_CC0/02_道路广场/05_塑胶跑道_rubberized_track,planar,
+track#3a63b8,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+track#3a63b8,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+track#c4583f,track,13_写实渲染素材_CC0/02_道路广场/05_塑胶跑道_rubberized_track,planar,
+track#c4583f,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+track#c4583f,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,paving,积雪层（类别 paving，覆盖率由天气关键帧驱动）
+trim_55595c,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+trim_55595c,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+trim_55595c,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+trim_5f6468,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+trim_5f6468,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+trim_5f6468,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+trim_6f6a62,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+trim_6f6a62,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+trim_6f6a62,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+trim_7d5848,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+trim_7d5848,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+trim_7d5848,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+trim_7f7a72,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+trim_7f7a72,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+trim_7f7a72,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+trim_8d8f92,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+trim_8d8f92,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+trim_8d8f92,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+trim_8f5f4a,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+trim_8f5f4a,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+trim_8f5f4a,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+trim_9c7b5c,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+trim_9c7b5c,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+trim_9c7b5c,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+trim_a8775f,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+trim_a8775f,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+trim_a8775f,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+trim_a8875f,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+trim_a8875f,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+trim_a8875f,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+trim_b8b6b0,concrete,13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,box,
+trim_b8b6b0,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+trim_b8b6b0,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）
+turf0,grass,13_写实渲染素材_CC0/03_绿化与树皮/01_草地地表_grass_ground,planar,
+turf0,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+turf0,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,grass,积雪层（类别 grass，覆盖率由天气关键帧驱动）
+turf1,grass,13_写实渲染素材_CC0/03_绿化与树皮/01_草地地表_grass_ground,planar,
+turf1,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,planar,
+turf1,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,grass,积雪层（类别 grass，覆盖率由天气关键帧驱动）
+v3_bark_camphor,bark_camphor,13_写实渲染素材_CC0/03_绿化与树皮/04_香樟树皮_japanese_camphor_bark,uv,
+v3_bark_cedar,bark_camphor,13_写实渲染素材_CC0/03_绿化与树皮/04_香樟树皮_japanese_camphor_bark,uv,
+v3_bark_ginkgo,bark_maple,13_写实渲染素材_CC0/03_绿化与树皮/05_三角枫树皮_trident_maple_bark,uv,
+v3_bark_osmanthus,bark_camphor,13_写实渲染素材_CC0/03_绿化与树皮/04_香樟树皮_japanese_camphor_bark,uv,
+v3_bark_pine,bark_camphor,13_写实渲染素材_CC0/03_绿化与树皮/04_香樟树皮_japanese_camphor_bark,uv,
+v3_bark_plane,bark_maple,13_写实渲染素材_CC0/03_绿化与树皮/05_三角枫树皮_trident_maple_bark,uv,
+v3_bark_sequoia,bark_maple,13_写实渲染素材_CC0/03_绿化与树皮/05_三角枫树皮_trident_maple_bark,uv,
+v3_bark_willow,bark_maple,13_写实渲染素材_CC0/03_绿化与树皮/05_三角枫树皮_trident_maple_bark,uv,
+v3_leaf_camphor,v4_leaf_camphor.png,16_V4写实宣传片模型与测试/公共资源/textures/generated/v4_leaf_camphor.png,uv,由 13 目录 tree_small_02 / pine_tree_01 的真实叶片拼成的叶簇贴图
+v3_leaf_cedar,v4_leaf_cedar.png,16_V4写实宣传片模型与测试/公共资源/textures/generated/v4_leaf_cedar.png,uv,由 13 目录 tree_small_02 / pine_tree_01 的真实叶片拼成的叶簇贴图
+v3_leaf_ginkgo,v4_leaf_ginkgo.png,16_V4写实宣传片模型与测试/公共资源/textures/generated/v4_leaf_ginkgo.png,uv,由 13 目录 tree_small_02 / pine_tree_01 的真实叶片拼成的叶簇贴图
+v3_leaf_osmanthus,v4_leaf_osmanthus.png,16_V4写实宣传片模型与测试/公共资源/textures/generated/v4_leaf_osmanthus.png,uv,由 13 目录 tree_small_02 / pine_tree_01 的真实叶片拼成的叶簇贴图
+v3_leaf_pine,v4_leaf_pine.png,16_V4写实宣传片模型与测试/公共资源/textures/generated/v4_leaf_pine.png,uv,由 13 目录 tree_small_02 / pine_tree_01 的真实叶片拼成的叶簇贴图
+v3_leaf_plane,v4_leaf_plane.png,16_V4写实宣传片模型与测试/公共资源/textures/generated/v4_leaf_plane.png,uv,由 13 目录 tree_small_02 / pine_tree_01 的真实叶片拼成的叶簇贴图
+v3_leaf_sequoia,v4_leaf_sequoia.png,16_V4写实宣传片模型与测试/公共资源/textures/generated/v4_leaf_sequoia.png,uv,由 13 目录 tree_small_02 / pine_tree_01 的真实叶片拼成的叶簇贴图
+v3_leaf_shrub,v4_leaf_shrub.png,16_V4写实宣传片模型与测试/公共资源/textures/generated/v4_leaf_shrub.png,uv,由 13 目录 tree_small_02 / pine_tree_01 的真实叶片拼成的叶簇贴图
+v3_leaf_willow,v4_leaf_willow.png,16_V4写实宣传片模型与测试/公共资源/textures/generated/v4_leaf_willow.png,uv,由 13 目录 tree_small_02 / pine_tree_01 的真实叶片拼成的叶簇贴图
+v4_snow_rut,snow_rut,13_写实渲染素材_CC0/04_雪景/03_车辙泥雪_snow_05,planar,
+v4_snow_slush,snow_rut,13_写实渲染素材_CC0/04_雪景/03_车辙泥雪_snow_05,planar,
+v4_snow_trodden,snow_fresh,13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,planar,
+white_paint,plaster,13_写实渲染素材_CC0/01_建筑墙面/03_白色抹灰_white_plaster_02,box,
+white_paint,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,box,
+white_paint,snow_soft,13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,roof,积雪层（类别 roof，覆盖率由天气关键帧驱动）

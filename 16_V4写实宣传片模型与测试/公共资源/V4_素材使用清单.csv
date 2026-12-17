@@ -1,0 +1,32 @@
+﻿路径,类型,许可,V4 用途
+13_写实渲染素材_CC0/02_道路广场/03_清洁沥青_clean_asphalt,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,1 处材质使用
+13_写实渲染素材_CC0/03_绿化与树皮/04_香樟树皮_japanese_camphor_bark,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,4 处材质使用
+13_写实渲染素材_CC0/03_绿化与树皮/05_三角枫树皮_trident_maple_bark,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,4 处材质使用
+13_写实渲染素材_CC0/01_建筑墙面/01_浅灰混凝土_concrete_wall_008,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,25 处材质使用
+13_写实渲染素材_CC0/01_建筑墙面/04_矩形外墙砖_rectangular_facade_tiles,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,11 处材质使用
+13_写实渲染素材_CC0/01_建筑墙面/05_花岗岩石材_granite_tile_03,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,7 处材质使用
+13_写实渲染素材_CC0/03_绿化与树皮/01_草地地表_grass_ground,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,3 处材质使用
+13_写实渲染素材_CC0/03_绿化与树皮/06_阔叶枝叶素材_tree_small_02,枝叶贴图,CC0（Poly Haven）,提取真实叶片拼成 9 种树的叶簇贴图
+13_写实渲染素材_CC0/03_绿化与树皮/07_松树针叶素材_pine_tree_01,枝叶贴图,CC0（Poly Haven）,提取真实叶片拼成 9 种树的叶簇贴图
+13_写实渲染素材_CC0/03_绿化与树皮/02_落叶草地_leafy_grass,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,2 处材质使用
+13_写实渲染素材_CC0/02_道路广场/01_灰色步道铺装_pavement_01,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,3 处材质使用
+13_写实渲染素材_CC0/01_建筑墙面/03_白色抹灰_white_plaster_02,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,3 处材质使用
+13_写实渲染素材_CC0/02_道路广场/02_红褐色砂岩铺装_red_sandstone_pavement,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,2 处材质使用
+13_写实渲染素材_CC0/04_雪景/04_积雪沥青_asphalt_snow,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,10 处材质使用
+13_写实渲染素材_CC0/04_雪景/01_新雪与足迹_snow_01,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,15 处材质使用
+13_写实渲染素材_CC0/04_雪景/03_车辙泥雪_snow_05,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,2 处材质使用
+13_写实渲染素材_CC0/04_雪景/02_松软积雪_snow_02,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,182 处材质使用
+13_写实渲染素材_CC0/01_建筑墙面/02_浅灰石材拼缝_concrete_tile_facade,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,5 处材质使用
+13_写实渲染素材_CC0/02_道路广场/05_塑胶跑道_rubberized_track,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,6 处材质使用
+13_写实渲染素材_CC0/03_绿化与树皮/03_冬季枯草_withered_grass,PBR材质,CC0（Poly Haven / ambientCG，见 13 目录来源表）,1 处材质使用
+13_写实渲染素材_CC0/05_HDRI天空/01_晴天散云_kloofendal_38d_partly_cloudy_puresky_2k.hdr,HDRI,CC0（Poly Haven）,照明（晴天 / 阴天按天气混合）
+13_写实渲染素材_CC0/05_HDRI天空/02_雪天阴云_kloofendal_overcast_puresky_2k.hdr,HDRI,CC0（Poly Haven）,照明（晴天 / 阴天按天气混合）
+13_写实渲染素材_CC0/06_可导入3D资产/01_木质长椅_painted_wooden_bench,glTF模型,CC0（Poly Haven）,长椅 26 张（实例）
+13_写实渲染素材_CC0/06_可导入3D资产/02_路灯_street_lamp_01,glTF模型,CC0（Poly Haven）,路灯 348 盏（实例）
+13_写实渲染素材_CC0/06_可导入3D资产/03_草丛_grass_medium_01,glTF模型,CC0（Poly Haven）,草丛 4285 簇（几何节点实例）
+15_V4宣传片制作执行包/02_相机分镜参数.json,分镜参数,项目资料,26 镜相机（见 相机轨迹 目录的实际轨迹）
+15_V4宣传片制作执行包/03_天气与积雪关键帧.csv,天气关键帧,项目资料,全局天气状态（线性插值）
+15_V4宣传片制作执行包/06_音乐与环境声/A01_备用配乐_Wholesome.ogg,配乐,CC BY 4.0（Kevin MacLeod，需署名）,试听音轨
+15_V4宣传片制作执行包/06_音乐与环境声/A02_备用氛围声_风声.ogg,环境声,CC0,试听音轨，53 s 起
+14_V3写实增强版/公共资源/scripts/*.py,V3 建模脚本,本仓库,V4 共用几何（复制到 16/公共资源/scripts）
+14_V3写实增强版/公共资源/fonts/wqy-zenhei.ttc,字体,GPL + 字体例外（文泉驿）,校名牌、标注

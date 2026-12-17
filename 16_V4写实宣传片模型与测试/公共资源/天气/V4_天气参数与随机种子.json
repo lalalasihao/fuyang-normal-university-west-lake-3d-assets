@@ -1,0 +1,27 @@
+{
+  "说明": "三个 .blend 共用同一套几何、材质和天气节点。天气状态是场景自定义属性（w_*），材质和雪花节点通过 Attribute（View Layer）节点或驱动器逐帧读取。",
+  "关键帧来源": "15_V4宣传片制作执行包/03_天气与积雪关键帧.csv（原样复制为 V4_天气关键帧_实际使用.csv），按帧号线性插值",
+  "CSV列与场景属性": {"cloud": "w_cloud", "overcast_mix": "w_overcast", "sun_multiplier": "w_sun", "snow_intensity": "w_snow",
+    "roof_cover": "w_roof", "grass_cover": "w_grass", "shrub_cover": "w_shrub", "paving_cover": "w_paving",
+    "road_cover": "w_road", "road_wetness": "w_wet", "wind": "w_wind", "mist": "w_mist"},
+  "派生量": {"w_wind_int": "风速对时间积分（每秒一个关键帧），雪花水平漂移 = w_wind_int × 4 m"},
+  "三个版本的天气状态": {
+    "晴天": "固定为 CSV 第 1 帧（0 s）那一行",
+    "雪天": "固定为 CSV 第 2401 帧（80 s，雪后）那一行",
+    "连续晴转雪": "全部关键帧，线性插值；0–45 s 晴，45–70 s 转阴、降雪、积雪，70–120 s 雪后"
+  },
+  "灯光": {"太阳灯能量": "4.2 × w_sun", "太阳角直径": "随 w_cloud 变大（阴影变软）", "晴天HDRI": "13_写实渲染素材_CC0/05_HDRI天空/01_晴天散云_kloofendal_38d_partly_cloudy_puresky_2k.hdr，截断值 8，旋转使 HDRI 太阳方位与太阳灯一致（方位 150°）",
+    "阴天HDRI": "13_写实渲染素材_CC0/05_HDRI天空/02_雪天阴云_kloofendal_overcast_puresky_2k.hdr，强度 1.35，按 w_overcast 混合",
+    "相机看到的天空": "V3 程序天空与云（保证 4K 背景清晰），按 w_overcast 混向阴天 HDRI",
+    "曝光与色调": "曝光 −0.35，AgX，Medium High Contrast；全片固定，不做自动曝光"},
+  "随机种子": {
+    "雪花_近层": 7, "雪花_中层": 108, "雪花_远层": 209,
+    "雪花层参数": [{"层": "近", "包围盒半径_m": 18, "数量": 16000, "半径_m": [0.004, 0.009]},
+              {"层": "中", "包围盒半径_m": 80, "数量": 70000, "半径_m": [0.006, 0.012]},
+              {"层": "远", "包围盒半径_m": 260, "数量": 120000, "半径_m": [0.015, 0.028]}],
+    "glTF草丛散布": 17,
+    "Cycles渲染种子": 7, "Cycles种子随帧变化": false
+  },
+  "雪花": "几何节点生成的三维小球实例，跟随当前活动相机的包围盒，按世界坐标下落与漂移（不随镜头平移），数量随 w_snow 变化，w_snow=0 时为 0。没有用二维贴片或视频叠加，也没有晴天与雪天画面交叉淡化。",
+  "积雪": "按法线朝上程度（坡度）、世界坐标噪声和各类覆盖率（w_roof / w_grass / w_shrub / w_paving / w_road）混合 13 目录的雪 PBR 贴图；道路保持湿润并带车辙泥雪（snow_05、asphalt_snow）。"
+}

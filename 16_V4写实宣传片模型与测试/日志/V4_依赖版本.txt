@@ -1,0 +1,16 @@
+# V4 实际使用的软件版本（本机：云端容器，无 GPU）
+记录时间: 2026-12-17T03:00Z
+Blender (bpy 模块): 5.3.1
+bpy 构建哈希: 6dba84d904e6
+Python: 3.13.18
+numpy: 2.5.5
+Pillow: 13.0.0
+shapely: 2.2.0
+ffmpeg: ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+操作系统: Linux 6.18.44-fc-v2771
+CPU: 4 核  Intel(R) Xeon(R) Processor @ 2.30GHz
+内存: 15 GB
+GPU: 无（nvidia-smi: 未安装）
+
+## 服务器上待记录
+在服务器运行  bash 公共资源/scripts/render_server_v4.sh check > 日志/服务器环境.txt  ，会写入 nvidia-smi、驱动、CUDA、Blender 版本与 OptiX 设备列表。本机无法运行，没有伪造这些信息。

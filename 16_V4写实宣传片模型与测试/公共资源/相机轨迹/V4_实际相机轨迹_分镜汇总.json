@@ -1,0 +1,1571 @@
+{
+ "fps": 30,
+ "frames": 3600,
+ "seconds": 120,
+ "shots": [
+  {
+   "id": "S01",
+   "start_frame": 1,
+   "end_frame": 180,
+   "seconds": 6.0,
+   "lens_mm": 30,
+   "camera_waypoints_plan": [
+    [
+     -92,
+     -745,
+     372
+    ],
+    [
+     -85,
+     -705,
+     350
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     -92,
+     -745,
+     372
+    ],
+    [
+     -85,
+     -705,
+     350
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     10,
+     -10,
+     0
+    ],
+    [
+     10,
+     -10,
+     0
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     10,
+     -10,
+     0
+    ],
+    [
+     10,
+     -10,
+     0
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 7.74,
+   "mean_speed_m_s": 7.74,
+   "plan_max_nominal_speed_m_s": 7.7
+  },
+  {
+   "id": "S02",
+   "start_frame": 181,
+   "end_frame": 300,
+   "seconds": 4.0,
+   "lens_mm": 24,
+   "camera_waypoints_plan": [
+    [
+     81.51,
+     492.32,
+     48
+    ],
+    [
+     89.51,
+     444.32,
+     25
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     82.93,
+     483.78,
+     48
+    ],
+    [
+     88.09,
+     452.86,
+     25
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     67.51,
+     322.32,
+     12
+    ],
+    [
+     65.51,
+     302.32,
+     14
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     67.51,
+     322.32,
+     12
+    ],
+    [
+     65.51,
+     302.32,
+     14
+    ]
+   ],
+   "adjust_reason": "低空速度修正：原航点匀速约 13.6 m/s，超过分镜脚本低空 5–10 m/s；水平航点向中点收缩到 0.64 倍，时长、高度、注视点不变，现约 9.8 m/s",
+   "max_speed_m_s": 9.8,
+   "mean_speed_m_s": 9.8,
+   "plan_max_nominal_speed_m_s": 13.46
+  },
+  {
+   "id": "S03",
+   "start_frame": 301,
+   "end_frame": 390,
+   "seconds": 3.0,
+   "lens_mm": 50,
+   "camera_waypoints_plan": [
+    [
+     89.51,
+     396.32,
+     11
+    ],
+    [
+     84.51,
+     393.32,
+     10
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     89.51,
+     396.32,
+     11
+    ],
+    [
+     84.51,
+     393.32,
+     10
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     67.51,
+     332.32,
+     10
+    ],
+    [
+     64.51,
+     332.32,
+     10
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     67.51,
+     332.32,
+     10
+    ],
+    [
+     64.51,
+     332.32,
+     10
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 2.0,
+   "mean_speed_m_s": 1.99,
+   "plan_max_nominal_speed_m_s": 1.97
+  },
+  {
+   "id": "S04",
+   "start_frame": 391,
+   "end_frame": 510,
+   "seconds": 4.0,
+   "lens_mm": 24,
+   "camera_waypoints_plan": [
+    [
+     57.51,
+     354.32,
+     8
+    ],
+    [
+     56.51,
+     334.32,
+     8.5
+    ],
+    [
+     56.51,
+     315.32,
+     10.5
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     57.51,
+     354.32,
+     8
+    ],
+    [
+     56.51,
+     334.32,
+     8.5
+    ],
+    [
+     56.51,
+     315.32,
+     10.5
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     55.95,
+     235.7,
+     15
+    ],
+    [
+     54.95,
+     211.7,
+     20
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     55.95,
+     235.7,
+     15
+    ],
+    [
+     54.95,
+     211.7,
+     20
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 9.87,
+   "mean_speed_m_s": 9.87,
+   "plan_max_nominal_speed_m_s": 9.78
+  },
+  {
+   "id": "S05",
+   "start_frame": 511,
+   "end_frame": 630,
+   "seconds": 4.0,
+   "lens_mm": 30,
+   "camera_waypoints_plan": [
+    [
+     16.95,
+     301.7,
+     12
+    ],
+    [
+     35,
+     306,
+     24
+    ],
+    [
+     49.95,
+     309.7,
+     32
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     16.95,
+     301.7,
+     12
+    ],
+    [
+     35,
+     306,
+     24
+    ],
+    [
+     49.95,
+     309.7,
+     32
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     54.95,
+     223.7,
+     18
+    ],
+    [
+     54.95,
+     201.7,
+     16
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     54.95,
+     223.7,
+     18
+    ],
+    [
+     54.95,
+     201.7,
+     16
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 9.95,
+   "mean_speed_m_s": 9.95,
+   "plan_max_nominal_speed_m_s": 9.86
+  },
+  {
+   "id": "S06",
+   "start_frame": 631,
+   "end_frame": 750,
+   "seconds": 4.0,
+   "lens_mm": 28,
+   "camera_waypoints_plan": [
+    [
+     23.85,
+     198,
+     28
+    ],
+    [
+     22.85,
+     153,
+     36
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     23.77,
+     194.52,
+     28
+    ],
+    [
+     22.93,
+     156.48,
+     36
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     20.85,
+     48,
+     24
+    ],
+    [
+     20.85,
+     48,
+     30
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     20.85,
+     48,
+     24
+    ],
+    [
+     20.85,
+     48,
+     30
+    ]
+   ],
+   "adjust_reason": "低空速度修正：原航点匀速约 11.5 m/s，超过分镜脚本低空 5–10 m/s；水平航点向中点收缩到 0.85 倍，时长、高度、注视点不变，现约 9.8 m/s",
+   "max_speed_m_s": 9.8,
+   "mean_speed_m_s": 9.8,
+   "plan_max_nominal_speed_m_s": 11.43
+  },
+  {
+   "id": "S07",
+   "start_frame": 751,
+   "end_frame": 870,
+   "seconds": 4.0,
+   "lens_mm": 35,
+   "camera_waypoints_plan": [
+    [
+     -35.744,
+     -160.935,
+     34
+    ],
+    [
+     -23,
+     -119,
+     24
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     -34.83,
+     -157.94,
+     34
+    ],
+    [
+     -23.91,
+     -122.0,
+     24
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     3.6065,
+     -12.4211,
+     12
+    ],
+    [
+     3.6065,
+     -12.4211,
+     13
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     3.6065,
+     -12.4211,
+     12
+    ],
+    [
+     3.6065,
+     -12.4211,
+     13
+    ]
+   ],
+   "adjust_reason": "低空速度修正：原航点匀速约 11.3 m/s，超过分镜脚本低空 5–10 m/s；水平航点向中点收缩到 0.86 倍，时长、高度、注视点不变，现约 9.8 m/s",
+   "max_speed_m_s": 9.8,
+   "mean_speed_m_s": 9.8,
+   "plan_max_nominal_speed_m_s": 11.24
+  },
+  {
+   "id": "S08",
+   "start_frame": 871,
+   "end_frame": 990,
+   "seconds": 4.0,
+   "lens_mm": 35,
+   "camera_waypoints_plan": [
+    [
+     -230,
+     280,
+     90
+    ],
+    [
+     -212,
+     263,
+     84
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     -230,
+     280,
+     90
+    ],
+    [
+     -212,
+     263,
+     84
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     -104.6,
+     203.2,
+     0
+    ],
+    [
+     -104.6,
+     203.2,
+     0
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     -104.6,
+     203.2,
+     0
+    ],
+    [
+     -104.6,
+     203.2,
+     0
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 6.42,
+   "mean_speed_m_s": 6.42,
+   "plan_max_nominal_speed_m_s": 6.37
+  },
+  {
+   "id": "S09",
+   "start_frame": 991,
+   "end_frame": 1110,
+   "seconds": 4.0,
+   "lens_mm": 35,
+   "camera_waypoints_plan": [
+    [
+     -375,
+     -45,
+     55
+    ],
+    [
+     -345,
+     -58,
+     50
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     -375,
+     -45,
+     55
+    ],
+    [
+     -345,
+     -58,
+     50
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     -298,
+     -18,
+     10
+    ],
+    [
+     -298,
+     -18,
+     10
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     -298,
+     -18,
+     10
+    ],
+    [
+     -298,
+     -18,
+     10
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 8.34,
+   "mean_speed_m_s": 8.34,
+   "plan_max_nominal_speed_m_s": 8.27
+  },
+  {
+   "id": "S10",
+   "start_frame": 1111,
+   "end_frame": 1230,
+   "seconds": 4.0,
+   "lens_mm": 35,
+   "camera_waypoints_plan": [
+    [
+     -404.32,
+     -380.29,
+     92
+    ],
+    [
+     -384,
+     -407,
+     88
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     -404.32,
+     -380.29,
+     92
+    ],
+    [
+     -384,
+     -407,
+     88
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     -214.32,
+     -230.29,
+     8
+    ],
+    [
+     -209.32,
+     -225.29,
+     8
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     -214.32,
+     -230.29,
+     8
+    ],
+    [
+     -209.32,
+     -225.29,
+     8
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 8.52,
+   "mean_speed_m_s": 8.52,
+   "plan_max_nominal_speed_m_s": 8.45
+  },
+  {
+   "id": "S11",
+   "start_frame": 1231,
+   "end_frame": 1350,
+   "seconds": 4.0,
+   "lens_mm": 30,
+   "camera_waypoints_plan": [
+    [
+     -126.14,
+     -473.49,
+     40
+    ],
+    [
+     -102.14,
+     -459.49,
+     28
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     -126.14,
+     -473.49,
+     40
+    ],
+    [
+     -102.14,
+     -459.49,
+     28
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     -77.14,
+     -345.49,
+     6
+    ],
+    [
+     -77.14,
+     -347.49,
+     5
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     -77.14,
+     -345.49,
+     6
+    ],
+    [
+     -77.14,
+     -347.49,
+     5
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 9.08,
+   "mean_speed_m_s": 7.63,
+   "plan_max_nominal_speed_m_s": 7.57
+  },
+  {
+   "id": "S12",
+   "start_frame": 1351,
+   "end_frame": 1500,
+   "seconds": 5.0,
+   "lens_mm": 30,
+   "camera_waypoints_plan": [
+    [
+     -102.14,
+     -459.49,
+     28
+    ],
+    [
+     -95,
+     -453,
+     24
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     -102.14,
+     -459.49,
+     28
+    ],
+    [
+     -95,
+     -453,
+     24
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     -77.14,
+     -347.49,
+     5
+    ],
+    [
+     -77.14,
+     -347.49,
+     5
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     -77.14,
+     -347.49,
+     5
+    ],
+    [
+     -77.14,
+     -347.49,
+     5
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 3.25,
+   "mean_speed_m_s": 2.09,
+   "plan_max_nominal_speed_m_s": 2.09
+  },
+  {
+   "id": "S13",
+   "start_frame": 1501,
+   "end_frame": 1650,
+   "seconds": 5.0,
+   "lens_mm": 35,
+   "camera_waypoints_plan": [
+    [
+     23.85,
+     198,
+     28
+    ],
+    [
+     22.85,
+     180,
+     32
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     23.85,
+     198,
+     28
+    ],
+    [
+     22.85,
+     180,
+     32
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     20.85,
+     48,
+     30
+    ],
+    [
+     20.85,
+     48,
+     45
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     20.85,
+     48,
+     30
+    ],
+    [
+     20.85,
+     48,
+     45
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 3.72,
+   "mean_speed_m_s": 3.72,
+   "plan_max_nominal_speed_m_s": 3.69
+  },
+  {
+   "id": "S14",
+   "start_frame": 1651,
+   "end_frame": 1800,
+   "seconds": 5.0,
+   "lens_mm": 40,
+   "camera_waypoints_plan": [
+    [
+     -17.337,
+     -100.156,
+     20
+    ],
+    [
+     -13,
+     -96,
+     20
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     -17.337,
+     -100.156,
+     20
+    ],
+    [
+     -13,
+     -96,
+     20
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     3.6065,
+     -12.4211,
+     13
+    ],
+    [
+     3.6065,
+     -12.4211,
+     13
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     3.6065,
+     -12.4211,
+     13
+    ],
+    [
+     3.6065,
+     -12.4211,
+     13
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 1.21,
+   "mean_speed_m_s": 1.21,
+   "plan_max_nominal_speed_m_s": 1.2
+  },
+  {
+   "id": "S15",
+   "start_frame": 1801,
+   "end_frame": 1950,
+   "seconds": 5.0,
+   "lens_mm": 50,
+   "camera_waypoints_plan": [
+    [
+     16.95,
+     301.7,
+     8
+    ],
+    [
+     23,
+     298,
+     8
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     16.95,
+     301.7,
+     8
+    ],
+    [
+     23,
+     298,
+     8
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     60,
+     274,
+     0
+    ],
+    [
+     57,
+     272,
+     0
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     60,
+     274,
+     0
+    ],
+    [
+     57,
+     272,
+     0
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 1.43,
+   "mean_speed_m_s": 1.43,
+   "plan_max_nominal_speed_m_s": 1.42
+  },
+  {
+   "id": "S16",
+   "start_frame": 1951,
+   "end_frame": 2100,
+   "seconds": 5.0,
+   "lens_mm": 30,
+   "camera_waypoints_plan": [
+    [
+     49.95,
+     309.7,
+     32
+    ],
+    [
+     61,
+     309.7,
+     38
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     49.95,
+     309.7,
+     32
+    ],
+    [
+     61,
+     309.7,
+     38
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     54.95,
+     223.7,
+     18
+    ],
+    [
+     54.95,
+     201.7,
+     16
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     54.95,
+     223.7,
+     18
+    ],
+    [
+     54.95,
+     201.7,
+     16
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 2.53,
+   "mean_speed_m_s": 2.53,
+   "plan_max_nominal_speed_m_s": 2.51
+  },
+  {
+   "id": "S17",
+   "start_frame": 2101,
+   "end_frame": 2250,
+   "seconds": 5.0,
+   "lens_mm": 30,
+   "camera_waypoints_plan": [
+    [
+     -92,
+     -745,
+     372
+    ],
+    [
+     -85,
+     -705,
+     350
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     -92,
+     -745,
+     372
+    ],
+    [
+     -85,
+     -705,
+     350
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     10,
+     -10,
+     0
+    ],
+    [
+     10,
+     -10,
+     0
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     10,
+     -10,
+     0
+    ],
+    [
+     10,
+     -10,
+     0
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 9.3,
+   "mean_speed_m_s": 9.3,
+   "plan_max_nominal_speed_m_s": 9.24
+  },
+  {
+   "id": "S18",
+   "start_frame": 2251,
+   "end_frame": 2400,
+   "seconds": 5.0,
+   "lens_mm": 24,
+   "camera_waypoints_plan": [
+    [
+     81.51,
+     492.32,
+     48
+    ],
+    [
+     89.51,
+     444.32,
+     25
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     81.98,
+     489.48,
+     48
+    ],
+    [
+     89.04,
+     447.16,
+     25
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     67.51,
+     322.32,
+     12
+    ],
+    [
+     65.51,
+     302.32,
+     14
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     67.51,
+     322.32,
+     12
+    ],
+    [
+     65.51,
+     302.32,
+     14
+    ]
+   ],
+   "adjust_reason": "低空速度修正：原航点匀速约 10.8 m/s，超过分镜脚本低空 5–10 m/s；水平航点向中点收缩到 0.88 倍，时长、高度、注视点不变，现约 9.8 m/s",
+   "max_speed_m_s": 9.8,
+   "mean_speed_m_s": 9.8,
+   "plan_max_nominal_speed_m_s": 10.76
+  },
+  {
+   "id": "S19",
+   "start_frame": 2401,
+   "end_frame": 2550,
+   "seconds": 5.0,
+   "lens_mm": 30,
+   "camera_waypoints_plan": [
+    [
+     16.95,
+     301.7,
+     12
+    ],
+    [
+     35,
+     306,
+     24
+    ],
+    [
+     49.95,
+     309.7,
+     32
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     16.95,
+     301.7,
+     12
+    ],
+    [
+     35,
+     306,
+     24
+    ],
+    [
+     49.95,
+     309.7,
+     32
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     54.95,
+     223.7,
+     18
+    ],
+    [
+     54.95,
+     201.7,
+     16
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     54.95,
+     223.7,
+     18
+    ],
+    [
+     54.95,
+     201.7,
+     16
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 7.95,
+   "mean_speed_m_s": 7.94,
+   "plan_max_nominal_speed_m_s": 7.89
+  },
+  {
+   "id": "S20",
+   "start_frame": 2551,
+   "end_frame": 2700,
+   "seconds": 5.0,
+   "lens_mm": 28,
+   "camera_waypoints_plan": [
+    [
+     23.85,
+     198,
+     28
+    ],
+    [
+     22.85,
+     153,
+     36
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     23.85,
+     198,
+     28
+    ],
+    [
+     22.85,
+     153,
+     36
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     20.85,
+     48,
+     24
+    ],
+    [
+     20.85,
+     48,
+     30
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     20.85,
+     48,
+     24
+    ],
+    [
+     20.85,
+     48,
+     30
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 9.21,
+   "mean_speed_m_s": 9.2,
+   "plan_max_nominal_speed_m_s": 9.14
+  },
+  {
+   "id": "S21",
+   "start_frame": 2701,
+   "end_frame": 2850,
+   "seconds": 5.0,
+   "lens_mm": 35,
+   "camera_waypoints_plan": [
+    [
+     -35.744,
+     -160.935,
+     34
+    ],
+    [
+     -23,
+     -119,
+     24
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     -35.744,
+     -160.935,
+     34
+    ],
+    [
+     -23,
+     -119,
+     24
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     3.6065,
+     -12.4211,
+     12
+    ],
+    [
+     3.6065,
+     -12.4211,
+     13
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     3.6065,
+     -12.4211,
+     12
+    ],
+    [
+     3.6065,
+     -12.4211,
+     13
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 9.05,
+   "mean_speed_m_s": 9.05,
+   "plan_max_nominal_speed_m_s": 8.99
+  },
+  {
+   "id": "S22",
+   "start_frame": 2851,
+   "end_frame": 3000,
+   "seconds": 5.0,
+   "lens_mm": 35,
+   "camera_waypoints_plan": [
+    [
+     -404.32,
+     -380.29,
+     92
+    ],
+    [
+     -384,
+     -407,
+     88
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     -404.32,
+     -380.29,
+     92
+    ],
+    [
+     -384,
+     -407,
+     88
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     -214.32,
+     -230.29,
+     8
+    ],
+    [
+     -209.32,
+     -225.29,
+     8
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     -214.32,
+     -230.29,
+     8
+    ],
+    [
+     -209.32,
+     -225.29,
+     8
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 6.81,
+   "mean_speed_m_s": 6.81,
+   "plan_max_nominal_speed_m_s": 6.76
+  },
+  {
+   "id": "S23",
+   "start_frame": 3001,
+   "end_frame": 3150,
+   "seconds": 5.0,
+   "lens_mm": 35,
+   "camera_waypoints_plan": [
+    [
+     -41.98,
+     -272.54,
+     150
+    ],
+    [
+     -76.98,
+     -307.54,
+     145
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     -41.98,
+     -272.54,
+     150
+    ],
+    [
+     -76.98,
+     -307.54,
+     145
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     -191.98,
+     -112.54,
+     0
+    ],
+    [
+     -196.98,
+     -102.54,
+     0
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     -191.98,
+     -112.54,
+     0
+    ],
+    [
+     -196.98,
+     -102.54,
+     0
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 10.02,
+   "mean_speed_m_s": 10.02,
+   "plan_max_nominal_speed_m_s": 9.95
+  },
+  {
+   "id": "S24",
+   "start_frame": 3151,
+   "end_frame": 3300,
+   "seconds": 5.0,
+   "lens_mm": 35,
+   "camera_waypoints_plan": [
+    [
+     155,
+     -400,
+     112
+    ],
+    [
+     125,
+     -385,
+     100
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     155,
+     -400,
+     112
+    ],
+    [
+     125,
+     -385,
+     100
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     52.96,
+     -306.51,
+     0
+    ],
+    [
+     52.96,
+     -306.51,
+     0
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     52.96,
+     -306.51,
+     0
+    ],
+    [
+     52.96,
+     -306.51,
+     0
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 7.17,
+   "mean_speed_m_s": 7.17,
+   "plan_max_nominal_speed_m_s": 7.12
+  },
+  {
+   "id": "S25",
+   "start_frame": 3301,
+   "end_frame": 3450,
+   "seconds": 5.0,
+   "lens_mm": 30,
+   "camera_waypoints_plan": [
+    [
+     -126.14,
+     -473.49,
+     40
+    ],
+    [
+     -102.14,
+     -459.49,
+     28
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     -126.14,
+     -473.49,
+     40
+    ],
+    [
+     -102.14,
+     -459.49,
+     28
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     -77.14,
+     -345.49,
+     6
+    ],
+    [
+     -77.14,
+     -347.49,
+     5
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     -77.14,
+     -345.49,
+     6
+    ],
+    [
+     -77.14,
+     -347.49,
+     5
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 6.09,
+   "mean_speed_m_s": 6.09,
+   "plan_max_nominal_speed_m_s": 6.05
+  },
+  {
+   "id": "S26",
+   "start_frame": 3451,
+   "end_frame": 3600,
+   "seconds": 5.0,
+   "lens_mm": 30,
+   "camera_waypoints_plan": [
+    [
+     -92,
+     -745,
+     372
+    ],
+    [
+     -122,
+     -810,
+     407
+    ]
+   ],
+   "camera_waypoints_used": [
+    [
+     -92,
+     -745,
+     372
+    ],
+    [
+     -122,
+     -810,
+     407
+    ]
+   ],
+   "target_waypoints_plan": [
+    [
+     10,
+     -10,
+     0
+    ],
+    [
+     10,
+     -10,
+     0
+    ]
+   ],
+   "target_waypoints_used": [
+    [
+     10,
+     -10,
+     0
+    ],
+    [
+     10,
+     -10,
+     0
+    ]
+   ],
+   "adjust_reason": "",
+   "max_speed_m_s": 16.05,
+   "mean_speed_m_s": 16.04,
+   "plan_max_nominal_speed_m_s": 15.94
+  }
+ ]
+}

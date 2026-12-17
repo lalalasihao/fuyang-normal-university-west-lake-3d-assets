@@ -1,0 +1,50 @@
+city v3 buildings: 2488
+trees and shrubs: 4194 of which LOD: 210
+lamps: 348
+cars moving 278 parked 122
+people 368
+bikes 144
+benches 26
+mats_v3: building 56 ground 13
+built in 24s
+pbr_v4: {'facade': 15, 'ground': 12, 'mod': 40, 'grass': 1, 'bark': 8, 'leaf': 9}
+04:22:23 | INFO: Data are loaded, start creating Blender stuff
+04:22:23 | INFO: Blender create Mesh node bench.002
+04:22:24 | INFO: glTF import finished in 1.21s
+04:22:26 | INFO: Data are loaded, start creating Blender stuff
+04:22:26 | INFO: Blender create Mesh node street_lamp_01_post_mesh
+04:22:26 | INFO: glTF import finished in 0.83s
+04:22:35 | INFO: Data are loaded, start creating Blender stuff
+04:22:35 | INFO: Blender create Mesh node Plane.037
+04:22:35 | INFO: Blender create Mesh node Plane.038
+04:22:35 | INFO: Blender create Mesh node Plane.039
+04:22:35 | INFO: Blender create Mesh node Plane.042
+04:22:35 | INFO: Blender create Mesh node Plane.043
+04:22:35 | INFO: Blender create Mesh node Plane.045
+04:22:35 | INFO: Blender create Mesh node Plane.047
+04:22:35 | INFO: Blender create Mesh node Plane.048
+04:22:35 | INFO: Blender create Mesh node Plane.050
+04:22:35 | INFO: Blender create Mesh node Plane.051
+04:22:35 | INFO: Blender create Mesh node Plane.053
+04:22:35 | INFO: Blender create Mesh node Plane.054
+04:22:35 | INFO: Blender create Mesh node Plane.055
+04:22:35 | INFO: Blender create Mesh node Plane.056
+04:22:35 | INFO: Blender create Mesh node Plane.057
+04:22:35 | INFO: Blender create Mesh node Plane.058
+04:22:35 | INFO: Blender create Mesh node Plane.059
+04:22:36 | INFO: glTF import finished in 1.11s
+assets_v4: {'benches': 26, 'lamps': 348, 'grass_clumps': 4285}
+weather_v4: snow on 103 materials, 17 tree materials
+V4 built in 52s
+Info: Saved as "西湖校区3D模型_V4_晴天.blend"
+Info: Total files 102 | Changed 0 | Failed 0
+Info: Saved "西湖校区3D模型_V4_晴天.blend"
+saved 16_V4写实宣传片模型与测试/晴天/西湖校区3D模型_V4_晴天.blend 23 MiB
+Info: Saved as "西湖校区3D模型_V4_雪天.blend"
+Info: Total files 102 | Changed 0 | Failed 0
+Info: Saved "西湖校区3D模型_V4_雪天.blend"
+saved 16_V4写实宣传片模型与测试/雪天/西湖校区3D模型_V4_雪天.blend 23 MiB
+Info: Saved as "西湖校区3D模型_V4_连续晴转雪_120秒.blend"
+Info: Total files 102 | Changed 0 | Failed 0
+Info: Saved "西湖校区3D模型_V4_连续晴转雪_120秒.blend"
+saved 16_V4写实宣传片模型与测试/连续晴转雪/西湖校区3D模型_V4_连续晴转雪_120秒.blend 23 MiB
