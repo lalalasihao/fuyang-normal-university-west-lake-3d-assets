@@ -16,9 +16,10 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Check FFmpeg
-        run: ffmpeg -version && ffprobe -version
-      - name: Download and verify licensed media
+      - name: Optional FFmpeg for contact frames
+        continue-on-error: true
+        run: python3 -m pip install --disable-pip-version-check imageio-ffmpeg
+      - name: Download and verify original licensed media
         run: python3 '15_V4宣传片制作执行包/tools/import_media.py'
       - name: Commit verified media only
         run: |
