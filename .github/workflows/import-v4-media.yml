@@ -1,0 +1,34 @@
+name: Import V4 licensed reference media
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-v4-media.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: import-v4-media
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check FFmpeg
+        run: ffmpeg -version && ffprobe -version
+      - name: Download and verify licensed media
+        run: python3 '15_V4宣传片制作执行包/tools/import_media.py'
+      - name: Commit verified media only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- '15_V4宣传片制作执行包/'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add V4 licensed camera, weather and audio reference media'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Require every source to succeed
+        run: python3 -c 'import json; x=json.load(open("15_V4宣传片制作执行包/媒体导入结果.json")); assert all(y["status"]=="verified" for y in x), x'

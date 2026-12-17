@@ -1,0 +1,101 @@
+[
+  {
+    "id": "V01",
+    "title": "Clouds (time lapse).webm",
+    "name": "云层延时_从晴到阴",
+    "author": "YouTube Editor",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "use": "云层移动与光照变化；只作天气运动参考",
+    "source": "https://commons.wikimedia.org/wiki/File:Clouds_(time_lapse).webm",
+    "path": "04_运镜与天气参考视频/V01_云层延时_从晴到阴.mp4"
+  },
+  {
+    "id": "V02",
+    "title": "Clean monochrome snowfall.webm",
+    "name": "雪花运动_近中远层次",
+    "author": "Marnanel（基于 Clpo13）",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "参考雪花密度与漂移，不直接叠加成片",
+    "source": "https://commons.wikimedia.org/wiki/File:Clean_monochrome_snowfall.webm",
+    "path": "04_运镜与天气参考视频/V02_雪花运动_近中远层次.mp4"
+  },
+  {
+    "id": "V03",
+    "title": "Snow falls on evergreens protected by a rocky outcrop.webm",
+    "name": "常绿树枝_降雪与积雪",
+    "author": "Extemporalist",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "use": "常绿树积雪与雪花行为",
+    "source": "https://commons.wikimedia.org/wiki/File:Snow_falls_on_evergreens_protected_by_a_rocky_outcrop.webm",
+    "path": "04_运镜与天气参考视频/V03_常绿树枝_降雪与积雪.mp4"
+  },
+  {
+    "id": "V04",
+    "title": "Snow Time Lapse.webm",
+    "name": "雪地积累_延时",
+    "author": "Kevin Temple",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "use": "地面积雪逐渐增长，仅参考",
+    "source": "https://commons.wikimedia.org/wiki/File:Snow_Time_Lapse.webm",
+    "path": "04_运镜与天气参考视频/V04_雪地积累_延时.mp4"
+  },
+  {
+    "id": "V05",
+    "title": "Time Lapse Rain To Snow Nashville Indiana.webm",
+    "name": "雨转雪_天气变化延时",
+    "author": "Suzanne Kammerer",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "use": "参考天气变化节奏，不要求校园实际下雨",
+    "source": "https://commons.wikimedia.org/wiki/File:Time_Lapse_Rain_To_Snow_Nashville_Indiana.webm",
+    "path": "04_运镜与天气参考视频/V05_雨转雪_天气变化延时.mp4"
+  },
+  {
+    "id": "V06",
+    "title": "Jornada de vuelo drone en campus UNI OSM+GRD 4.webm",
+    "name": "大学航拍_移动与构图",
+    "author": "Johnattan Rupire / Txolo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "use": "外校航拍运镜参考，禁止冒充阜师大",
+    "source": "https://commons.wikimedia.org/wiki/File:Jornada_de_vuelo_drone_en_campus_UNI_OSM%2BGRD_4.webm",
+    "path": "04_运镜与天气参考视频/V06_大学航拍_移动与构图.mp4"
+  },
+  {
+    "id": "V07",
+    "title": "Drone video of University of Tartu Botanical garden.webm",
+    "name": "校园植物园_航拍层次",
+    "author": "Sillerkiil",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "use": "园林航拍参考，禁止冒充阜师大",
+    "source": "https://commons.wikimedia.org/wiki/File:Drone_video_of_University_of_Tartu_Botanical_garden.webm",
+    "path": "04_运镜与天气参考视频/V07_校园植物园_航拍层次.mp4"
+  },
+  {
+    "id": "A01",
+    "title": "Wholesome by Kevin MacLeod.ogg",
+    "name": "备用配乐_Wholesome",
+    "author": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "use": "可择取120秒并剪辑，片尾与说明署名，先试听",
+    "source": "https://commons.wikimedia.org/wiki/File:Wholesome_by_Kevin_MacLeod.ogg",
+    "path": "06_音乐与环境声/A01_备用配乐_Wholesome.ogg"
+  },
+  {
+    "id": "A02",
+    "title": "Howling wind.ogg",
+    "name": "备用氛围声_风声",
+    "author": "Tvabutzku1234",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "use": "室内录制风啸，低音量试用，避免暴雪恐怖感",
+    "source": "https://commons.wikimedia.org/wiki/File:Howling_wind.ogg",
+    "path": "06_音乐与环境声/A02_备用氛围声_风声.ogg"
+  }
+]
