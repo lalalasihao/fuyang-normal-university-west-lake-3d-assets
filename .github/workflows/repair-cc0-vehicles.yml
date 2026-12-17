@@ -1,0 +1,35 @@
+name: Repair five vehicle GLBs and verify actual content
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/repair-cc0-vehicles.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: repair-cc0-vehicles
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install image and mesh validation dependencies
+        run: python3 -m pip install --disable-pip-version-check numpy Pillow
+      - name: Download exact files, validate source specs and render diagnostics
+        run: python3 '17_CC0人物与车辆模型/tools/repair_vehicles.py'
+      - name: Verify all asset hashes
+        run: |
+          cd '17_CC0人物与车辆模型'
+          sha256sum -c SHA256SUMS
+      - name: Commit only repaired assets and documentation after all five succeed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- '17_CC0人物与车辆模型/' README.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'Replace five placeholder vehicle meshes with verified textured CC0 GLBs'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
