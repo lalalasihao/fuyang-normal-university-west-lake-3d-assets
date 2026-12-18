@@ -1,0 +1,290 @@
+00:00.389  blend            | Read blend: "/Users/zhanghao/Documents/图片渲染/fuyang-normal-university-west-lake-3d-assets/16_V4写实宣传片模型与测试/晴天/西湖校区3D模型_V4_晴天.blend"
+00:38.967  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/panorama.png'
+view panorama 37.9
+01:06.860  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/north_gate.png'
+view north_gate 27.6
+01:33.252  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/jingxing.png'
+view jingxing 26.2
+02:24.013  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/library.png'
+view library 50.5
+03:21.828  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/duxing.png'
+view duxing 57.5
+04:17.431  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/gongxing.png'
+view gongxing 55.3
+04:53.104  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/south_gate.png'
+view south_gate 35.4
+05:29.548  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_north_gate.png'
+view close_north_gate 36.2
+06:04.970  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_jingxing.png'
+view close_jingxing 35.3
+06:40.386  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_library.png'
+view close_library 35.2
+07:15.919  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_south_gate.png'
+view close_south_gate 35.3
+08:04.362  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_zhengxing.png'
+view close_zhengxing 48.2
+08:48.488  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_gongxing.png'
+view close_gongxing 43.9
+09:34.891  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_duxing.png'
+view close_duxing 46.1
+10:15.243  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S03_mid_0345.png'
+shot S03 mid 345 40.3
+10:51.565  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S04_mid_0450.png'
+shot S04 mid 450 36.2
+11:25.180  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S05_mid_0570.png'
+shot S05 mid 570 33.6
+12:05.641  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S06_mid_0690.png'
+shot S06 mid 690 40.4
+12:40.738  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S07_mid_0810.png'
+shot S07 mid 810 35.1
+13:18.284  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S08_mid_0930.png'
+shot S08 mid 930 37.5
+14:06.242  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S09_mid_1050.png'
+shot S09 mid 1050 48.0
+14:59.430  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S10_mid_1170.png'
+shot S10 mid 1170 53.1
+15:36.018  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S13_mid_1575.png'
+shot S13 mid 1575 36.6
+16:11.168  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S14_mid_1725.png'
+shot S14 mid 1725 35.1
+16:47.110  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S15_mid_1875.png'
+shot S15 mid 1875 35.9
+17:31.589  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S23_mid_3075.png'
+shot S23 mid 3075 44.4
+18:03.165  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S24_mid_3225.png'
+shot S24 mid 3225 31.5
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit
+00:00.210  blend            | Read blend: "/Users/zhanghao/Documents/图片渲染/fuyang-normal-university-west-lake-3d-assets/16_V4写实宣传片模型与测试/晴天/西湖校区3D模型_V4_晴天.blend"
+00:35.066  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/panorama.png'
+view panorama 34.3
+01:02.531  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/north_gate.png'
+view north_gate 27.2
+01:27.285  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/jingxing.png'
+view jingxing 24.5
+02:07.042  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/library.png'
+view library 39.5
+02:50.188  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/duxing.png'
+view duxing 43.0
+03:29.987  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/gongxing.png'
+view gongxing 39.5
+03:58.667  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/south_gate.png'
+view south_gate 28.5
+04:32.300  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_north_gate.png'
+view close_north_gate 33.4
+05:03.303  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_jingxing.png'
+view close_jingxing 30.8
+05:26.286  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_library.png'
+view close_library 22.7
+05:51.011  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_south_gate.png'
+view close_south_gate 24.5
+06:28.438  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_zhengxing.png'
+view close_zhengxing 37.2
+06:58.776  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_gongxing.png'
+view close_gongxing 30.1
+07:30.027  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_duxing.png'
+view close_duxing 31.1
+08:07.070  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S03_mid_0345.png'
+shot S03 mid 345 37.0
+08:37.421  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S04_mid_0450.png'
+shot S04 mid 450 30.3
+09:07.835  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S05_mid_0570.png'
+shot S05 mid 570 30.4
+09:41.871  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S06_mid_0690.png'
+shot S06 mid 690 34.0
+10:08.179  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S07_mid_0810.png'
+shot S07 mid 810 26.3
+10:38.347  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S08_mid_0930.png'
+shot S08 mid 930 30.1
+11:16.687  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S09_mid_1050.png'
+shot S09 mid 1050 38.3
+12:00.332  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S10_mid_1170.png'
+shot S10 mid 1170 43.6
+12:30.363  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S13_mid_1575.png'
+shot S13 mid 1575 30.0
+12:55.597  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S14_mid_1725.png'
+shot S14 mid 1725 25.2
+13:24.986  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S15_mid_1875.png'
+shot S15 mid 1875 29.4
+14:03.799  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S23_mid_3075.png'
+shot S23 mid 3075 38.8
+14:33.118  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S24_mid_3225.png'
+shot S24 mid 3225 29.3
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit
+00:00.208  blend            | Read blend: "/Users/zhanghao/Documents/图片渲染/fuyang-normal-university-west-lake-3d-assets/16_V4写实宣传片模型与测试/晴天/西湖校区3D模型_V4_晴天.blend"
+00:38.102  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/panorama.png'
+view panorama 36.9
+01:07.832  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/north_gate.png'
+view north_gate 29.3
+01:34.301  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/jingxing.png'
+view jingxing 26.1
+02:16.110  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/library.png'
+view library 41.4
+03:05.110  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/duxing.png'
+view duxing 48.6
+03:54.603  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/gongxing.png'
+view gongxing 49.1
+04:29.777  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/south_gate.png'
+view south_gate 34.7
+05:10.056  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_north_gate.png'
+view close_north_gate 39.9
+05:43.713  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_jingxing.png'
+view close_jingxing 33.2
+06:08.185  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_library.png'
+view close_library 24.1
+06:34.617  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_south_gate.png'
+view close_south_gate 26.0
+07:13.559  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_zhengxing.png'
+view close_zhengxing 38.5
+07:44.948  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_gongxing.png'
+view close_gongxing 31.1
+08:18.002  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_duxing.png'
+view close_duxing 32.6
+08:55.452  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S03_mid_0345.png'
+shot S03 mid 345 37.4
+09:26.738  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S04_mid_0450.png'
+shot S04 mid 450 31.2
+09:58.223  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S05_mid_0570.png'
+shot S05 mid 570 31.5
+10:33.004  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S06_mid_0690.png'
+shot S06 mid 690 34.7
+11:00.467  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S07_mid_0810.png'
+shot S07 mid 810 27.4
+11:31.317  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S08_mid_0930.png'
+shot S08 mid 930 30.8
+12:10.050  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S09_mid_1050.png'
+shot S09 mid 1050 38.7
+12:53.792  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S10_mid_1170.png'
+shot S10 mid 1170 43.7
+13:24.610  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S13_mid_1575.png'
+shot S13 mid 1575 30.8
+13:51.305  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S14_mid_1725.png'
+shot S14 mid 1725 26.6
+14:21.664  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S15_mid_1875.png'
+shot S15 mid 1875 30.3
+15:01.064  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S23_mid_3075.png'
+shot S23 mid 3075 39.4
+15:31.560  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S24_mid_3225.png'
+shot S24 mid 3225 30.5
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit
+00:00.205  blend            | Read blend: "/Users/zhanghao/Documents/图片渲染/fuyang-normal-university-west-lake-3d-assets/16_V4写实宣传片模型与测试/晴天/西湖校区3D模型_V4_晴天.blend"
+00:34.787  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/panorama.png'
+view panorama 33.5
+01:02.497  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/north_gate.png'
+view north_gate 27.3
+01:28.976  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/jingxing.png'
+view jingxing 26.0
+02:10.413  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/library.png'
+view library 41.0
+02:54.963  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/duxing.png'
+view duxing 44.2
+03:35.912  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/gongxing.png'
+view gongxing 40.5
+04:06.422  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/south_gate.png'
+view south_gate 30.1
+04:42.197  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_north_gate.png'
+view close_north_gate 35.4
+05:14.941  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_jingxing.png'
+view close_jingxing 32.3
+05:39.009  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_library.png'
+view close_library 23.7
+06:05.061  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_south_gate.png'
+view close_south_gate 25.7
+06:43.896  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_zhengxing.png'
+view close_zhengxing 38.4
+07:15.582  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_gongxing.png'
+view close_gongxing 31.3
+07:48.419  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_duxing.png'
+view close_duxing 32.4
+08:26.655  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S03_mid_0345.png'
+shot S03 mid 345 38.2
+08:58.511  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S04_mid_0450.png'
+shot S04 mid 450 31.8
+09:30.760  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S05_mid_0570.png'
+shot S05 mid 570 32.1
+10:05.958  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S06_mid_0690.png'
+shot S06 mid 690 35.2
+10:33.497  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S07_mid_0810.png'
+shot S07 mid 810 27.5
+11:04.311  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S08_mid_0930.png'
+shot S08 mid 930 30.7
+11:43.038  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S09_mid_1050.png'
+shot S09 mid 1050 38.7
+12:26.962  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S10_mid_1170.png'
+shot S10 mid 1170 43.8
+12:58.590  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S13_mid_1575.png'
+shot S13 mid 1575 31.6
+13:25.585  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S14_mid_1725.png'
+shot S14 mid 1725 26.9
+13:56.492  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S15_mid_1875.png'
+shot S15 mid 1875 30.8
+14:35.942  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S23_mid_3075.png'
+shot S23 mid 3075 39.5
+15:06.714  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S24_mid_3225.png'
+shot S24 mid 3225 30.7
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit
+00:00.197  blend            | Read blend: "/Users/zhanghao/Documents/图片渲染/fuyang-normal-university-west-lake-3d-assets/16_V4写实宣传片模型与测试/晴天/西湖校区3D模型_V4_晴天.blend"
+00:35.160  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/panorama.png'
+view panorama 33.9
+01:02.563  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/north_gate.png'
+view north_gate 27.0
+01:29.392  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/jingxing.png'
+view jingxing 26.4
+02:11.669  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/library.png'
+view library 41.8
+02:56.686  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/duxing.png'
+view duxing 44.6
+03:38.020  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/gongxing.png'
+view gongxing 40.9
+04:08.907  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/south_gate.png'
+view south_gate 30.5
+04:44.409  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_north_gate.png'
+view close_north_gate 35.1
+05:19.969  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_jingxing.png'
+view close_jingxing 35.2
+05:44.000  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_library.png'
+view close_library 23.6
+06:10.378  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_south_gate.png'
+view close_south_gate 25.9
+06:50.576  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_zhengxing.png'
+view close_zhengxing 39.8
+07:23.186  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_gongxing.png'
+view close_gongxing 32.2
+07:56.379  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/close_duxing.png'
+view close_duxing 32.7
+08:33.371  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S03_mid_0345.png'
+shot S03 mid 345 36.9
+09:05.559  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S04_mid_0450.png'
+shot S04 mid 450 32.1
+09:39.719  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S05_mid_0570.png'
+shot S05 mid 570 34.1
+10:15.715  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S06_mid_0690.png'
+shot S06 mid 690 35.9
+10:43.720  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S07_mid_0810.png'
+shot S07 mid 810 27.9
+11:14.821  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S08_mid_0930.png'
+shot S08 mid 930 31.0
+11:53.732  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S09_mid_1050.png'
+shot S09 mid 1050 38.8
+12:38.407  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S10_mid_1170.png'
+shot S10 mid 1170 44.7
+13:10.202  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S13_mid_1575.png'
+shot S13 mid 1575 31.7
+13:37.340  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S14_mid_1725.png'
+shot S14 mid 1725 27.1
+14:07.336  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S15_mid_1875.png'
+shot S15 mid 1875 29.9
+14:47.223  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S23_mid_3075.png'
+shot S23 mid 3075 39.9
+15:17.824  render           | Saved: '/Users/zhanghao/xihu_v4_render/sun/S24_mid_3225.png'
+shot S24 mid 3225 30.5
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

@@ -1,0 +1,27 @@
+{
+ "blend": "西湖校区3D模型_V4_晴天.blend",
+ "device": "Apple M5 (GPU - 8 cores)",
+ "samples": 128,
+ "res": [
+  1920,
+  1080,
+  100
+ ],
+ "blender": "5.3.1",
+ "items": [
+  {
+   "shot": "S04",
+   "which": "mid",
+   "frame": 450,
+   "file": "S04_mid_0450.png",
+   "seconds": 38.4
+  },
+  {
+   "shot": "S05",
+   "which": "mid",
+   "frame": 570,
+   "file": "S05_mid_0570.png",
+   "seconds": 32.0
+  }
+ ]
+}

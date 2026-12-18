@@ -1,0 +1,8 @@
+date: 2026-12-16 22:03:53
+machine: Apple M5
+memory_GB: 16
+ProductName:		macOS ProductVersion:		27.2.1 BuildVersion:		26B131 
+Blender 5.3.1
+cycles METAL: ['Apple M5 (GPU - 8 cores)']
+ffmpeg version 9.0.1 Copyright (c) 2000-2026 the FFmpeg developers
+Pillow 13.0.0 numpy 2.5.5

@@ -1,0 +1,16 @@
+00:00.214  blend            | Read blend: "/Users/zhanghao/Documents/图片渲染/fuyang-normal-university-west-lake-3d-assets/16_V4写实宣传片模型与测试/连续晴转雪/西湖校区3D模型_V4_连续晴转雪_120秒.blend"
+03:41.228  render           | Saved: '/Users/zhanghao/xihu_v4_render/bench/bench_128spp_0300.png'
+frame 300 V4_S02 220.6
+05:38.968  render           | Saved: '/Users/zhanghao/xihu_v4_render/bench/bench_128spp_0960.png'
+frame 960 V4_S08 117.7
+07:54.363  render           | Saved: '/Users/zhanghao/xihu_v4_render/bench/bench_128spp_1560.png'
+frame 1560 V4_S13 135.3
+10:10.473  render           | Saved: '/Users/zhanghao/xihu_v4_render/bench/bench_128spp_1950.png'
+frame 1950 V4_S15 136.0
+13:16.348  render           | Saved: '/Users/zhanghao/xihu_v4_render/bench/bench_128spp_2700.png'
+frame 2700 V4_S20 185.9
+16:09.495  render           | Saved: '/Users/zhanghao/xihu_v4_render/bench/bench_128spp_3450.png'
+frame 3450 V4_S25 173.1
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

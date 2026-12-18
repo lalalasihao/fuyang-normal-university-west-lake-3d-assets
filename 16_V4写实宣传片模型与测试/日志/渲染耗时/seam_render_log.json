@@ -1,0 +1,373 @@
+{
+ "blend": "西湖校区3D模型_V4_连续晴转雪_120秒.blend",
+ "device": "Apple M5 (GPU - 8 cores)",
+ "samples": 64,
+ "res": [
+  1920,
+  1080,
+  100
+ ],
+ "blender": "5.3.1",
+ "items": [
+  {
+   "frame": 1321,
+   "camera": "V4_S11_S12",
+   "file": "1321.png",
+   "seconds": 25.1
+  },
+  {
+   "frame": 1322,
+   "camera": "V4_S11_S12",
+   "file": "1322.png",
+   "seconds": 24.5
+  },
+  {
+   "frame": 1323,
+   "camera": "V4_S11_S12",
+   "file": "1323.png",
+   "seconds": 24.5
+  },
+  {
+   "frame": 1324,
+   "camera": "V4_S11_S12",
+   "file": "1324.png",
+   "seconds": 24.3
+  },
+  {
+   "frame": 1325,
+   "camera": "V4_S11_S12",
+   "file": "1325.png",
+   "seconds": 24.4
+  },
+  {
+   "frame": 1326,
+   "camera": "V4_S11_S12",
+   "file": "1326.png",
+   "seconds": 24.3
+  },
+  {
+   "frame": 1327,
+   "camera": "V4_S11_S12",
+   "file": "1327.png",
+   "seconds": 24.2
+  },
+  {
+   "frame": 1328,
+   "camera": "V4_S11_S12",
+   "file": "1328.png",
+   "seconds": 23.9
+  },
+  {
+   "frame": 1329,
+   "camera": "V4_S11_S12",
+   "file": "1329.png",
+   "seconds": 24.2
+  },
+  {
+   "frame": 1330,
+   "camera": "V4_S11_S12",
+   "file": "1330.png",
+   "seconds": 24.0
+  },
+  {
+   "frame": 1331,
+   "camera": "V4_S11_S12",
+   "file": "1331.png",
+   "seconds": 24.0
+  },
+  {
+   "frame": 1332,
+   "camera": "V4_S11_S12",
+   "file": "1332.png",
+   "seconds": 27.0
+  },
+  {
+   "frame": 1333,
+   "camera": "V4_S11_S12",
+   "file": "1333.png",
+   "seconds": 27.1
+  },
+  {
+   "frame": 1334,
+   "camera": "V4_S11_S12",
+   "file": "1334.png",
+   "seconds": 25.1
+  },
+  {
+   "frame": 1335,
+   "camera": "V4_S11_S12",
+   "file": "1335.png",
+   "seconds": 24.0
+  },
+  {
+   "frame": 1336,
+   "camera": "V4_S11_S12",
+   "file": "1336.png",
+   "seconds": 23.8
+  },
+  {
+   "frame": 1337,
+   "camera": "V4_S11_S12",
+   "file": "1337.png",
+   "seconds": 23.9
+  },
+  {
+   "frame": 1338,
+   "camera": "V4_S11_S12",
+   "file": "1338.png",
+   "seconds": 23.7
+  },
+  {
+   "frame": 1339,
+   "camera": "V4_S11_S12",
+   "file": "1339.png",
+   "seconds": 24.0
+  },
+  {
+   "frame": 1340,
+   "camera": "V4_S11_S12",
+   "file": "1340.png",
+   "seconds": 23.8
+  },
+  {
+   "frame": 1341,
+   "camera": "V4_S11_S12",
+   "file": "1341.png",
+   "seconds": 23.5
+  },
+  {
+   "frame": 1342,
+   "camera": "V4_S11_S12",
+   "file": "1342.png",
+   "seconds": 23.9
+  },
+  {
+   "frame": 1343,
+   "camera": "V4_S11_S12",
+   "file": "1343.png",
+   "seconds": 23.9
+  },
+  {
+   "frame": 1344,
+   "camera": "V4_S11_S12",
+   "file": "1344.png",
+   "seconds": 23.9
+  },
+  {
+   "frame": 1345,
+   "camera": "V4_S11_S12",
+   "file": "1345.png",
+   "seconds": 23.7
+  },
+  {
+   "frame": 1346,
+   "camera": "V4_S11_S12",
+   "file": "1346.png",
+   "seconds": 23.8
+  },
+  {
+   "frame": 1347,
+   "camera": "V4_S11_S12",
+   "file": "1347.png",
+   "seconds": 23.9
+  },
+  {
+   "frame": 1348,
+   "camera": "V4_S11_S12",
+   "file": "1348.png",
+   "seconds": 23.9
+  },
+  {
+   "frame": 1349,
+   "camera": "V4_S11_S12",
+   "file": "1349.png",
+   "seconds": 23.8
+  },
+  {
+   "frame": 1350,
+   "camera": "V4_S11_S12",
+   "file": "1350.png",
+   "seconds": 23.5
+  },
+  {
+   "frame": 1351,
+   "camera": "V4_S11_S12",
+   "file": "1351.png",
+   "seconds": 23.6
+  },
+  {
+   "frame": 1352,
+   "camera": "V4_S11_S12",
+   "file": "1352.png",
+   "seconds": 23.8
+  },
+  {
+   "frame": 1353,
+   "camera": "V4_S11_S12",
+   "file": "1353.png",
+   "seconds": 23.9
+  },
+  {
+   "frame": 1354,
+   "camera": "V4_S11_S12",
+   "file": "1354.png",
+   "seconds": 23.6
+  },
+  {
+   "frame": 1355,
+   "camera": "V4_S11_S12",
+   "file": "1355.png",
+   "seconds": 23.5
+  },
+  {
+   "frame": 1356,
+   "camera": "V4_S11_S12",
+   "file": "1356.png",
+   "seconds": 23.6
+  },
+  {
+   "frame": 1357,
+   "camera": "V4_S11_S12",
+   "file": "1357.png",
+   "seconds": 23.6
+  },
+  {
+   "frame": 1358,
+   "camera": "V4_S11_S12",
+   "file": "1358.png",
+   "seconds": 23.5
+  },
+  {
+   "frame": 1359,
+   "camera": "V4_S11_S12",
+   "file": "1359.png",
+   "seconds": 23.4
+  },
+  {
+   "frame": 1360,
+   "camera": "V4_S11_S12",
+   "file": "1360.png",
+   "seconds": 23.4
+  },
+  {
+   "frame": 1361,
+   "camera": "V4_S11_S12",
+   "file": "1361.png",
+   "seconds": 26.9
+  },
+  {
+   "frame": 1362,
+   "camera": "V4_S11_S12",
+   "file": "1362.png",
+   "seconds": 29.8
+  },
+  {
+   "frame": 1363,
+   "camera": "V4_S11_S12",
+   "file": "1363.png",
+   "seconds": 27.2
+  },
+  {
+   "frame": 1364,
+   "camera": "V4_S11_S12",
+   "file": "1364.png",
+   "seconds": 27.5
+  },
+  {
+   "frame": 1365,
+   "camera": "V4_S11_S12",
+   "file": "1365.png",
+   "seconds": 27.7
+  },
+  {
+   "frame": 1366,
+   "camera": "V4_S11_S12",
+   "file": "1366.png",
+   "seconds": 24.2
+  },
+  {
+   "frame": 1367,
+   "camera": "V4_S11_S12",
+   "file": "1367.png",
+   "seconds": 24.8
+  },
+  {
+   "frame": 1368,
+   "camera": "V4_S11_S12",
+   "file": "1368.png",
+   "seconds": 24.2
+  },
+  {
+   "frame": 1369,
+   "camera": "V4_S11_S12",
+   "file": "1369.png",
+   "seconds": 24.0
+  },
+  {
+   "frame": 1370,
+   "camera": "V4_S11_S12",
+   "file": "1370.png",
+   "seconds": 23.8
+  },
+  {
+   "frame": 1371,
+   "camera": "V4_S11_S12",
+   "file": "1371.png",
+   "seconds": 23.6
+  },
+  {
+   "frame": 1372,
+   "camera": "V4_S11_S12",
+   "file": "1372.png",
+   "seconds": 23.8
+  },
+  {
+   "frame": 1373,
+   "camera": "V4_S11_S12",
+   "file": "1373.png",
+   "seconds": 23.6
+  },
+  {
+   "frame": 1374,
+   "camera": "V4_S11_S12",
+   "file": "1374.png",
+   "seconds": 23.8
+  },
+  {
+   "frame": 1375,
+   "camera": "V4_S11_S12",
+   "file": "1375.png",
+   "seconds": 23.8
+  },
+  {
+   "frame": 1376,
+   "camera": "V4_S11_S12",
+   "file": "1376.png",
+   "seconds": 23.7
+  },
+  {
+   "frame": 1377,
+   "camera": "V4_S11_S12",
+   "file": "1377.png",
+   "seconds": 23.6
+  },
+  {
+   "frame": 1378,
+   "camera": "V4_S11_S12",
+   "file": "1378.png",
+   "seconds": 23.9
+  },
+  {
+   "frame": 1379,
+   "camera": "V4_S11_S12",
+   "file": "1379.png",
+   "seconds": 23.8
+  },
+  {
+   "frame": 1380,
+   "camera": "V4_S11_S12",
+   "file": "1380.png",
+   "seconds": 23.5
+  }
+ ]
+}

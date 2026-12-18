@@ -5,7 +5,7 @@
 #   bash render_server_v4.sh bench [GPU] [SPP]      # 代表性帧性能测试（4K，默认 GPU1、128 spp）
 #   bash render_server_v4.sh shot S05 [GPU] [SPP]   # 渲染一个镜头（断点续渲）
 #   bash render_server_v4.sh all [GPU] [SPP]        # 渲染全部 26 镜 3600 帧（断点续渲）——需样片审核通过后再运行
-#   bash render_server_v4.sh encode                 # 4K + 1080p MP4（可选配乐，见 AUDIO 变量）
+#   bash render_server_v4.sh encode                 # 4K + 1080p MP4 无字幕母版 + 字幕版（可选配乐，见 AUDIO 变量）
 #
 # 环境变量：BLENDER=blender 可执行文件；OUT=输出目录（默认 ../../测试视频/4K_正式渲染）；FORMAT=PNG|EXR；
 #          FORCE=1 允许在有其他进程的卡上渲染（默认拒绝）；MIN_FREE_GIB=显存下限（默认 18）
@@ -106,6 +106,11 @@ EOF
       -tag:v hvc1 "$OUT/西湖校区_V4_晴雪之间_4K_30fps.mp4"
     ffmpeg -y -i "$OUT/西湖校区_V4_晴雪之间_4K_30fps.mp4" -vf scale=1920:1080:flags=lanczos -c:v libx264 -preset slow \
       -crf 18 -pix_fmt yuv420p -c:a copy "$OUT/西湖校区_V4_晴雪之间_1080p_30fps.mp4"
+    # 字幕版（片名、楼名、片尾说明）：上面两个是无字幕母版。字幕图已在仓库（公共资源/字幕/），只需要 python3 标准库
+    if [ -f "$V4/公共资源/字幕/V4_字幕.json" ]; then
+      python3 "$HERE/captions_v4.py" burn "$OUT/西湖校区_V4_晴雪之间_4K_30fps.mp4" "$OUT/西湖校区_V4_晴雪之间_4K_30fps_字幕版.mp4"
+      python3 "$HERE/captions_v4.py" burn "$OUT/西湖校区_V4_晴雪之间_1080p_30fps.mp4" "$OUT/西湖校区_V4_晴雪之间_1080p_30fps_字幕版.mp4"
+    fi
     ;;
   *) echo "unknown command $cmd" >&2; exit 2 ;;
 esac

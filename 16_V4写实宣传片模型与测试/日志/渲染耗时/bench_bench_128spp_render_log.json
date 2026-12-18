@@ -1,0 +1,49 @@
+{
+ "blend": "西湖校区3D模型_V4_连续晴转雪_120秒.blend",
+ "device": "Apple M5 (GPU - 8 cores)",
+ "samples": 128,
+ "res": [
+  3840,
+  2160,
+  100
+ ],
+ "blender": "5.3.1",
+ "items": [
+  {
+   "frame": 300,
+   "camera": "V4_S02",
+   "file": "bench_128spp_0300.png",
+   "seconds": 220.6
+  },
+  {
+   "frame": 960,
+   "camera": "V4_S08",
+   "file": "bench_128spp_0960.png",
+   "seconds": 117.7
+  },
+  {
+   "frame": 1560,
+   "camera": "V4_S13",
+   "file": "bench_128spp_1560.png",
+   "seconds": 135.3
+  },
+  {
+   "frame": 1950,
+   "camera": "V4_S15",
+   "file": "bench_128spp_1950.png",
+   "seconds": 136.0
+  },
+  {
+   "frame": 2700,
+   "camera": "V4_S20",
+   "file": "bench_128spp_2700.png",
+   "seconds": 185.9
+  },
+  {
+   "frame": 3450,
+   "camera": "V4_S25",
+   "file": "bench_128spp_3450.png",
+   "seconds": 173.1
+  }
+ ]
+}

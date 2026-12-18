@@ -1,0 +1,137 @@
+[
+ {
+  "id": "title",
+  "start": 0.8,
+  "end": 5.4,
+  "lines": [
+   "晴雪之间",
+   "阜阳师范大学西湖校区",
+   "三维重建 · 非实景拍摄"
+  ],
+  "kind": "title",
+  "fade": 0.8,
+  "png": "title.png"
+ },
+ {
+  "id": "name_S02",
+  "start": 6.5,
+  "end": 9.6,
+  "lines": [
+   "北门"
+  ],
+  "kind": "name",
+  "fade": 0.45,
+  "png": "name_S02.png"
+ },
+ {
+  "id": "name_S04",
+  "start": 13.5,
+  "end": 16.6,
+  "lines": [
+   "景行楼"
+  ],
+  "kind": "name",
+  "fade": 0.45,
+  "png": "name_S04.png"
+ },
+ {
+  "id": "name_S06",
+  "start": 21.5,
+  "end": 24.6,
+  "lines": [
+   "正行楼"
+  ],
+  "kind": "name",
+  "fade": 0.45,
+  "png": "name_S06.png"
+ },
+ {
+  "id": "name_S07",
+  "start": 25.5,
+  "end": 28.6,
+  "lines": [
+   "逸夫图书馆"
+  ],
+  "kind": "name",
+  "fade": 0.45,
+  "png": "name_S07.png"
+ },
+ {
+  "id": "name_S08",
+  "start": 29.5,
+  "end": 32.6,
+  "lines": [
+   "田径场"
+  ],
+  "kind": "name",
+  "fade": 0.45,
+  "png": "name_S08.png"
+ },
+ {
+  "id": "name_S09",
+  "start": 33.5,
+  "end": 36.6,
+  "lines": [
+   "追梦桥"
+  ],
+  "kind": "name",
+  "fade": 0.45,
+  "png": "name_S09.png"
+ },
+ {
+  "id": "name_S10",
+  "start": 37.5,
+  "end": 40.6,
+  "lines": [
+   "笃行楼"
+  ],
+  "kind": "name",
+  "fade": 0.45,
+  "png": "name_S10.png"
+ },
+ {
+  "id": "name_S11",
+  "start": 41.5,
+  "end": 44.6,
+  "lines": [
+   "南门"
+  ],
+  "kind": "name",
+  "fade": 0.45,
+  "png": "name_S11.png"
+ },
+ {
+  "id": "name_S23",
+  "start": 100.5,
+  "end": 103.6,
+  "lines": [
+   "躬行楼"
+  ],
+  "kind": "name",
+  "fade": 0.45,
+  "png": "name_S23.png"
+ },
+ {
+  "id": "name_S24",
+  "start": 105.5,
+  "end": 108.6,
+  "lines": [
+   "南操场"
+  ],
+  "kind": "name",
+  "fade": 0.45,
+  "png": "name_S24.png"
+ },
+ {
+  "id": "credit",
+  "start": 114.0,
+  "end": 119.5,
+  "lines": [
+   "三维校园重建 · 非实景拍摄",
+   "配乐：Wholesome – Kevin MacLeod（incompetech.com），CC BY 4.0"
+  ],
+  "kind": "credit",
+  "fade": 0.8,
+  "png": "credit.png"
+ }
+]

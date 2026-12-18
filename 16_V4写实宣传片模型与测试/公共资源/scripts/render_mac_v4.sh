@@ -127,7 +127,13 @@ PYEOF
     fi
     if [ -d "$OUT/animatic" ]; then
       step=$(cat "$OUT/animatic/STEP" 2>/dev/null || echo 1)
-      "$PY" "$T" animatic "$OUT/animatic" "$V/V4_全片低清分镜动画_480p_120秒.mp4" "$step" "$V/V4_片头片尾字幕.srt" "$A" 0
+      # Mac 版 ffmpeg 通常没有 libass（subtitles 滤镜），所以先出无字幕片，再用 captions_v4.py 的 overlay 方式叠字幕
+      "$PY" "$T" animatic "$OUT/animatic" "$OUT/_animatic_nocap.mp4" "$step" "" "$A" 0
+      if [ -f "$V4/公共资源/字幕/V4_字幕.json" ]; then
+        "$PY" "$HERE/captions_v4.py" burn "$OUT/_animatic_nocap.mp4" "$V/V4_全片低清分镜动画_480p_120秒.mp4"
+      else
+        cp "$OUT/_animatic_nocap.mp4" "$V/V4_全片低清分镜动画_480p_120秒.mp4"
+      fi
     fi
     for d in bench sun snow weather fml seam test20 animatic; do
       for f in "$OUT/$d"/*render_log.json; do [ -f "$f" ] && cp "$f" "$V4/日志/渲染耗时/${d}_$(basename "$f")"; done

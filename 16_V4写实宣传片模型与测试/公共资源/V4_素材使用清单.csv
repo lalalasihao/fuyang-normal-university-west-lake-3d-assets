@@ -22,11 +22,39 @@
 13_写实渲染素材_CC0/05_HDRI天空/01_晴天散云_kloofendal_38d_partly_cloudy_puresky_2k.hdr,HDRI,CC0（Poly Haven）,照明（晴天 / 阴天按天气混合）
 13_写实渲染素材_CC0/05_HDRI天空/02_雪天阴云_kloofendal_overcast_puresky_2k.hdr,HDRI,CC0（Poly Haven）,照明（晴天 / 阴天按天气混合）
 13_写实渲染素材_CC0/06_可导入3D资产/01_木质长椅_painted_wooden_bench,glTF模型,CC0（Poly Haven）,长椅 26 张（实例）
-13_写实渲染素材_CC0/06_可导入3D资产/02_路灯_street_lamp_01,glTF模型,CC0（Poly Haven）,路灯 348 盏（实例）
+13_写实渲染素材_CC0/06_可导入3D资产/02_路灯_street_lamp_01,glTF模型,CC0（Poly Haven）,曾用作路灯 348 盏；2026-12-17 按实拍视频换成程序建模的单臂路灯和庭院灯（details_v4.py），工程中不再使用
 13_写实渲染素材_CC0/06_可导入3D资产/03_草丛_grass_medium_01,glTF模型,CC0（Poly Haven）,草丛 4285 簇（几何节点实例）
 15_V4宣传片制作执行包/02_相机分镜参数.json,分镜参数,项目资料,26 镜相机（见 相机轨迹 目录的实际轨迹）
 15_V4宣传片制作执行包/03_天气与积雪关键帧.csv,天气关键帧,项目资料,全局天气状态（线性插值）
 15_V4宣传片制作执行包/06_音乐与环境声/A01_备用配乐_Wholesome.ogg,配乐,CC BY 4.0（Kevin MacLeod，需署名）,试听音轨
 15_V4宣传片制作执行包/06_音乐与环境声/A02_备用氛围声_风声.ogg,环境声,CC0,试听音轨，53 s 起
 14_V3写实增强版/公共资源/scripts/*.py,V3 建模脚本,本仓库,V4 共用几何（复制到 16/公共资源/scripts）
-14_V3写实增强版/公共资源/fonts/wqy-zenhei.ttc,字体,GPL + 字体例外（文泉驿）,校名牌、标注
+14_V3写实增强版/公共资源/fonts/wqy-zenhei.ttc,字体,GPL + 字体例外（文泉驿）,校名牌、标注；景行楼条幅贴图文字；楼名字幕
+17_CC0人物与车辆模型/02_人物_静态与冬季/P10_灰色大衣男子.glb,glTF人物（静态）,CC0 1.0（Mint，见 17 目录 素材来源与实际用途.csv）,行人（晴天少量、连续版和雪天为主）；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/02_人物_静态与冬季/P11_棕色羽绒服女子.glb,glTF人物（静态）,CC0 1.0（Mint，见 17 目录 素材来源与实际用途.csv）,行人（同上）；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/02_人物_静态与冬季/P12_浅色羽绒服女子.glb,glTF人物（静态）,CC0 1.0（Mint，见 17 目录 素材来源与实际用途.csv）,行人（同上）；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/02_人物_静态与冬季/P13_红色羽绒服男子.glb,glTF人物（静态）,CC0 1.0（Mint，见 17 目录 素材来源与实际用途.csv）,行人（同上）；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/02_人物_静态与冬季/P14_东亚青年男子_开衫休闲装.glb,glTF人物（静态）,CC0 1.0（Mint，见 17 目录 素材来源与实际用途.csv）,行人（仅晴天版）；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/02_人物_静态与冬季/P15_东亚青年女子_开衫长裙.glb,glTF人物（静态）,CC0 1.0（Mint，见 17 目录 素材来源与实际用途.csv）,行人（仅晴天版）；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/02_人物_静态与冬季/P16_背包学生_笔记本.glb,glTF人物（静态）,CC0 1.0（Mint，见 17 目录 素材来源与实际用途.csv）,行人（晴天版、连续版）；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/02_人物_静态与冬季/P18_夹克牛仔裤女子.glb,glTF人物（静态）,CC0 1.0（Mint，见 17 目录 素材来源与实际用途.csv）,行人（晴天版、连续版）；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/03_车辆与自行车/C10_银色轿车_写实贴图.glb,glTF车辆,CC0 1.0（Mint，见 17 目录 素材来源与实际用途.csv）,停放车辆、行驶车辆；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/03_车辆与自行车/C11_现代白色轿车_写实贴图.glb,glTF车辆,CC0 1.0（Mint，见 17 目录 素材来源与实际用途.csv）,停放车辆、行驶车辆；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/03_车辆与自行车/C12_白色电动两厢车_写实贴图.glb,glTF车辆,CC0 1.0（Mint，见 17 目录 素材来源与实际用途.csv）,停放车辆、行驶车辆；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/03_车辆与自行车/C13_蓝色电动两厢车_写实贴图.glb,glTF车辆,CC0 1.0（Mint，见 17 目录 素材来源与实际用途.csv）,停放车辆、行驶车辆；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/03_车辆与自行车/C14_黑色小型城市汽车_写实贴图.glb,glTF车辆,CC0 1.0（Mint，见 17 目录 素材来源与实际用途.csv）,行驶车辆（少量）；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/03_车辆与自行车/C15_白色SUV_写实贴图.glb,glTF车辆,CC0 1.0（Mint，见 17 目录 素材来源与实际用途.csv）,停放车辆、行驶车辆；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/03_车辆与自行车/C01_白色四门轿车.glb,glTF车辆,CC0 1.0（见 17 目录 素材来源与实际用途.csv）,停放车辆、行驶车辆（轿车）；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/03_车辆与自行车/C02_紧凑型SUV.glb,glTF车辆,CC0 1.0（见 17 目录 素材来源与实际用途.csv）,停放车辆、行驶车辆（SUV）；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/03_车辆与自行车/C03_白色纯电轿车.glb,glTF车辆,CC0 1.0（见 17 目录 素材来源与实际用途.csv）,停放车辆、行驶车辆（轿车）；贴图另存 公共资源/textures/v4_cc0_17/
+17_CC0人物与车辆模型/03_车辆与自行车/C06_城市纯电公交车12米.glb,glTF车辆,CC0 1.0（见 17 目录 素材来源与实际用途.csv）,行驶车辆（公交，按 11 m 缩放）；贴图另存 公共资源/textures/v4_cc0_17/
+18_CC0动态人物模型/01_MakeHuman写实人物/A03_Asian_Male_Student_Jacket.glb,glTF骨骼人物（Walk/Idle 动作）,CC0 1.0（MakeHuman 资产；见 18 目录 README）,走路行人（三个版本，4 种服装颜色）；减面到约 30%，贴图另存 公共资源/textures/v4_cc0_18/
+18_CC0动态人物模型/01_MakeHuman写实人物/A05_Asian_Male_Teacher.glb,glTF骨骼人物（Walk/Idle 动作）,CC0 1.0（MakeHuman 资产；见 18 目录 README）,走路行人（晴天、连续版）；减面到约 30%，贴图另存 公共资源/textures/v4_cc0_18/
+18_CC0动态人物模型/01_MakeHuman写实人物/A06_Asian_Female_Teacher.glb,glTF骨骼人物（Walk/Idle 动作）,CC0 1.0（MakeHuman 资产；见 18 目录 README）,走路行人（仅晴天版）；减面到约 30%，贴图另存 公共资源/textures/v4_cc0_18/
+16_V4写实宣传片模型与测试/公共资源/textures/v4_details/国旗.png,程序生成贴图,本项目自制（details_textures_v4.py，按 GB 12982 比例绘制）,升旗台国旗旗面
+16_V4写实宣传片模型与测试/公共资源/textures/v4_details/景行楼条幅_左.jpg,程序生成贴图,本项目自制（details_textures_v4.py，文字用文泉驿正黑）,景行楼左侧条幅“厚德 博学 自胜 勤行”
+16_V4写实宣传片模型与测试/公共资源/textures/v4_details/景行楼条幅_右.jpg,程序生成贴图,本项目自制（details_textures_v4.py，文字用文泉驿正黑）,景行楼右侧条幅“敦品 励学 明辨 笃行”
+16_V4写实宣传片模型与测试/公共资源/字幕/*.png,程序生成字幕图,本项目自制（captions_v4.py，文泉驿正黑）,片名、楼名、片尾字幕（后期叠加）
+16_V4写实宣传片模型与测试/公共资源/textures/v4_details/景行楼电子屏.png,程序生成贴图,本项目自制（details_textures_v4.py，文字用文泉驿正黑）,景行楼门洞入口上方红字点阵电子屏“厚德 博学 自胜 勤行”
+16_V4写实宣传片模型与测试/公共资源/textures/v4_details/P10_diffuse_肤色.jpg,17 目录贴图的修改版,CC0 1.0（由 17 目录 P10 贴图调整肤色，details_textures_v4.py）,P10 灰色大衣男子脸部压暗偏暖（替换 v4_cc0_17/P10_diffuse.jpg）
+16_V4写实宣传片模型与测试/公共资源/textures/v4_details/P15_diffuse_肤色.jpg,17 目录贴图的修改版,CC0 1.0（由 17 目录 P15 贴图调整肤色，details_textures_v4.py）,P15 脸部压暗偏暖（替换 v4_cc0_17/P15_diffuse.jpg）
