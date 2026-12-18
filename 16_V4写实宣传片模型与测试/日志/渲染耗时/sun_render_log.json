@@ -10,18 +10,165 @@
  "blender": "5.3.1",
  "items": [
   {
+   "view": "panorama",
+   "file": "panorama.png",
+   "seconds": 38.3
+  },
+  {
+   "view": "north_gate",
+   "file": "north_gate.png",
+   "seconds": 28.9
+  },
+  {
+   "view": "jingxing",
+   "file": "jingxing.png",
+   "seconds": 27.4
+  },
+  {
+   "view": "library",
+   "file": "library.png",
+   "seconds": 45.0
+  },
+  {
+   "view": "duxing",
+   "file": "duxing.png",
+   "seconds": 47.3
+  },
+  {
+   "view": "gongxing",
+   "file": "gongxing.png",
+   "seconds": 44.2
+  },
+  {
+   "view": "south_gate",
+   "file": "south_gate.png",
+   "seconds": 30.1
+  },
+  {
+   "view": "close_north_gate",
+   "file": "close_north_gate.png",
+   "seconds": 35.7
+  },
+  {
+   "view": "close_jingxing",
+   "file": "close_jingxing.png",
+   "seconds": 35.3
+  },
+  {
+   "view": "close_library",
+   "file": "close_library.png",
+   "seconds": 30.8
+  },
+  {
+   "view": "close_south_gate",
+   "file": "close_south_gate.png",
+   "seconds": 25.1
+  },
+  {
+   "view": "close_zhengxing",
+   "file": "close_zhengxing.png",
+   "seconds": 40.9
+  },
+  {
+   "view": "close_gongxing",
+   "file": "close_gongxing.png",
+   "seconds": 36.4
+  },
+  {
+   "view": "close_duxing",
+   "file": "close_duxing.png",
+   "seconds": 38.4
+  },
+  {
+   "shot": "S03",
+   "which": "mid",
+   "frame": 345,
+   "file": "S03_mid_0345.png",
+   "seconds": 40.2
+  },
+  {
    "shot": "S04",
    "which": "mid",
    "frame": 450,
    "file": "S04_mid_0450.png",
-   "seconds": 38.4
+   "seconds": 37.6
   },
   {
    "shot": "S05",
    "which": "mid",
    "frame": 570,
    "file": "S05_mid_0570.png",
-   "seconds": 32.0
+   "seconds": 38.2
+  },
+  {
+   "shot": "S06",
+   "which": "mid",
+   "frame": 690,
+   "file": "S06_mid_0690.png",
+   "seconds": 44.4
+  },
+  {
+   "shot": "S07",
+   "which": "mid",
+   "frame": 810,
+   "file": "S07_mid_0810.png",
+   "seconds": 35.4
+  },
+  {
+   "shot": "S08",
+   "which": "mid",
+   "frame": 930,
+   "file": "S08_mid_0930.png",
+   "seconds": 31.9
+  },
+  {
+   "shot": "S09",
+   "which": "mid",
+   "frame": 1050,
+   "file": "S09_mid_1050.png",
+   "seconds": 42.9
+  },
+  {
+   "shot": "S10",
+   "which": "mid",
+   "frame": 1170,
+   "file": "S10_mid_1170.png",
+   "seconds": 51.4
+  },
+  {
+   "shot": "S13",
+   "which": "mid",
+   "frame": 1575,
+   "file": "S13_mid_1575.png",
+   "seconds": 33.8
+  },
+  {
+   "shot": "S14",
+   "which": "mid",
+   "frame": 1725,
+   "file": "S14_mid_1725.png",
+   "seconds": 31.0
+  },
+  {
+   "shot": "S15",
+   "which": "mid",
+   "frame": 1875,
+   "file": "S15_mid_1875.png",
+   "seconds": 31.1
+  },
+  {
+   "shot": "S23",
+   "which": "mid",
+   "frame": 3075,
+   "file": "S23_mid_3075.png",
+   "seconds": 42.6
+  },
+  {
+   "shot": "S24",
+   "which": "mid",
+   "frame": 3225,
+   "file": "S24_mid_3225.png",
+   "seconds": 32.1
   }
  ]
 }

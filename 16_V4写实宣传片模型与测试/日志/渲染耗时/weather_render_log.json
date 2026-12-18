@@ -13,43 +13,43 @@
    "frame": 1350,
    "camera": "V4_静帧相机",
    "file": "1350.png",
-   "seconds": 45.5
+   "seconds": 66.2
   },
   {
    "frame": 1440,
    "camera": "V4_静帧相机",
    "file": "1440.png",
-   "seconds": 47.4
+   "seconds": 60.6
   },
   {
    "frame": 1590,
    "camera": "V4_静帧相机",
    "file": "1590.png",
-   "seconds": 51.9
+   "seconds": 64.2
   },
   {
    "frame": 1650,
    "camera": "V4_静帧相机",
    "file": "1650.png",
-   "seconds": 52.9
+   "seconds": 65.7
   },
   {
    "frame": 1800,
    "camera": "V4_静帧相机",
    "file": "1800.png",
-   "seconds": 58.0
+   "seconds": 74.1
   },
   {
    "frame": 1950,
    "camera": "V4_静帧相机",
    "file": "1950.png",
-   "seconds": 63.7
+   "seconds": 69.1
   },
   {
    "frame": 2100,
    "camera": "V4_静帧相机",
    "file": "2100.png",
-   "seconds": 63.4
+   "seconds": 77.6
   }
  ]
 }

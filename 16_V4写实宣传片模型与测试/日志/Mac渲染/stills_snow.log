@@ -278,3 +278,61 @@ shot S24 mid 3225 46.9
 Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
 
 Blender quit
+00:00.727  blend            | Read blend: "/Users/zhanghao/Documents/图片渲染/fuyang-normal-university-west-lake-3d-assets/16_V4写实宣传片模型与测试/雪天/西湖校区3D模型_V4_雪天.blend"
+00:48.484  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/panorama.png'
+view panorama 46.7
+01:20.689  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/north_gate.png'
+view north_gate 31.7
+01:50.772  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/jingxing.png'
+view jingxing 29.7
+02:57.151  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/library.png'
+view library 66.0
+04:14.149  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/duxing.png'
+view duxing 76.6
+05:20.581  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/gongxing.png'
+view gongxing 66.0
+05:57.770  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/south_gate.png'
+view south_gate 36.8
+06:40.520  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/close_north_gate.png'
+view close_north_gate 42.4
+07:18.283  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/close_jingxing.png'
+view close_jingxing 37.4
+07:48.313  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/close_library.png'
+view close_library 29.7
+08:20.600  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/close_south_gate.png'
+view close_south_gate 31.9
+09:09.934  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/close_zhengxing.png'
+view close_zhengxing 48.9
+09:47.674  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/close_gongxing.png'
+view close_gongxing 37.3
+10:42.711  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/close_duxing.png'
+view close_duxing 54.6
+11:31.273  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/S03_mid_0345.png'
+shot S03 mid 345 48.5
+12:11.192  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/S04_mid_0450.png'
+shot S04 mid 450 39.8
+12:50.105  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/S05_mid_0570.png'
+shot S05 mid 570 38.9
+13:40.863  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/S06_mid_0690.png'
+shot S06 mid 690 50.6
+14:17.651  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/S07_mid_0810.png'
+shot S07 mid 810 36.7
+15:10.664  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/S08_mid_0930.png'
+shot S08 mid 930 52.9
+16:29.744  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/S09_mid_1050.png'
+shot S09 mid 1050 79.0
+18:25.211  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/S10_mid_1170.png'
+shot S10 mid 1170 115.4
+19:13.866  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/S13_mid_1575.png'
+shot S13 mid 1575 48.5
+19:59.326  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/S14_mid_1725.png'
+shot S14 mid 1725 45.3
+20:41.787  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/S15_mid_1875.png'
+shot S15 mid 1875 42.4
+22:04.629  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/S23_mid_3075.png'
+shot S23 mid 3075 82.8
+23:08.561  render           | Saved: '/Users/zhanghao/xihu_v4_render/snow/S24_mid_3225.png'
+shot S24 mid 3225 63.9
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

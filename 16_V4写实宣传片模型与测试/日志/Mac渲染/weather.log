@@ -52,3 +52,21 @@ frame 2100 V4_静帧相机 63.4
 Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
 
 Blender quit
+00:00.878  blend            | Read blend: "/Users/zhanghao/Documents/图片渲染/fuyang-normal-university-west-lake-3d-assets/16_V4写实宣传片模型与测试/连续晴转雪/西湖校区3D模型_V4_连续晴转雪_120秒.blend"
+01:08.740  render           | Saved: '/Users/zhanghao/xihu_v4_render/weather/1350.png'
+frame 1350 V4_静帧相机 66.2
+02:09.462  render           | Saved: '/Users/zhanghao/xihu_v4_render/weather/1440.png'
+frame 1440 V4_静帧相机 60.6
+03:13.738  render           | Saved: '/Users/zhanghao/xihu_v4_render/weather/1590.png'
+frame 1590 V4_静帧相机 64.2
+04:19.503  render           | Saved: '/Users/zhanghao/xihu_v4_render/weather/1650.png'
+frame 1650 V4_静帧相机 65.7
+05:33.710  render           | Saved: '/Users/zhanghao/xihu_v4_render/weather/1800.png'
+frame 1800 V4_静帧相机 74.1
+06:42.850  render           | Saved: '/Users/zhanghao/xihu_v4_render/weather/1950.png'
+frame 1950 V4_静帧相机 69.1
+08:00.435  render           | Saved: '/Users/zhanghao/xihu_v4_render/weather/2100.png'
+frame 2100 V4_静帧相机 77.6
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

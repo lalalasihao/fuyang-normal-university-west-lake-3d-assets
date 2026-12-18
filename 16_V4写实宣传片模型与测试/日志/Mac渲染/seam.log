@@ -370,3 +370,127 @@ frame 1380 V4_S11_S12 23.5
 Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
 
 Blender quit
+00:00.793  blend            | Read blend: "/Users/zhanghao/Documents/图片渲染/fuyang-normal-university-west-lake-3d-assets/16_V4写实宣传片模型与测试/连续晴转雪/西湖校区3D模型_V4_连续晴转雪_120秒.blend"
+00:45.893  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1321.png'
+frame 1321 V4_S11_S12 44.1
+01:26.946  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1322.png'
+frame 1322 V4_S11_S12 40.9
+02:08.029  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1323.png'
+frame 1323 V4_S11_S12 41.1
+02:41.497  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1324.png'
+frame 1324 V4_S11_S12 33.3
+03:13.610  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1325.png'
+frame 1325 V4_S11_S12 32.1
+03:47.928  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1326.png'
+frame 1326 V4_S11_S12 34.2
+04:19.794  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1327.png'
+frame 1327 V4_S11_S12 31.9
+04:51.426  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1328.png'
+frame 1328 V4_S11_S12 31.5
+05:21.361  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1329.png'
+frame 1329 V4_S11_S12 29.9
+05:50.791  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1330.png'
+frame 1330 V4_S11_S12 29.4
+06:20.509  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1331.png'
+frame 1331 V4_S11_S12 29.7
+06:51.177  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1332.png'
+frame 1332 V4_S11_S12 30.6
+07:21.366  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1333.png'
+frame 1333 V4_S11_S12 30.1
+07:50.768  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1334.png'
+frame 1334 V4_S11_S12 29.3
+08:22.192  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1335.png'
+frame 1335 V4_S11_S12 31.4
+08:55.814  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1336.png'
+frame 1336 V4_S11_S12 33.6
+09:28.872  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1337.png'
+frame 1337 V4_S11_S12 33.0
+10:00.017  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1338.png'
+frame 1338 V4_S11_S12 31.1
+10:31.466  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1339.png'
+frame 1339 V4_S11_S12 31.4
+11:03.225  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1340.png'
+frame 1340 V4_S11_S12 31.7
+11:44.842  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1341.png'
+frame 1341 V4_S11_S12 41.5
+12:29.310  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1342.png'
+frame 1342 V4_S11_S12 44.4
+13:08.480  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1343.png'
+frame 1343 V4_S11_S12 39.0
+13:42.459  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1344.png'
+frame 1344 V4_S11_S12 33.9
+14:13.008  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1345.png'
+frame 1345 V4_S11_S12 30.4
+14:42.598  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1346.png'
+frame 1346 V4_S11_S12 29.5
+15:14.444  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1347.png'
+frame 1347 V4_S11_S12 31.8
+15:46.734  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1348.png'
+frame 1348 V4_S11_S12 32.2
+16:16.795  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1349.png'
+frame 1349 V4_S11_S12 30.0
+16:46.412  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1350.png'
+frame 1350 V4_S11_S12 29.6
+17:17.537  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1351.png'
+frame 1351 V4_S11_S12 31.1
+17:49.853  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1352.png'
+frame 1352 V4_S11_S12 32.2
+18:23.085  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1353.png'
+frame 1353 V4_S11_S12 33.2
+19:00.550  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1354.png'
+frame 1354 V4_S11_S12 37.4
+19:34.258  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1355.png'
+frame 1355 V4_S11_S12 33.7
+20:06.773  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1356.png'
+frame 1356 V4_S11_S12 32.5
+20:44.729  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1357.png'
+frame 1357 V4_S11_S12 37.9
+21:45.751  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1358.png'
+frame 1358 V4_S11_S12 61.0
+22:19.539  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1359.png'
+frame 1359 V4_S11_S12 33.6
+22:53.003  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1360.png'
+frame 1360 V4_S11_S12 33.5
+23:29.915  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1361.png'
+frame 1361 V4_S11_S12 36.8
+24:08.527  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1362.png'
+frame 1362 V4_S11_S12 38.5
+24:42.602  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1363.png'
+frame 1363 V4_S11_S12 34.0
+25:15.383  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1364.png'
+frame 1364 V4_S11_S12 32.7
+25:48.696  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1365.png'
+frame 1365 V4_S11_S12 33.3
+26:21.439  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1366.png'
+frame 1366 V4_S11_S12 32.7
+26:55.130  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1367.png'
+frame 1367 V4_S11_S12 33.6
+27:29.248  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1368.png'
+frame 1368 V4_S11_S12 34.1
+27:58.798  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1369.png'
+frame 1369 V4_S11_S12 29.4
+28:27.917  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1370.png'
+frame 1370 V4_S11_S12 29.1
+29:00.879  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1371.png'
+frame 1371 V4_S11_S12 32.9
+29:34.494  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1372.png'
+frame 1372 V4_S11_S12 33.6
+30:09.724  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1373.png'
+frame 1373 V4_S11_S12 35.1
+30:40.979  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1374.png'
+frame 1374 V4_S11_S12 31.1
+31:17.020  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1375.png'
+frame 1375 V4_S11_S12 36.1
+31:56.681  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1376.png'
+frame 1376 V4_S11_S12 39.5
+32:34.566  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1377.png'
+frame 1377 V4_S11_S12 37.9
+33:06.511  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1378.png'
+frame 1378 V4_S11_S12 31.8
+33:38.114  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1379.png'
+frame 1379 V4_S11_S12 31.5
+34:11.545  render           | Saved: '/Users/zhanghao/xihu_v4_render/seam/1380.png'
+frame 1380 V4_S11_S12 33.4
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit
