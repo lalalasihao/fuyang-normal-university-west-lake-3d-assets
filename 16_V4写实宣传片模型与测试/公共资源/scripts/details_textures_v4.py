@@ -84,15 +84,15 @@ def banner(path, chars, Wm=3.5, Hm=26.5, ppm=160, seed=1):
     Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).save(path, quality=92)
 
 
-def led(path, Wm=26.0, Hm=1.6, ppm=150, dot=4):
-    """红色点阵屏：先按点距画低分辨率字，再放大成圆点。"""
+def led(path, Wm=26.0, Hm=1.6, ppm=150, dot=4, groups=("厚德", "博学", "自胜", "勤行"), size=0.62):
+    """红色点阵屏：先按点距画低分辨率字，再放大成圆点。groups 每组等分屏宽居中排列。"""
     W, H = int(Wm * ppm), int(Hm * ppm)
     gw, gh = W // dot, H // dot
+    W, H = gw * dot, gh * dot
     txt = Image.new("L", (gw, gh), 0)
     d = ImageDraw.Draw(txt)
-    ch_h = int(gh * 0.62)
+    ch_h = int(gh * size)
     f = ImageFont.truetype(FONT, ch_h)
-    groups = ["厚德", "博学", "自胜", "勤行"]
     for i, g in enumerate(groups):
         bb = d.textbbox((0, 0), g, font=f)
         cx = gw * (i + 0.5) / len(groups)
@@ -127,7 +127,7 @@ def skin(src, dst):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    only = set(sys.argv[1:]) or {"flag", "banner", "led", "skin"}
+    only = set(sys.argv[1:]) or {"flag", "banner", "led", "led_dx", "skin"}
     if "flag" in only:
         flag(os.path.join(OUT, "国旗.png"))
     if "banner" in only:
@@ -135,6 +135,8 @@ def main():
         banner(os.path.join(OUT, "景行楼条幅_右.jpg"), "敦品励学明辨笃行", seed=2)
     if "led" in only:
         led(os.path.join(OUT, "景行楼电子屏.png"))
+    if "led_dx" in only:   # 笃行楼（新材料工科实验实训中心）入口电子屏，照片 010
+        led(os.path.join(OUT, "笃行楼电子屏.png"), Wm=8.4, Hm=0.7, groups=("阜阳师范大学欢迎您",), size=0.7)
     if "skin" in only:
         src = os.path.join(V4, "公共资源", "textures", "v4_cc0_17")
         for p in ("P10", "P15"):

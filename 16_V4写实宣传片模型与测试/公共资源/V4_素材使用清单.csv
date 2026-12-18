@@ -56,5 +56,6 @@
 16_V4写实宣传片模型与测试/公共资源/textures/v4_details/景行楼条幅_右.jpg,程序生成贴图,本项目自制（details_textures_v4.py，文字用文泉驿正黑）,景行楼右侧条幅“敦品 励学 明辨 笃行”
 16_V4写实宣传片模型与测试/公共资源/字幕/*.png,程序生成字幕图,本项目自制（captions_v4.py，文泉驿正黑）,片名、楼名、片尾字幕（后期叠加）
 16_V4写实宣传片模型与测试/公共资源/textures/v4_details/景行楼电子屏.png,程序生成贴图,本项目自制（details_textures_v4.py，文字用文泉驿正黑）,景行楼门洞入口上方红字点阵电子屏“厚德 博学 自胜 勤行”
+16_V4写实宣传片模型与测试/公共资源/textures/v4_details/笃行楼电子屏.png,程序生成贴图,本项目自制（details_textures_v4.py led_dx，文字用文泉驿正黑）,笃行楼（新材料工科实验实训中心）院内入口上方红字点阵电子屏“阜阳师范大学欢迎您”（照片 010）
 16_V4写实宣传片模型与测试/公共资源/textures/v4_details/P10_diffuse_肤色.jpg,17 目录贴图的修改版,CC0 1.0（由 17 目录 P10 贴图调整肤色，details_textures_v4.py）,P10 灰色大衣男子脸部压暗偏暖（替换 v4_cc0_17/P10_diffuse.jpg）
 16_V4写实宣传片模型与测试/公共资源/textures/v4_details/P15_diffuse_肤色.jpg,17 目录贴图的修改版,CC0 1.0（由 17 目录 P15 贴图调整肤色，details_textures_v4.py）,P15 脸部压暗偏暖（替换 v4_cc0_17/P15_diffuse.jpg）
