@@ -1,6 +1,6 @@
 e503f85250b54b784bf2f444d3001913031be368e77622836ed94aae1695417d  ./.gitignore
 557263507bb2d927c7d9d495366a7976de4ac0414d0d8c2df299b09e24552379  ./Mac渲染说明.md
-a81b807ced61a4e557a418ee33d456c61f168fbd8a416340f74177418f334ae7  ./README.md
+0c4e230a556488c70f7c8543fca3cd873357aedbb888c2206ebd17be00b8ee70  ./README.md
 2bd5636526e0fa85aa8b66bd110cda438493b628a7d4635be28c8f14ee17bb79  ./公共资源/V4_材质贴图映射.csv
 a8f9edebc5c455fa21598cbb8212c345cd0ac20f1219b0b0e36bee4eb058b9ca  ./公共资源/V4_素材使用清单.csv
 7ccf8b70d44ef3b5203af3ab3daa284095b3e0de866344903e969d3b9b91585b  ./公共资源/scripts/animation.py
@@ -9,7 +9,7 @@ a8f9edebc5c455fa21598cbb8212c345cd0ac20f1219b0b0e36bee4eb058b9ca  ./公共资源
 ccb729dc88df9d8ff9251c411cea5739fe4982ea60eb0bd19d98f0e1044d8b1d  ./公共资源/scripts/audio_v4.sh
 be2d4e1f5b2d5e41414b24dd53e962e278975aa6969ec90b1dc8f89e3cc8e0ef  ./公共资源/scripts/build_campus.py
 9524170c856032fa374d0201cc3437c3f89b2588be62311aae03832aa8eace05  ./公共资源/scripts/camera_v4.py
-319a11923218d9d7f4dd40381a63503474d6b41705215e4c5f14792e7032fa66  ./公共资源/scripts/captions_v4.py
+9400dcdde9e9e80d683beb2bc0938fc102cffb58b3f61a32e1316f51d5a0def6  ./公共资源/scripts/captions_v4.py
 3e3428c3a3f75b546ea5040baa47a99eb9572629f4a030083476b85d70c65add  ./公共资源/scripts/city_v3.py
 9294e2b017dcd17e0816dccf258412629433f834b934ca133e9caf5ca3715a05  ./公共资源/scripts/compare_v4.py
 831ea7da1476675438cfe75efc0985957ba25dc0f751a5af6ae2d4acb751cc8f  ./公共资源/scripts/details_textures_v4.py
@@ -31,7 +31,7 @@ ceb5a61a72252ffe9b40dd306a51c3c4f79e82c8210cd2ee509b46869cb7d213  ./公共资源
 a85e9d68c0d073da9e8eb8713dca6e9dc9a01170bd9ff4ee2f1cdbfba83cd1e7  ./公共资源/scripts/qc_camera_v4.py
 af4e963bfc651cf2021dbeace45635f6d4c298dc6c9720db705ccfadfe549516  ./公共资源/scripts/realism.py
 8136cd8cbfc8a34a23959fb7882a2afb2a9ce682060085060143df1c0347ecaa  ./公共资源/scripts/render_mac_v4.sh
-8c40a32c5b5b9eebf468f8bf4e18efdf0d418a05876c8d6dd08aac5d6f884d00  ./公共资源/scripts/render_server_v4.sh
+13a065d5a9b679472dd458dc11a88bd8b5b76b3e42c0201e3eb39d67c8e27d3f  ./公共资源/scripts/render_server_v4.sh
 cb88a6c86ab02113f4f02e3a0cb9744d30a9310186f7a3bb8b5febfb9dd149a4  ./公共资源/scripts/render_v4.py
 928ee36be80f140d8678c4ba2385df58883039795fb460082ac2bbba22b392fd  ./公共资源/scripts/round3_v4.py
 f3afdade8682f23a61605eaf5849b492e1675129c35d0ca3a517b4b466994253  ./公共资源/scripts/round4_v4.py

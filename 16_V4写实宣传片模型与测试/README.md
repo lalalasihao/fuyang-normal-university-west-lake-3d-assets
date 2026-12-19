@@ -4,7 +4,7 @@ V4 在 V3 的同一套几何上，实际接入了 13 目录的 PBR 材质、HDRI
 
 本目录现在提交的是**三个 V4 Blender 工程、全部制作和渲染脚本、相机检查和素材清单**。云端没有 GPU，CPU 出图太慢，所以 54 张预览、7 张天气关键帧、26 镜首中尾、测试视频和 4K 正式片都改在你的 Mac 上用 Cycles + Metal 渲染：步骤、参数和给 Mac 上 Claude Code 的提示词见 **[Mac渲染说明.md](Mac渲染说明.md)**。4K 正式片等你审核样片后再渲染。
 
-> **现状（第八轮，2026-12-19）**：前面是 **14 秒建模片头**（楼宇长出来 → 白模转实景 → 全校楼名标注 → 接正片），正片精简为 **28 个分镜、122 秒**（最后 2 秒是片尾余韵），全片 136 秒；楼名字幕下有学院小字。最新的 720p / 15 fps 全片预览在服务器上渲染（见下面“第四至第七轮”和“第八轮”）。下文第 1–4 节和 4K 渲染命令里的“26 镜 / S01–S26 / 3600 帧”是第三轮以前的说法，镜头表以 `公共资源/scripts/round8_v4.py` 的 SHOTS 和 `公共资源/相机轨迹/V4_实际相机轨迹_分镜汇总.json` 为准。
+> **现状（第八轮，2026-12-19）**：前面是 **14 秒建模片头**（楼宇长出来 → 白模转实景 → 全校楼名标注 → 接正片），正片精简为 **28 个分镜、122 秒**（最后 2 秒是片尾余韵），全片 136 秒；楼名字幕下有学院小字。最新的 720p / 15 fps 全片预览在服务器上渲染（见下面“第四至第七轮”和“第八轮”）。下文第 1–4 节里的“26 镜 / S01–S26 / 3600 帧”是第三轮以前的说法，镜头表以 `公共资源/scripts/round8_v4.py` 的 SHOTS 和 `公共资源/相机轨迹/V4_实际相机轨迹_分镜汇总.json` 为准；第 6 节的 4K 脚本已按第八轮更新。
 
 > 本版本是根据公开照片、卫星图和官方平面图做的三维重建，不是学校官方宣传片，也不是实拍。片尾字幕写明“三维校园重建 · 非实景拍摄”。
 
@@ -206,25 +206,29 @@ Mac 渲染预览后，对照 06 目录的一镜到底实拍视频（`阜阳师�
 ```bash
 cd 16_V4写实宣传片模型与测试/公共资源/scripts
 export BLENDER=~/apps/blender-5.3.1-linux-x64/blender
-export OUT=~/xihu_v4_4k/full                        # 输出放在仓库外面，否则 3600 张 4K PNG 会混进仓库和 SHA256SUMS
+export PATH=~/apps/xihu-v4-ffmpeg-verified/bin:$PATH   # 需要 libx265、libx264、xfade
+export OUT=~/xihu_v4_4k/full                        # 输出放在仓库外面，否则 4K PNG 会混进仓库和 SHA256SUMS
 
 bash render_server_v4.sh check            # 1. 记录 nvidia-smi、驱动、CUDA、Blender 版本，逐卡检查空闲显存和占用进程
 bash render_server_v4.sh bench 1 128      # 2. 在 GPU1 上用 6 个代表性帧做 4K 性能测试，结果写入 日志/
 # —— 等你审核样片后 ——
-bash render_server_v4.sh shot S01 1 128   # 3. 单镜头渲染（断点续渲，可随时中断再继续）
-bash render_server_v4.sh all 1 128        #    或全部 26 镜
-AUDIO=../../测试视频/V4_试听音轨_A01配乐_A02风声.wav bash render_server_v4.sh encode   # 4. 4K H.265 + 1080p H.264
+bash render_server_v4.sh intro 1 128      # 3. 片头（断点续渲）
+bash render_server_v4.sh shot C01 1 128   #    正片单镜头 C01–C28（断点续渲，可随时中断再继续）
+bash render_server_v4.sh all 1 128        #    或片头 + 全部 28 镜
+bash render_server_v4.sh status           # 4. 核对帧数：片头白模 270、实景 240、标注 420，正片 3660
+bash render_server_v4.sh encode           # 5. 合成 4K H.265 + 1080p H.264，母版和字幕版各一份，带配乐
 ```
 
-**第七轮以后的注意事项（脚本尚未更新，正式渲染前要补）**：
-- `shot` / `all` 仍按 15 目录 JSON 的 S01–S26 帧范围分段渲染。帧范围首尾相接覆盖 1–3600，相机由时间轴标记决定，所以渲出来是新的 36 镜，只是输出目录名还是 S01–S26。
-- 第八轮正片是 3660 帧：`all` 按 S01–S26 分段只到第 3600 帧，还要补渲第 3601–3660 帧（`render_v4.py ... --frames 3601-3660`）。
-- `all` 不包含片头。4K 片头需要另外三步（命令同 `日志/服务器渲染_第八轮预览/r8setup.sh`，分辨率改 3840x2160）：用 `intro_v4.py` 生成 `_片头_clay.blend` / `_片头_real.blend`，分别渲第 1–270 帧和第 181–420 帧；`captions_v4.py intro_labels <labels.json> <目录> 3840x2160` 生成标注图；合成方法见同目录 `enc.sh`（30 fps 时交叉淡化是 6–9 秒）。
-- `encode` 还没有接片头，配乐要用 `audio_v4.sh` 第八轮重新生成的 136 秒版本。4K 总帧数 3660 + 420 + 重叠 90 帧，比原来 3600 帧多约 16%。
+**第八轮更新后的脚本（2026-12-19）**：
+- `shot` / `all` 按 `公共资源/相机轨迹/V4_实际相机轨迹_分镜汇总.json`（round8 recut 导出）的 28 镜 C01–C28 分段，覆盖第 1–3660 帧，含第 3601–3660 帧片尾余韵。15 目录的 S01–S26 不再使用。
+- `intro`：用 `intro_v4.py` 在 `晴天/` 生成 `_片头_clay.blend`、`_片头_real.blend`（晴天工程或脚本更新后自动重建），白模渲第 1–270 帧、实景渲第 181–420 帧，输出到 `$OUT/intro_clay`、`$OUT/intro_real`；再用 `captions_v4.py intro_labels` 生成 4K 楼名标注 `$OUT/intro_labels`（要 Pillow，`PY=` 可指定 python）。两个片头工程只在服务器上临时用，不要提交，渲完可删。
+- `encode` 一次出四个文件：`西湖校区_V4_晴雪之间_{4K,1080p}_30fps.mp4`（无字幕母版：片头 6–9 s 白模→实景交叉淡化 + 正片）和对应的 `_字幕版.mp4`（片头叠楼名标注，正片烧楼名字幕、片名、片尾署名，`captions_v4.py burn` 的第三个参数 14 = 正片起始秒）。配乐默认用仓库里第八轮的 136 s 音轨（`AUDIO=none` 出无声版），并复制发布用 SRT。
+- 4K 总帧数：片头 270 + 240 + 正片 3660 = 4170 帧，比原来 3600 帧多约 16%。
+- 这套流程在 Mac 上用 320×180 假帧完整空跑过（status、encode、标注和字幕时间点都核对过），还没用真实 4K 帧跑过。
 
 - 默认只用 GPU1（`CUDA_VISIBLE_DEVICES` 按 PCI 顺序）。脚本发现该卡上有其他进程、或空闲显存小于 18 GiB 时会**拒绝渲染，不会结束任何进程**；确认后可设 `FORCE=1`。两张卡的显存不会合并，场景必须能放进一张卡。
-- 输出每镜一个目录，PNG（`FORMAT=EXR` 改为 16 位 EXR），已存在的帧会跳过。
-- 正式参数：3840×2160、30 fps、3600 帧、Cycles OptiX、建议 128 采样 + 降噪（OptiX 或 OIDN 均可）（以 bench 结果为准）。
+- 输出每镜一个目录，PNG（`FORMAT=EXR` 改为 16 位 EXR，但 `encode` 只接 PNG），已存在的帧会跳过。
+- 正式参数：3840×2160、30 fps、片头 510 帧 + 正片 3660 帧、Cycles OptiX、建议 128 采样 + 降噪（OptiX 或 OIDN 均可）（以 bench 结果为准）。
 - 配乐 A01《Wholesome》为 Kevin MacLeod 作品，CC BY 4.0，片尾和说明须署名；A02 风声为 CC0。
 
 ## 7. 重新生成 .blend

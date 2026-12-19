@@ -3,6 +3,7 @@
   python captions_v4.py make                       # 由下方 CAPTIONS 生成 公共资源/字幕/*.png（3840×2160 透明图，需要 Pillow）
                                                     # 同时写 V4_字幕.json（时间表）和 测试视频/V4_字幕.srt（发布用字幕文件）
   python captions_v4.py burn <输入.mp4> <输出.mp4>   # 把字幕叠进视频（只用标准库 + ffmpeg 的 overlay/fade，不需要 libass）
+  python captions_v4.py burn <全片.mp4> <输出.mp4> 14  # 第三个参数 = 正片在输入视频里的起始秒（全片含 14 s 片头时填 14）
 
 字幕只标注已核实的楼名（09_补充核对资料/校门与楼宇定位核对说明.md、15 目录分镜表的 subject 栏）；
 同一栋楼只在第一次出现时标注，晴转雪过渡段（S12–S16）和雪后重复镜头不再标，避免画面一直有字。
@@ -13,7 +14,7 @@ https://www.fynu.edu.cn/xywh1/dllymm.htm，个别学院在搬迁，正式发布�
 第八轮：分镜精简为 28 镜（round8_v4.py），片头缩到 14 s，正片 122 s。雪景里白字压在白雪上看不清：所有字幕后面的暗色晕染
 加深加大（楼名左下角、片尾整条横带），学院小字放大到 62 px 并加细描边；字幕在镜头里多停一点（切入后 0.25 s 出、切出前 0.25 s 收完）。
 片头标注按画面位置自动避让（框不压框、不压别的楼的圆点），更早出现、更久停留。
-  python captions_v4.py intro_labels <片头.labels.json> <输出目录> <宽>x<高>   # 片头楼名标注的透明 PNG 序列（第 1–480 帧）
+  python captions_v4.py intro_labels <片头.labels.json> <输出目录> <宽>x<高>   # 片头楼名标注的透明 PNG 序列（第 1–420 帧）
 burn 先把 PNG 缩放到视频尺寸，所以 480p 分镜动画、1080p、4K 用同一套字幕图。
 """
 import json
@@ -120,18 +121,19 @@ def make():
     print("captions:", len(rows), "->", DIR)
 
 
-def burn(src, dst):
+def burn(src, dst, offset=0.0):
+    """把字幕图叠到 src 上。offset = 正片在 src 里的起始秒（全片含片头时为 INTRO），时间表本身以正片 0 s 起算。"""
     rows = json.load(open(TABLE, encoding="utf-8"))
     probe = subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
                                      "stream=width,height:format=duration", "-of", "json", src])
     pj = json.loads(probe)
     vw, vh = pj["streams"][0]["width"], pj["streams"][0]["height"]
     dur = float(pj["format"]["duration"])
-    rows = [r for r in rows if r["start"] < dur]
+    rows = [r for r in rows if r["start"] + offset < dur]
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", src]
     chain, last = [], "0:v"
     for k, r in enumerate(rows, 1):
-        a, b, fd = r["start"], min(r["end"], dur), r["fade"]
+        a, b, fd = r["start"] + offset, min(r["end"] + offset, dur), r["fade"]
         cmd += ["-loop", "1", "-framerate", str(FPS), "-t", f"{b + 0.1:.3f}", "-i", os.path.join(DIR, r["png"])]
         chain.append(f"[{k}:v]scale={vw}:{vh}:flags=lanczos,format=rgba,"
                      f"fade=t=in:st={a:.3f}:d={fd}:alpha=1,fade=t=out:st={b - fd:.3f}:d={fd}:alpha=1[c{k}]")
@@ -245,4 +247,4 @@ if __name__ == "__main__":
     elif sys.argv[1] == "intro_labels":
         intro_labels(sys.argv[2], sys.argv[3], sys.argv[4])
     elif sys.argv[1] == "burn":
-        burn(sys.argv[2], sys.argv[3])
+        burn(sys.argv[2], sys.argv[3], float(sys.argv[4]) if len(sys.argv) > 4 else 0.0)
