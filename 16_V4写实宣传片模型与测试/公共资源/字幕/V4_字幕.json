@@ -13,114 +13,199 @@
   "png": "title.png"
  },
  {
-  "id": "name_S02",
-  "start": 6.5,
-  "end": 9.6,
+  "id": "name_C02",
+  "start": 5.85,
+  "end": 8.15,
   "lines": [
    "北门"
   ],
   "kind": "name",
-  "fade": 0.45,
-  "png": "name_S02.png"
+  "fade": 0.4,
+  "png": "name_C02.png"
  },
  {
-  "id": "name_S04",
-  "start": 13.5,
-  "end": 16.6,
+  "id": "name_C04",
+  "start": 11.35,
+  "end": 13.65,
   "lines": [
-   "景行楼"
+   "景行楼",
+   "外国语学院 · 法学院"
   ],
   "kind": "name",
-  "fade": 0.45,
-  "png": "name_S04.png"
+  "fade": 0.4,
+  "png": "name_C04.png"
  },
  {
-  "id": "name_S06",
-  "start": 21.5,
-  "end": 24.6,
+  "id": "name_C05",
+  "start": 14.35,
+  "end": 16.65,
   "lines": [
-   "正行楼"
+   "体育馆"
   ],
   "kind": "name",
-  "fade": 0.45,
-  "png": "name_S06.png"
+  "fade": 0.4,
+  "png": "name_C05.png"
  },
  {
-  "id": "name_S07",
-  "start": 25.5,
-  "end": 28.6,
+  "id": "name_C06",
+  "start": 17.35,
+  "end": 19.65,
+  "lines": [
+   "西操场"
+  ],
+  "kind": "name",
+  "fade": 0.4,
+  "png": "name_C06.png"
+ },
+ {
+  "id": "name_C07",
+  "start": 20.35,
+  "end": 22.65,
+  "lines": [
+   "正行楼",
+   "行政办公综合楼"
+  ],
+  "kind": "name",
+  "fade": 0.4,
+  "png": "name_C07.png"
+ },
+ {
+  "id": "name_C08",
+  "start": 23.35,
+  "end": 25.65,
   "lines": [
    "逸夫图书馆"
   ],
   "kind": "name",
-  "fade": 0.45,
-  "png": "name_S07.png"
+  "fade": 0.4,
+  "png": "name_C08.png"
  },
  {
-  "id": "name_S08",
-  "start": 29.5,
-  "end": 32.6,
+  "id": "name_C09",
+  "start": 26.35,
+  "end": 28.65,
   "lines": [
-   "田径场"
+   "南秀园"
   ],
   "kind": "name",
-  "fade": 0.45,
-  "png": "name_S08.png"
+  "fade": 0.4,
+  "png": "name_C09.png"
  },
  {
-  "id": "name_S09",
-  "start": 33.5,
-  "end": 36.6,
+  "id": "name_C10",
+  "start": 29.35,
+  "end": 31.65,
   "lines": [
    "追梦桥"
   ],
   "kind": "name",
-  "fade": 0.45,
-  "png": "name_S09.png"
+  "fade": 0.4,
+  "png": "name_C10.png"
  },
  {
-  "id": "name_S10",
-  "start": 37.5,
-  "end": 40.6,
+  "id": "name_C11",
+  "start": 32.35,
+  "end": 34.65,
   "lines": [
-   "笃行楼"
+   "博雅西苑",
+   "学生宿舍 · 信园食堂"
   ],
   "kind": "name",
-  "fade": 0.45,
-  "png": "name_S10.png"
+  "fade": 0.4,
+  "png": "name_C11.png"
  },
  {
-  "id": "name_S11",
-  "start": 41.5,
-  "end": 44.6,
+  "id": "name_C12",
+  "start": 35.35,
+  "end": 37.65,
+  "lines": [
+   "笃行楼",
+   "物理与电子工程学院 · 计算机与信息工程学院"
+  ],
+  "kind": "name",
+  "fade": 0.4,
+  "png": "name_C12.png"
+ },
+ {
+  "id": "name_C13",
+  "start": 38.35,
+  "end": 40.65,
+  "lines": [
+   "躬行楼",
+   "数学、计算机、化学、生物等学院教学实验楼"
+  ],
+  "kind": "name",
+  "fade": 0.4,
+  "png": "name_C13.png"
+ },
+ {
+  "id": "name_C14",
+  "start": 41.35,
+  "end": 44.65,
   "lines": [
    "南门"
   ],
   "kind": "name",
-  "fade": 0.45,
-  "png": "name_S11.png"
+  "fade": 0.4,
+  "png": "name_C14.png"
  },
  {
-  "id": "name_S23",
-  "start": 100.5,
-  "end": 103.6,
+  "id": "name_C16",
+  "start": 50.35,
+  "end": 52.65,
   "lines": [
-   "躬行楼"
+   "汉风楼",
+   "美术学院 · 历史文化与旅游学院"
   ],
   "kind": "name",
-  "fade": 0.45,
-  "png": "name_S23.png"
+  "fade": 0.4,
+  "png": "name_C16.png"
  },
  {
-  "id": "name_S24",
-  "start": 105.5,
-  "end": 108.6,
+  "id": "name_C17",
+  "start": 53.35,
+  "end": 55.65,
+  "lines": [
+   "谨园",
+   "学生食堂"
+  ],
+  "kind": "name",
+  "fade": 0.4,
+  "png": "name_C17.png"
+ },
+ {
+  "id": "name_C20",
+  "start": 64.35,
+  "end": 66.65,
+  "lines": [
+   "书林广场"
+  ],
+  "kind": "name",
+  "fade": 0.4,
+  "png": "name_C20.png"
+ },
+ {
+  "id": "name_C27",
+  "start": 86.35,
+  "end": 88.65,
+  "lines": [
+   "博雅东苑",
+   "学生宿舍"
+  ],
+  "kind": "name",
+  "fade": 0.4,
+  "png": "name_C27.png"
+ },
+ {
+  "id": "name_C34",
+  "start": 107.35,
+  "end": 109.65,
   "lines": [
    "南操场"
   ],
   "kind": "name",
-  "fade": 0.45,
-  "png": "name_S24.png"
+  "fade": 0.4,
+  "png": "name_C34.png"
  },
  {
   "id": "credit",

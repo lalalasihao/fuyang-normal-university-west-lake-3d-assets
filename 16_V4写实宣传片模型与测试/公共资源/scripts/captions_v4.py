@@ -6,6 +6,11 @@
 
 字幕只标注已核实的楼名（09_补充核对资料/校门与楼宇定位核对说明.md、15 目录分镜表的 subject 栏）；
 同一栋楼只在第一次出现时标注，晴转雪过渡段（S12–S16）和雪后重复镜头不再标，避免画面一直有字。
+第五轮把 S13、S20、S21、S22 改拍新地点（汉风楼、南秀园、博雅东苑、体育馆），都是第一次出现，照常标注。
+第七轮重排为 36 镜（round7_v4.py），楼名按新镜头时间重标；学院楼下面加一行小字写所在学院（学校官网「道路楼宇命名」页，
+https://www.fynu.edu.cn/xywh1/dllymm.htm，个别学院在搬迁，正式发布前请学校核对）。谨园按官方平面图位置推定为扇形楼。
+片头 16 s 另渲（intro_v4.py），字幕时间表仍以正片 0 s 起算；SRT 发布字幕整体加 INTRO 秒。
+  python captions_v4.py intro_labels <片头.labels.json> <输出目录> <宽>x<高>   # 片头楼名标注的透明 PNG 序列（第 1–480 帧）
 burn 先把 PNG 缩放到视频尺寸，所以 480p 分镜动画、1080p、4K 用同一套字幕图。
 """
 import json
@@ -24,10 +29,17 @@ W, H = 3840, 2160
 FPS = 30
 
 # (镜头, 文字, 类型)。时间取镜头起止（分镜表 02_逐镜头执行表.csv）：楼名在切入后 0.5 s 淡入，切出前 0.4 s 淡出完毕
-SHOTS = {"S02": (6, 10), "S04": (13, 17), "S06": (21, 25), "S07": (25, 29), "S08": (29, 33), "S09": (33, 37),
-         "S10": (37, 41), "S11": (41, 50), "S23": (100, 105), "S24": (105, 110)}
-NAMES = [("S02", "北门"), ("S04", "景行楼"), ("S06", "正行楼"), ("S07", "逸夫图书馆"), ("S08", "田径场"),
-         ("S09", "追梦桥"), ("S10", "笃行楼"), ("S11", "南门"), ("S23", "躬行楼"), ("S24", "南操场")]
+# 第七轮：镜头起止秒（round7_v4.SHOTS 的帧号 ÷ 30）
+SHOTS = {"C02": (5.5, 8.5), "C04": (11, 14), "C05": (14, 17), "C06": (17, 20), "C07": (20, 23), "C08": (23, 26),
+         "C09": (26, 29), "C10": (29, 32), "C11": (32, 35), "C12": (35, 38), "C13": (38, 41), "C14": (41, 50),
+         "C16": (50, 53), "C17": (53, 56), "C20": (64, 67), "C27": (86, 89), "C34": (107, 110)}
+NAMES = [("C02", "北门"), ("C04", "景行楼", "外国语学院 · 法学院"), ("C05", "体育馆"), ("C06", "西操场"),
+         ("C07", "正行楼", "行政办公综合楼"), ("C08", "逸夫图书馆"), ("C09", "南秀园"), ("C10", "追梦桥"),
+         ("C11", "博雅西苑", "学生宿舍 · 信园食堂"), ("C12", "笃行楼", "物理与电子工程学院 · 计算机与信息工程学院"),
+         ("C13", "躬行楼", "数学、计算机、化学、生物等学院教学实验楼"), ("C14", "南门"),
+         ("C16", "汉风楼", "美术学院 · 历史文化与旅游学院"), ("C17", "谨园", "学生食堂"), ("C20", "书林广场"),
+         ("C27", "博雅东苑", "学生宿舍"), ("C34", "南操场")]
+INTRO = 16.0       # 片头秒数（intro_v4.FRAMES / 30）
 TITLE = (0.8, 5.4, ["晴雪之间", "阜阳师范大学西湖校区", "三维重建 · 非实景拍摄"])
 CREDIT = (114.0, 119.5, ["三维校园重建 · 非实景拍摄",
                          "配乐：Wholesome – Kevin MacLeod（incompetech.com），CC BY 4.0"])
@@ -35,10 +47,10 @@ CREDIT = (114.0, 119.5, ["三维校园重建 · 非实景拍摄",
 
 def _entries():
     out = [dict(id="title", start=TITLE[0], end=TITLE[1], lines=TITLE[2], kind="title", fade=0.8)]
-    for sid, name in NAMES:
+    for sid, name, *sub in NAMES:
         a, b = SHOTS[sid]
-        hold_end = min(b, a + 4.0) - 0.4          # S11 连续到 50 s，字只留 3.5 s 左右
-        out.append(dict(id=f"name_{sid}", start=a + 0.5, end=hold_end, lines=[name], kind="name", fade=0.45))
+        hold_end = min(b, a + 4.0) - 0.35         # 南门连续到 50 s，字只留 3.5 s 左右
+        out.append(dict(id=f"name_{sid}", start=a + 0.35, end=hold_end, lines=[name] + sub, kind="name", fade=0.4))
     out.append(dict(id="credit", start=CREDIT[0], end=CREDIT[1], lines=CREDIT[2], kind="credit", fade=0.8))
     return out
 
@@ -53,13 +65,15 @@ def make():
         d = ImageDraw.Draw(im)
         if e["kind"] == "name":
             # 左下角：细横线 + 楼名，字距稍宽
-            x, y = 240, H - 330
+            x, y = 240, H - 330 - (84 if len(e["lines"]) > 1 else 0)
             d.rectangle((x, y, x + 120, y + 6), fill=(255, 255, 255, 235))
             fx = f(104)
             cx = x
             for ch in e["lines"][0]:
                 d.text((cx, y + 40), ch, font=fx, fill=(255, 255, 255, 255))
                 cx += d.textlength(ch, font=fx) + 18
+            if len(e["lines"]) > 1:          # 学院小字
+                d.text((x + 4, y + 186), e["lines"][1], font=f(54), fill=(255, 255, 255, 232))
         else:
             sizes = [176, 84, 52] if e["kind"] == "title" else [84, 50]
             gaps = [70, 52, 0] if e["kind"] == "title" else [44, 0]
@@ -91,7 +105,7 @@ def make():
     with open(SRT, "w", encoding="utf-8") as fh:
         for i, e in enumerate(rows, 1):
             ts = lambda t: "%02d:%02d:%02d,%03d" % (t // 3600, t % 3600 // 60, int(t % 60), round(t % 1 * 1000))
-            fh.write(f"{i}\n{ts(e['start'])} --> {ts(e['end'])}\n" + "\n".join(e["lines"]) + "\n\n")
+            fh.write(f"{i}\n{ts(e['start'] + INTRO)} --> {ts(e['end'] + INTRO)}\n" + "\n".join(e["lines"]) + "\n\n")
     print("captions:", len(rows), "->", DIR)
 
 
@@ -122,8 +136,49 @@ def burn(src, dst):
     print("burned", len(rows), "captions ->", dst)
 
 
+def intro_labels(src, outdir, res):
+    """片头楼名标注：楼顶一个小圆点，细线向上引出，上面是带半透明深色底的楼名；按顺序淡入、略上浮，最后一起淡出。"""
+    from PIL import Image, ImageDraw, ImageFont
+    vw, vh = (int(v) for v in res.lower().split("x"))
+    k = vw / 1920.0
+    d = json.load(open(src, encoding="utf-8"))
+    labels = d["labels"]
+    font = ImageFont.truetype(FONT, int(34 * k))
+    os.makedirs(outdir, exist_ok=True)
+    A0, STEP, FIN, OUT0, OUT1 = 300, 6, 9, 432, 450      # 第 300 帧起每 6 帧出一个，9 帧淡入；432–450 帧一起淡出
+    for f in range(1, d["frames"] + 1):
+        im = Image.new("RGBA", (vw, vh), (0, 0, 0, 0))
+        dr = ImageDraw.Draw(im)
+        for i, lb in enumerate(labels):
+            t0 = A0 + i * STEP
+            if f < t0 or f >= OUT1 or str(f) not in lb["screen"]:
+                continue
+            x, y, z = lb["screen"][str(f)]
+            if z <= 0 or not (0.02 < x < 0.98 and 0.06 < y < 0.98):
+                continue
+            a = min(1.0, (f - t0 + 1) / FIN) * (1.0 if f < OUT0 else max(0.0, (OUT1 - f) / (OUT1 - OUT0)))
+            rise = (1 - min(1.0, (f - t0 + 1) / FIN)) * 12 * k
+            px, py = x * vw, y * vh
+            lead = (58 if i % 2 == 0 else 96) * k
+            al = int(255 * a)
+            r = 5 * k
+            dr.ellipse((px - r, py - r, px + r, py + r), fill=(255, 255, 255, al))
+            dr.line((px, py - r, px, py - lead + rise), fill=(255, 255, 255, int(al * 0.9)), width=max(1, int(2 * k)))
+            tw = dr.textlength(lb["name"], font=font)
+            pad_x, pad_y = 14 * k, 8 * k
+            th = font.getbbox(lb["name"])[3]
+            bx0, by1 = px - tw / 2 - pad_x, py - lead + rise
+            box = (bx0, by1 - th - 2 * pad_y, bx0 + tw + 2 * pad_x, by1)
+            dr.rounded_rectangle(box, radius=8 * k, fill=(18, 28, 42, int(170 * a)))
+            dr.text((bx0 + pad_x, box[1] + pad_y - 2 * k), lb["name"], font=font, fill=(255, 255, 255, al))
+        im.save(os.path.join(outdir, "%04d.png" % f), optimize=False, compress_level=1)
+    print("intro_labels:", len(labels), "labels ->", outdir)
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "make":
         make()
+    elif sys.argv[1] == "intro_labels":
+        intro_labels(sys.argv[2], sys.argv[3], sys.argv[4])
     elif sys.argv[1] == "burn":
         burn(sys.argv[2], sys.argv[3])

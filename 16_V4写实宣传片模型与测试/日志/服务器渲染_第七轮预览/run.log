@@ -1,0 +1,18 @@
+slot 0 main start 2026-12-19T01:54:10+08:00
+slot 1 main start 2026-12-19T01:54:12+08:00
+slot 2 main start 2026-12-19T01:54:14+08:00
+slot 3 main start 2026-12-19T01:54:16+08:00
+slot 0 main exit 0 2026-12-19T02:57:54+08:00
+slot 2 main exit 0 2026-12-19T02:58:08+08:00
+slot 1 main exit 0 2026-12-19T02:58:09+08:00
+slot 3 main exit 0 2026-12-19T02:58:10+08:00
+slot 0 clay exit 0 2026-12-19T03:06:52+08:00
+slot 1 clay exit 0 2026-12-19T03:06:53+08:00
+slot 3 clay exit 0 2026-12-19T03:06:59+08:00
+slot 2 clay exit 0 2026-12-19T03:07:01+08:00
+slot 1 real exit 0 2026-12-19T03:10:41+08:00
+slot 0 real exit 0 2026-12-19T03:10:43+08:00
+slot 3 real exit 0 2026-12-19T03:10:45+08:00
+slot 2 real exit 0 2026-12-19T03:10:47+08:00
+0, NVIDIA GeForce RTX 4090, 580.196.07
+1, NVIDIA GeForce RTX 4090, 580.196.07

@@ -18,8 +18,24 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 PLAN = os.path.join(REPO, "15_V4宣传片制作执行包", "02_相机分镜参数.json")
 
-# shot id -> dict(camera=[...], target=[...], reason="...")：检查后修正的航点（初始为空，见 qc_v4 的结果）
-ADJUST = {}
+# shot id -> dict(camera=[...], target=[...], lens=..., subject=..., reason="...")：检查后修正的航点。
+# 第五轮（newsites_v4.py）：后半段四个雪景重复镜头改拍新地点，位置按 09 目录官方平面图和腾讯卫星图核对，
+# 时长、切点、天气时间线不变。
+ADJUST = {
+    "S13": dict(camera=[[112, 132, 40], [136, 120, 42]], target=[[216, 250, 9], [232, 250, 10]], lens=35,
+                subject="汉风楼（文科楼）：东北角 A 栋长楼和北侧院落式楼，云层压低",
+                reason="原为正行楼（与 S06 同机位）的重复镜头，改拍汉风楼"),
+    "S20": dict(camera=[[-34, -332, 24], [-34, -294, 20]], target=[[-34, -160, 2], [-33, -122, 4]], lens=28,
+                subject="南秀园：勤行路以南的中轴水景带，雪中水面不结冰，尽头逸夫图书馆",
+                reason="原为正行楼（与 S06 同机位）的重复镜头，改拍南秀园"),
+    "S21": dict(camera=[[292, -118, 52], [282, -100, 50]], target=[[208, 82, 4], [205, 94, 4]], lens=42,
+                subject="博雅东苑一区 1–5 号楼（宿舍区）：沿厚德大道东侧错列的五栋宿舍，楼梯间塔",
+                reason="原为逸夫图书馆（与 S07 同机位）的重复镜头，改拍博雅东苑宿舍区"),
+    "S22": dict(camera=[[40, 262, 22], [27, 283, 20]], target=[[-45, 337, 13], [-48, 340, 14]], lens=35,
+                subject="体育馆东立面：大挑檐网架屋顶、红字“体育馆”，左侧西操场",
+                reason="原为笃行楼（与 S10 同机位）的重复镜头，改拍体育馆"),
+}
+NEW_SITES = ("S13", "S20", "S21", "S22")
 
 
 def load():
@@ -34,6 +50,10 @@ def load():
                 s["camera_waypoints_m"] = a["camera"]
             if "target" in a:
                 s["target_waypoints_m"] = a["target"]
+            if "lens" in a:
+                s["lens_mm"] = a["lens"]
+            if "subject" in a:
+                s["subject"] = a["subject"]
             s["adjust_reason"] = a.get("reason", "")
     speed_fix(shots)
     return d, shots
