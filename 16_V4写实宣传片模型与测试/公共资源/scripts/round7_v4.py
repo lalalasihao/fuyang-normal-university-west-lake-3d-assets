@@ -184,7 +184,10 @@ def _old_tracks():
             tr[f] = (at(f), C.hermite(tk, f))
         for s in g:
             lens[s["id"]] = s["lens_mm"]
-    span = {s["id"]: (s["start_frame"], s["end_frame"]) for s in shots}
+    span = {}
+    for g in C.groups(shots):            # 连续相机组（S11→S12）可以跨镜头截取
+        for s in g:
+            span[s["id"]] = (g[0]["start_frame"], g[-1]["end_frame"])
     return tr, lens, span
 
 
@@ -218,20 +221,34 @@ def _move_sun_keys(a_new, b_new, a_old=391, b_old=631):
     return n
 
 
-def recut(export=True):
+def _extrap(tr, f):
+    """老轨迹末尾之后的帧（第八轮片尾延长 2 s）：按最后两帧的速度线性外推。"""
+    last = max(k for k in tr if k <= f)
+    (p1, t1), (p0, t0) = tr[last], tr[last - 1]
+    n = f - last
+    return p1 + (p1 - p0) * n, t1 + (t1 - t0) * n
+
+
+def recut(export=True, shots=None, end=3600, sun=(SUN_SHOT, 391, 631), coll_name=COLL,
+          remove=("V4_26镜相机", COLL), note="第七轮重排：36 镜", extend_last=0):
+    """shots 默认第七轮 SHOTS；end 为正片最后一帧；sun=(镜头, 太阳关键帧原起点, 原终点)；
+    extend_last：最后一镜允许超出来源镜头的帧数（按末速度外推）。"""
     sc = bpy.context.scene
+    shots = shots or SHOTS
     old, olens, ospan = _old_tracks()
-    # 检查分镜表：首尾相接、覆盖 1–3600、来源帧在老镜头范围内
+    # 检查分镜表：首尾相接、覆盖 1–end、来源帧在老镜头范围内
     prev = 0
-    for sid, a, b, src in SHOTS:
+    for k, (sid, a, b, src) in enumerate(shots):
         assert a == prev + 1, (sid, a, prev)
         prev = b
         if isinstance(src, tuple):
             s0, s1 = ospan[src[1]]
-            assert s0 <= src[2] and src[2] + (b - a) <= s1, (sid, src, ospan[src[1]])
-    assert prev == sc.frame_end == 3600, prev
+            ext = extend_last if k == len(shots) - 1 else 0
+            assert s0 <= src[2] and src[2] + (b - a) <= s1 + ext, (sid, src, ospan[src[1]])
+    assert prev == end, prev
+    sc.frame_end = end
     # 删除旧相机和时间轴标记
-    for name in ("V4_26镜相机", COLL):
+    for name in remove:
         c = bpy.data.collections.get(name)
         if c is not None:
             for o in list(c.objects):
@@ -239,13 +256,16 @@ def recut(export=True):
             bpy.data.collections.remove(c)
     for m in list(sc.timeline_markers):
         sc.timeline_markers.remove(m)
-    coll = bpy.data.collections.new(COLL)
+    coll = bpy.data.collections.new(coll_name)
     sc.collection.children.link(coll)
     rows, summary = [], []
-    for sid, a, b, src in SHOTS:
+    for sid, a, b, src in shots:
         if isinstance(src, tuple):
             off = src[2] - a
-            tr = {f: old[f + off] for f in range(a, b + 1)}
+            s1 = ospan[src[1]][1]
+            tr = {}
+            for f in range(a, b + 1):
+                tr[f] = old[f + off] if f + off <= s1 else _extrap({k: old[k] for k in (s1 - 1, s1)}, f + off)
             lens = olens[src[1]]
             note = f"截取原 {src[1]} 第 {src[2]}–{src[2] + b - a} 帧（逐帧照抄）"
             subj = ""
@@ -286,8 +306,8 @@ def recut(export=True):
         summary.append(dict(id=sid, start_frame=a, end_frame=b, seconds=round((b - a + 1) / 30, 2), lens_mm=lens,
                             source=note, subject=subj, min_height_m=round(zmin, 1),
                             max_speed_m_s=round(max(sp[1:]), 2), mean_speed_m_s=round(sum(sp[1:]) / (len(sp) - 1), 2)))
-    sid_sun = next(x for x in SHOTS if x[0] == SUN_SHOT)
-    nsun = _move_sun_keys(sid_sun[1], sid_sun[2] + 1)
+    sid_sun = next(x for x in shots if x[0] == sun[0])
+    nsun = _move_sun_keys(sid_sun[1], sid_sun[2] + 1, sun[1], sun[2])
     sc["v4_shots"] = json.dumps([dict(id=s["id"], start=s["start_frame"], end=s["end_frame"], adjust=s["source"])
                                  for s in summary], ensure_ascii=False)
     sc.frame_set(1)
@@ -297,7 +317,7 @@ def recut(export=True):
             w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
             w.writeheader()
             w.writerows(rows)
-        json.dump(dict(fps=30, frames=3600, seconds=120, note="第七轮重排：36 镜", shots=summary),
+        json.dump(dict(fps=30, frames=end, seconds=round(end / 30, 2), note=note, shots=summary),
                   open(os.path.join(TRACK_DIR, "V4_实际相机轨迹_分镜汇总.json"), "w", encoding="utf-8"),
                   ensure_ascii=False, indent=1)
     fast = [s for s in summary if s["min_height_m"] < 50 and s["max_speed_m_s"] > 10.0]

@@ -9,6 +9,11 @@
   · 镜头：高空环绕，从西南高处转到正南，最后下降到正片 C01 第 1 帧的位置和朝向（同一点、同焦距），接正片不跳。
   · 楼名标注：16 个地点的锚点（楼顶中心）逐帧投影到画面，写进 --out 同名 .labels.json，
     由 captions_v4.py intro_labels 画成透明 PNG 序列，第 300–445 帧依次出现、最后淡出（正片开场留给片名）。
+
+第八轮（按审片意见压紧节奏）：片头 16 s → 14 s（420 帧）。楼宇生长压到前 6 s、树木 7.5 s 内长完；
+  · clay 白模渲染第 1–270 帧，real 实景渲染第 181–420 帧，6–9 s 交叉淡化。实景也带同样的生长动画，
+    淡化时楼和树还在长，读成“材质从白模亮起来”，而不是长完以后停住再换；
+  · 标注第 255–300 帧依次出现，375–392 帧淡出（captions_v4.intro_labels）；锚点从第 200 帧起投影。
 """
 import argparse
 import json
@@ -19,7 +24,7 @@ import bpy
 from bpy_extras.object_utils import world_to_camera_view
 from mathutils import Vector
 
-FRAMES = 480
+FRAMES = 420
 CENTER = Vector((-40.0, -10.0, 0.0))     # 校园大致中心（生长的波从这里向外）
 CAMPUS_R = 560.0
 # C01 第 1 帧（= 原 S01 第 1 帧）：位置、注视点、焦距
@@ -137,8 +142,8 @@ def _camera(sc):
     az_e = math.atan2(rel.y, rel.x)
     r_e, h_e = rel.xy.length, rel.z
     # (帧, 方位角偏移°, 水平距离, 高度, 注视点)：高空西南 → 正南高处（标注段）→ 下降到 C01 起点
-    keys = [(1, -78, 640, 760, Vector((-70, 0, 0))), (300, -22, 600, 700, Vector((-40, -5, 0))),
-            (420, -6, 650, 560, Vector((-10, -8, 0))), (480, 0, r_e, h_e, END_TGT)]
+    keys = [(1, -78, 640, 760, Vector((-70, 0, 0))), (250, -22, 600, 700, Vector((-40, -5, 0))),
+            (360, -6, 650, 560, Vector((-10, -8, 0))), (FRAMES, 0, r_e, h_e, END_TGT)]
 
     def at(f):
         for (f0, a0, r0, z0, t0), (f1, a1, r1, z1, t1) in zip(keys, keys[1:]):
@@ -201,13 +206,13 @@ def build(mode):
         d = (c - CENTER).length
         j = _cell_jitter(c)
         if kind == "bld":
-            _grow_z(o, 22 + 150 * min(d / CAMPUS_R, 1.2) + 14 * j, 30)
+            _grow_z(o, 12 + 110 * min(d / CAMPUS_R, 1.2) + 10 * j, 24)
         elif kind == "city":
-            _grow_z(o, 120 + 110 * min(max(d - 420, 0) / 1100, 1.0) + 20 * j, 26)
+            _grow_z(o, 70 + 80 * min(max(d - 420, 0) / 1100, 1.0) + 14 * j, 22)
         elif kind == "hedge":
-            _grow_z(o, 170 + 70 * min(d / CAMPUS_R, 1.2), 16)
+            _grow_z(o, 120 + 50 * min(d / CAMPUS_R, 1.2), 14)
         else:
-            _grow_all(o, 165 + 85 * min(d / CAMPUS_R, 1.3) + 10 * j, 16)
+            _grow_all(o, 110 + 70 * min(d / CAMPUS_R, 1.3) + 8 * j, 16)
         n[kind] += 1
     if mode == "clay":
         clay = _mat("intro_clay", (0.80, 0.80, 0.78), 0.55)
@@ -222,7 +227,7 @@ def build(mode):
     # 楼名锚点逐帧投影（实景段才用）：直接用相机轨迹设 matrix_world，不逐帧求值整个场景
     from mathutils import Matrix
     labels = [dict(name=nm, world=list(p), screen={}) for nm, p in LABELS]
-    for f in range(270, FRAMES + 1):
+    for f in range(200, FRAMES + 1):
         loc, tgt = track[f]
         cam.matrix_world = Matrix.LocRotScale(loc, (tgt - loc).to_track_quat("-Z", "Y"), None)
         for lb in labels:

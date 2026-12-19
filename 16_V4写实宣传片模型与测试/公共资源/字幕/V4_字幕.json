@@ -14,8 +14,8 @@
  },
  {
   "id": "name_C02",
-  "start": 5.85,
-  "end": 8.15,
+  "start": 5.75,
+  "end": 9.25,
   "lines": [
    "北门"
   ],
@@ -24,12 +24,23 @@
   "png": "name_C02.png"
  },
  {
-  "id": "name_C04",
-  "start": 11.35,
-  "end": 13.65,
+  "id": "name_C03",
+  "start": 9.75,
+  "end": 13.25,
   "lines": [
    "景行楼",
    "外国语学院 · 法学院"
+  ],
+  "kind": "name",
+  "fade": 0.4,
+  "png": "name_C03.png"
+ },
+ {
+  "id": "name_C04",
+  "start": 13.75,
+  "end": 16.25,
+  "lines": [
+   "体育馆"
   ],
   "kind": "name",
   "fade": 0.4,
@@ -37,10 +48,10 @@
  },
  {
   "id": "name_C05",
-  "start": 14.35,
-  "end": 16.65,
+  "start": 16.75,
+  "end": 19.75,
   "lines": [
-   "体育馆"
+   "西操场"
   ],
   "kind": "name",
   "fade": 0.4,
@@ -48,10 +59,11 @@
  },
  {
   "id": "name_C06",
-  "start": 17.35,
-  "end": 19.65,
+  "start": 20.25,
+  "end": 23.75,
   "lines": [
-   "西操场"
+   "正行楼",
+   "行政办公综合楼"
   ],
   "kind": "name",
   "fade": 0.4,
@@ -59,11 +71,10 @@
  },
  {
   "id": "name_C07",
-  "start": 20.35,
-  "end": 22.65,
+  "start": 24.25,
+  "end": 27.75,
   "lines": [
-   "正行楼",
-   "行政办公综合楼"
+   "逸夫图书馆"
   ],
   "kind": "name",
   "fade": 0.4,
@@ -71,10 +82,10 @@
  },
  {
   "id": "name_C08",
-  "start": 23.35,
-  "end": 25.65,
+  "start": 28.25,
+  "end": 32.25,
   "lines": [
-   "逸夫图书馆"
+   "南秀园"
   ],
   "kind": "name",
   "fade": 0.4,
@@ -82,10 +93,10 @@
  },
  {
   "id": "name_C09",
-  "start": 26.35,
-  "end": 28.65,
+  "start": 32.75,
+  "end": 35.25,
   "lines": [
-   "南秀园"
+   "追梦桥"
   ],
   "kind": "name",
   "fade": 0.4,
@@ -93,10 +104,11 @@
  },
  {
   "id": "name_C10",
-  "start": 29.35,
-  "end": 31.65,
+  "start": 35.75,
+  "end": 38.25,
   "lines": [
-   "追梦桥"
+   "博雅西苑",
+   "学生宿舍 · 信园食堂"
   ],
   "kind": "name",
   "fade": 0.4,
@@ -104,11 +116,11 @@
  },
  {
   "id": "name_C11",
-  "start": 32.35,
-  "end": 34.65,
+  "start": 38.75,
+  "end": 41.25,
   "lines": [
-   "博雅西苑",
-   "学生宿舍 · 信园食堂"
+   "笃行楼",
+   "物理与电子工程学院 · 计算机与信息工程学院"
   ],
   "kind": "name",
   "fade": 0.4,
@@ -116,11 +128,10 @@
  },
  {
   "id": "name_C12",
-  "start": 35.35,
-  "end": 37.65,
+  "start": 41.75,
+  "end": 45.75,
   "lines": [
-   "笃行楼",
-   "物理与电子工程学院 · 计算机与信息工程学院"
+   "南门"
   ],
   "kind": "name",
   "fade": 0.4,
@@ -128,11 +139,11 @@
  },
  {
   "id": "name_C13",
-  "start": 38.35,
-  "end": 40.65,
+  "start": 47.75,
+  "end": 50.25,
   "lines": [
-   "躬行楼",
-   "数学、计算机、化学、生物等学院教学实验楼"
+   "谨园",
+   "学生食堂"
   ],
   "kind": "name",
   "fade": 0.4,
@@ -140,80 +151,69 @@
  },
  {
   "id": "name_C14",
-  "start": 41.35,
-  "end": 44.65,
-  "lines": [
-   "南门"
-  ],
-  "kind": "name",
-  "fade": 0.4,
-  "png": "name_C14.png"
- },
- {
-  "id": "name_C16",
-  "start": 50.35,
-  "end": 52.65,
+  "start": 50.75,
+  "end": 53.75,
   "lines": [
    "汉风楼",
    "美术学院 · 历史文化与旅游学院"
   ],
   "kind": "name",
   "fade": 0.4,
-  "png": "name_C16.png"
+  "png": "name_C14.png"
  },
  {
-  "id": "name_C17",
-  "start": 53.35,
-  "end": 55.65,
-  "lines": [
-   "谨园",
-   "学生食堂"
-  ],
-  "kind": "name",
-  "fade": 0.4,
-  "png": "name_C17.png"
- },
- {
-  "id": "name_C20",
-  "start": 64.35,
-  "end": 66.65,
+  "id": "name_C18",
+  "start": 66.25,
+  "end": 69.75,
   "lines": [
    "书林广场"
   ],
   "kind": "name",
   "fade": 0.4,
-  "png": "name_C20.png"
+  "png": "name_C18.png"
  },
  {
-  "id": "name_C27",
-  "start": 86.35,
-  "end": 88.65,
+  "id": "name_C23",
+  "start": 90.25,
+  "end": 94.25,
   "lines": [
    "博雅东苑",
    "学生宿舍"
   ],
   "kind": "name",
   "fade": 0.4,
-  "png": "name_C27.png"
+  "png": "name_C23.png"
  },
  {
-  "id": "name_C34",
-  "start": 107.35,
-  "end": 109.65,
+  "id": "name_C25",
+  "start": 100.25,
+  "end": 104.25,
+  "lines": [
+   "躬行楼",
+   "数学、计算机、化学、生物等学院教学实验楼"
+  ],
+  "kind": "name",
+  "fade": 0.4,
+  "png": "name_C25.png"
+ },
+ {
+  "id": "name_C26",
+  "start": 105.25,
+  "end": 109.25,
   "lines": [
    "南操场"
   ],
   "kind": "name",
   "fade": 0.4,
-  "png": "name_C34.png"
+  "png": "name_C26.png"
  },
  {
   "id": "credit",
   "start": 114.0,
-  "end": 119.5,
+  "end": 121.6,
   "lines": [
    "三维校园重建 · 非实景拍摄",
-   "配乐：Wholesome – Kevin MacLeod（incompetech.com），CC BY 4.0"
+   "配乐：Wholesome – Kevin MacLeod (incompetech.com) · CC BY 4.0"
   ],
   "kind": "credit",
   "fade": 0.8,

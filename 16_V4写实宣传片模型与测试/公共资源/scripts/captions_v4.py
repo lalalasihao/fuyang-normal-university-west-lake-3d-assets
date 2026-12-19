@@ -10,6 +10,9 @@
 第七轮重排为 36 镜（round7_v4.py），楼名按新镜头时间重标；学院楼下面加一行小字写所在学院（学校官网「道路楼宇命名」页，
 https://www.fynu.edu.cn/xywh1/dllymm.htm，个别学院在搬迁，正式发布前请学校核对）。谨园按官方平面图位置推定为扇形楼。
 片头 16 s 另渲（intro_v4.py），字幕时间表仍以正片 0 s 起算；SRT 发布字幕整体加 INTRO 秒。
+第八轮：分镜精简为 28 镜（round8_v4.py），片头缩到 14 s，正片 122 s。雪景里白字压在白雪上看不清：所有字幕后面的暗色晕染
+加深加大（楼名左下角、片尾整条横带），学院小字放大到 62 px 并加细描边；字幕在镜头里多停一点（切入后 0.25 s 出、切出前 0.25 s 收完）。
+片头标注按画面位置自动避让（框不压框、不压别的楼的圆点），更早出现、更久停留。
   python captions_v4.py intro_labels <片头.labels.json> <输出目录> <宽>x<高>   # 片头楼名标注的透明 PNG 序列（第 1–480 帧）
 burn 先把 PNG 缩放到视频尺寸，所以 480p 分镜动画、1080p、4K 用同一套字幕图。
 """
@@ -29,28 +32,30 @@ W, H = 3840, 2160
 FPS = 30
 
 # (镜头, 文字, 类型)。时间取镜头起止（分镜表 02_逐镜头执行表.csv）：楼名在切入后 0.5 s 淡入，切出前 0.4 s 淡出完毕
-# 第七轮：镜头起止秒（round7_v4.SHOTS 的帧号 ÷ 30）
-SHOTS = {"C02": (5.5, 8.5), "C04": (11, 14), "C05": (14, 17), "C06": (17, 20), "C07": (20, 23), "C08": (23, 26),
-         "C09": (26, 29), "C10": (29, 32), "C11": (32, 35), "C12": (35, 38), "C13": (38, 41), "C14": (41, 50),
-         "C16": (50, 53), "C17": (53, 56), "C20": (64, 67), "C27": (86, 89), "C34": (107, 110)}
-NAMES = [("C02", "北门"), ("C04", "景行楼", "外国语学院 · 法学院"), ("C05", "体育馆"), ("C06", "西操场"),
-         ("C07", "正行楼", "行政办公综合楼"), ("C08", "逸夫图书馆"), ("C09", "南秀园"), ("C10", "追梦桥"),
-         ("C11", "博雅西苑", "学生宿舍 · 信园食堂"), ("C12", "笃行楼", "物理与电子工程学院 · 计算机与信息工程学院"),
-         ("C13", "躬行楼", "数学、计算机、化学、生物等学院教学实验楼"), ("C14", "南门"),
-         ("C16", "汉风楼", "美术学院 · 历史文化与旅游学院"), ("C17", "谨园", "学生食堂"), ("C20", "书林广场"),
-         ("C27", "博雅东苑", "学生宿舍"), ("C34", "南操场")]
-INTRO = 16.0       # 片头秒数（intro_v4.FRAMES / 30）
+# 第八轮：镜头起止秒（round8_v4.SHOTS 的帧号 ÷ 30）
+SHOTS = {"C02": (5.5, 9.5), "C03": (9.5, 13.5), "C04": (13.5, 16.5), "C05": (16.5, 20), "C06": (20, 24),
+         "C07": (24, 28), "C08": (28, 32.5), "C09": (32.5, 35.5), "C10": (35.5, 38.5), "C11": (38.5, 41.5),
+         "C12": (41.5, 47.5), "C13": (47.5, 50.5), "C14": (50.5, 54), "C18": (66, 70), "C23": (90, 95),
+         "C25": (100, 105), "C26": (105, 110)}
+NAMES = [("C02", "北门"), ("C03", "景行楼", "外国语学院 · 法学院"), ("C04", "体育馆"), ("C05", "西操场"),
+         ("C06", "正行楼", "行政办公综合楼"), ("C07", "逸夫图书馆"), ("C08", "南秀园"), ("C09", "追梦桥"),
+         ("C10", "博雅西苑", "学生宿舍 · 信园食堂"), ("C11", "笃行楼", "物理与电子工程学院 · 计算机与信息工程学院"),
+         ("C12", "南门"), ("C13", "谨园", "学生食堂"), ("C14", "汉风楼", "美术学院 · 历史文化与旅游学院"),
+         ("C18", "书林广场"), ("C23", "博雅东苑", "学生宿舍"),
+         ("C25", "躬行楼", "数学、计算机、化学、生物等学院教学实验楼"), ("C26", "南操场")]
+INTRO = 14.0       # 片头秒数（intro_v4.FRAMES / 30）
+MAIN = 122.0       # 正片秒数（round8_v4.END / 30）
 TITLE = (0.8, 5.4, ["晴雪之间", "阜阳师范大学西湖校区", "三维重建 · 非实景拍摄"])
-CREDIT = (114.0, 119.5, ["三维校园重建 · 非实景拍摄",
-                         "配乐：Wholesome – Kevin MacLeod（incompetech.com），CC BY 4.0"])
+CREDIT = (114.0, 121.6, ["三维校园重建 · 非实景拍摄",
+                         "配乐：Wholesome – Kevin MacLeod (incompetech.com) · CC BY 4.0"])
 
 
 def _entries():
     out = [dict(id="title", start=TITLE[0], end=TITLE[1], lines=TITLE[2], kind="title", fade=0.8)]
     for sid, name, *sub in NAMES:
         a, b = SHOTS[sid]
-        hold_end = min(b, a + 4.0) - 0.35         # 南门连续到 50 s，字只留 3.5 s 左右
-        out.append(dict(id=f"name_{sid}", start=a + 0.35, end=hold_end, lines=[name] + sub, kind="name", fade=0.4))
+        hold_end = min(b, a + 4.5) - 0.25         # 南门 6 s，字只留 4.25 s
+        out.append(dict(id=f"name_{sid}", start=a + 0.25, end=hold_end, lines=[name] + sub, kind="name", fade=0.4))
     out.append(dict(id="credit", start=CREDIT[0], end=CREDIT[1], lines=CREDIT[2], kind="credit", fade=0.8))
     return out
 
@@ -72,8 +77,9 @@ def make():
             for ch in e["lines"][0]:
                 d.text((cx, y + 40), ch, font=fx, fill=(255, 255, 255, 255))
                 cx += d.textlength(ch, font=fx) + 18
-            if len(e["lines"]) > 1:          # 学院小字
-                d.text((x + 4, y + 186), e["lines"][1], font=f(54), fill=(255, 255, 255, 232))
+            if len(e["lines"]) > 1:          # 学院小字：62 px，加 1 px 同色描边（字重近似 Medium）
+                d.text((x + 4, y + 184), e["lines"][1], font=f(62), fill=(255, 255, 255, 240),
+                       stroke_width=1, stroke_fill=(255, 255, 255, 240))
         else:
             sizes = [176, 84, 52] if e["kind"] == "title" else [84, 50]
             gaps = [70, 52, 0] if e["kind"] == "title" else [44, 0]
@@ -89,12 +95,17 @@ def make():
         scrim = Image.new("L", (W, H), 0)
         if bb:
             ds = ImageDraw.Draw(scrim)
-            pad = (220, 160) if e["kind"] == "name" else (420, 200)
-            ds.ellipse((bb[0] - pad[0], bb[1] - pad[1], bb[2] + pad[0], bb[3] + pad[1]),
-                       fill=95 if e["kind"] != "title" else 70)
-            scrim = scrim.filter(ImageFilter.GaussianBlur(150))
+            if e["kind"] == "credit":
+                # 片尾：整条横带（雪后高空全景整片发白）
+                ds.rectangle((0, bb[1] - 170, W, bb[3] + 170), fill=150)
+                scrim = scrim.filter(ImageFilter.GaussianBlur(120))
+            else:
+                pad = (300, 200) if e["kind"] == "name" else (420, 200)
+                ds.ellipse((bb[0] - pad[0], bb[1] - pad[1], bb[2] + pad[0], bb[3] + pad[1]),
+                           fill=150 if e["kind"] == "name" else 100)
+                scrim = scrim.filter(ImageFilter.GaussianBlur(140))
         sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        glow = a.filter(ImageFilter.GaussianBlur(10)).point(lambda v: int(v * 0.8))
+        glow = a.filter(ImageFilter.GaussianBlur(8)).point(lambda v: min(255, int(v * 1.0)))
         sh.putalpha(Image.fromarray(__import__("numpy").maximum(__import__("numpy").asarray(scrim),
                                                                 __import__("numpy").asarray(glow))))
         out = Image.alpha_composite(sh, im)
@@ -136,8 +147,58 @@ def burn(src, dst):
     print("burned", len(rows), "captions ->", dst)
 
 
+def _label_layout(labels, font_w, vw, vh, k, frames):
+    """给每个标注选一个固定的引线长度和左右偏移：在几个采样帧上都不压别的框、不压别的楼的圆点。"""
+    leads = [58, 96, 134, 172]
+    dxs = [0, -80, 80, -160, 160, -240, 240]
+    cands = [(dx, ld) for ld in leads for dx in dxs]
+    placed = []          # (标注序号, dx, lead)
+
+    def box(lb, dx, ld, f):
+        x, y, z = lb["screen"][str(f)]
+        px, py = x * vw + dx * k, y * vh - ld * k
+        w, h = font_w(lb["name"]) + 28 * k, 50 * k
+        return (px - w / 2 - 6 * k, py - h - 6 * k, px + w / 2 + 6 * k, py + 6 * k)
+
+    def hit(a, b):
+        return not (a[2] < b[0] or b[2] < a[0] or a[3] < b[1] or b[3] < a[1])
+
+    out = {}
+    for i, lb in enumerate(labels):
+        fs = [f for f in frames if str(f) in lb["screen"] and lb["screen"][str(f)][2] > 0]
+        best = cands[0]
+        for dx, ld in cands:
+            ok = True
+            for f in fs:
+                bx = box(lb, dx, ld, f)
+                if bx[1] < 0.04 * vh or bx[0] < 0 or bx[2] > vw:
+                    ok = False
+                    break
+                for j, (pdx, pld) in out.items():
+                    if str(f) in labels[j]["screen"] and hit(bx, box(labels[j], pdx, pld, f)):
+                        ok = False
+                        break
+                for j, lj in enumerate(labels):           # 所有别的楼的圆点（含还没排的）
+                    if j == i or not ok:
+                        continue
+                    x2, y2, _ = lj["screen"].get(str(f), (9, 9, 0))
+                    dot = (x2 * vw - 12 * k, y2 * vh - 12 * k, x2 * vw + 12 * k, y2 * vh + 12 * k)
+                    if hit(bx, dot):
+                        ok = False
+                        break
+                if not ok:
+                    break
+            if ok:
+                best = (dx, ld)
+                break
+        out[i] = best
+    return out
+
+
 def intro_labels(src, outdir, res):
-    """片头楼名标注：楼顶一个小圆点，细线向上引出，上面是带半透明深色底的楼名；按顺序淡入、略上浮，最后一起淡出。"""
+    """片头楼名标注：楼顶一个小圆点，细线引出，上面是带半透明深色底的楼名；按顺序淡入、略上浮，最后一起淡出。
+    第八轮：片头 14 s（420 帧）。第 255 帧起每 3 帧出一个（最后一个在第 300 帧），9 帧淡入，375–392 帧一起淡出：
+    每个标注完整显示至少 2.2 s。引线长度和左右偏移由 _label_layout 选定后全程固定。"""
     from PIL import Image, ImageDraw, ImageFont
     vw, vh = (int(v) for v in res.lower().split("x"))
     k = vw / 1920.0
@@ -145,7 +206,9 @@ def intro_labels(src, outdir, res):
     labels = d["labels"]
     font = ImageFont.truetype(FONT, int(34 * k))
     os.makedirs(outdir, exist_ok=True)
-    A0, STEP, FIN, OUT0, OUT1 = 300, 6, 9, 432, 450      # 第 300 帧起每 6 帧出一个，9 帧淡入；432–450 帧一起淡出
+    A0, STEP, FIN, OUT0, OUT1 = 255, 3, 9, 375, 392
+    meas = ImageDraw.Draw(Image.new("RGBA", (8, 8)))
+    lay = _label_layout(labels, lambda t: meas.textlength(t, font=font), vw, vh, k, range(A0, OUT1, 15))
     for f in range(1, d["frames"] + 1):
         im = Image.new("RGBA", (vw, vh), (0, 0, 0, 0))
         dr = ImageDraw.Draw(im)
@@ -158,21 +221,22 @@ def intro_labels(src, outdir, res):
                 continue
             a = min(1.0, (f - t0 + 1) / FIN) * (1.0 if f < OUT0 else max(0.0, (OUT1 - f) / (OUT1 - OUT0)))
             rise = (1 - min(1.0, (f - t0 + 1) / FIN)) * 12 * k
+            dx, ld = lay[i]
             px, py = x * vw, y * vh
-            lead = (58 if i % 2 == 0 else 96) * k
+            bxc, by1 = px + dx * k, py - ld * k + rise
             al = int(255 * a)
             r = 5 * k
             dr.ellipse((px - r, py - r, px + r, py + r), fill=(255, 255, 255, al))
-            dr.line((px, py - r, px, py - lead + rise), fill=(255, 255, 255, int(al * 0.9)), width=max(1, int(2 * k)))
+            dr.line((px, py - r, bxc, by1), fill=(255, 255, 255, int(al * 0.9)), width=max(1, int(2 * k)))
             tw = dr.textlength(lb["name"], font=font)
             pad_x, pad_y = 14 * k, 8 * k
             th = font.getbbox(lb["name"])[3]
-            bx0, by1 = px - tw / 2 - pad_x, py - lead + rise
+            bx0 = bxc - tw / 2 - pad_x
             box = (bx0, by1 - th - 2 * pad_y, bx0 + tw + 2 * pad_x, by1)
-            dr.rounded_rectangle(box, radius=8 * k, fill=(18, 28, 42, int(170 * a)))
+            dr.rounded_rectangle(box, radius=8 * k, fill=(18, 28, 42, int(185 * a)))
             dr.text((bx0 + pad_x, box[1] + pad_y - 2 * k), lb["name"], font=font, fill=(255, 255, 255, al))
         im.save(os.path.join(outdir, "%04d.png" % f), optimize=False, compress_level=1)
-    print("intro_labels:", len(labels), "labels ->", outdir)
+    print("intro_labels:", len(labels), "labels ->", outdir, "layout", lay)
 
 
 if __name__ == "__main__":
