@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# V4 宣传片服务器渲染（Cycles + OptiX，单卡）。不会结束或抢占任何已有 GPU 进程。
+# V4 宣传片服务器渲染（Cycles + OptiX，单卡，可在同一张卡上并行多个 Blender 进程）。不会结束或抢占任何已有 GPU 进程。
 # 第八轮：14 s 片头（420 帧）+ 28 镜正片 122 s（3660 帧），全片 136 s、30 fps。
 #
 #   bash render_server_v4.sh check                  # 只检查：显卡、显存、占用进程、Blender / 驱动 / CUDA 版本
@@ -13,6 +13,8 @@
 # 环境变量：BLENDER=blender 可执行文件；OUT=输出目录（默认 ../../测试视频/4K_正式渲染，建议放仓库外）；FORMAT=PNG|EXR；
 #          FORCE=1 允许在有其他进程的卡上渲染（默认拒绝）；MIN_FREE_GIB=显存下限（默认 18）；
 #          PY=带 Pillow 的 python（片头标注图要用，默认 python3）；AUDIO=配乐（默认仓库里第八轮 136 s 音轨，AUDIO=none 无声）
+#          SLOTS=同一张卡上并行的 Blender 进程数（默认 1；帧按序号交错分给各进程，4K 每个进程约 5 GB 显存）；
+#          BENCH_FRAMES=bench 用的帧号列表（逗号分隔）
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 V4="$(cd "$HERE/../.." && pwd)"
@@ -23,6 +25,7 @@ BLENDER="${BLENDER:-blender}"
 OUT="${OUT:-$V4/测试视频/4K_正式渲染}"
 FORMAT="${FORMAT:-PNG}"
 MIN_FREE_GIB="${MIN_FREE_GIB:-18}"
+SLOTS="${SLOTS:-1}"
 PY="${PY:-python3}"
 AUDIO="${AUDIO:-$V4/测试视频/V4_试听音轨_A01配乐_A02风声.wav}"
 SHOTS_JSON="$V4/公共资源/相机轨迹/V4_实际相机轨迹_分镜汇总.json"   # round8 recut 导出的 28 镜帧范围
@@ -62,13 +65,32 @@ gpu_ok() {   # $1 = nvidia-smi 序号
   fi
 }
 
-run_blend() {   # $1 = .blend，$2 = GPU，其余参数传给 render_v4.py
-  local b="$1" g="$2"; shift 2
-  gpu_ok "$g"
-  CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES="$g" \
-    "$BLENDER" -b --factory-startup -P "$HERE/render_v4.py" -- "$b" "$@" --device OPTIX --gpu 0
+render_frames() {   # $1 = .blend，$2 = GPU，$3 = 输出目录，$4 = 帧号列表（逗号分隔），其余参数传给 render_v4.py
+  # 在同一张卡上起 SLOTS 个 Blender 进程，帧按序号交错分配（第 k 个进程渲第 k, k+SLOTS, … 个），全部结束后返回。
+  # 渲染中各进程的输出在 输出目录/.slotK.log（可 tail -f 看进度），结束后并入标准输出。
+  local b="$1" g="$2" out="$3" list="$4"; shift 4
+  local n="$SLOTS" k sub fails=0 pids=() suffix
+  gpu_ok "$g"                      # 只在启动前检查一次（启动后卡上就是我们自己的进程了）
+  mkdir -p "$out"
+  trap 'kill "${pids[@]}" 2>/dev/null; exit 130' INT TERM   # 中断时只结束本脚本起的 Blender 进程
+  for ((k = 0; k < n; k++)); do
+    sub=$(tr ',' '\n' <<<"$list" | awk -v n="$n" -v k="$k" 'NF && (NR - 1) % n == k' | paste -sd, -)
+    [ -n "$sub" ] || continue
+    suffix=""; [ "$n" -gt 1 ] && suffix="_s$k"
+    CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES="$g" \
+      "$BLENDER" -b --factory-startup -P "$HERE/render_v4.py" -- "$b" "$out" --frame-list "$sub" "$@" \
+      --device OPTIX --gpu 0 --log-suffix "$suffix" > "$out/.slot$k.log" 2>&1 &
+    pids+=($!)
+    [ "$n" -gt 1 ] && sleep 3      # 错开加载场景的峰值
+  done
+  for k in "${!pids[@]}"; do wait "${pids[$k]}" || fails=$((fails + 1)); done
+  trap - INT TERM
+  for ((k = 0; k < n; k++)); do
+    [ -f "$out/.slot$k.log" ] && sed "s/^/[s$k] /" "$out/.slot$k.log" && rm -f "$out/.slot$k.log"
+  done
+  [ "$fails" -eq 0 ] || { echo "$fails 个渲染进程异常退出（见上面的输出）" >&2; return 1; }
 }
-run() { run_blend "$BLEND" "$@"; }
+frames_of() { seq "$1" "$2" | paste -sd, -; }   # 起止帧 → 逗号分隔列表
 
 shots() {   # 输出 “镜号 起始帧 结束帧”，每镜一行
   python3 - "$SHOTS_JSON" <<'EOF'
@@ -99,14 +121,25 @@ case "$cmd" in
     g="${2:-1}"; spp="${3:-128}"
     versions
     # 代表性帧（第八轮分镜）：C03 晴天景行楼、C08 南秀园横移、C14 转阴、C17 降雪最大、C22 雪后近景、C27 雪后高空
-    run "$g" "$OUT/bench" --frame-list 300,960,1560,1950,2700,3450 --res "$RES" --samples "$spp" \
-      --prefix "bench_${spp}spp_" 2>&1 | tee "$LOG/bench_${spp}spp.log"
-    python3 - "$OUT/bench/bench_${spp}spp_render_log.json" <<'EOF'
-import json, sys
-d = json.load(open(sys.argv[1]))
-t = [i["seconds"] for i in d["items"]]
-m = sum(t) / len(t)
-print(f"平均每帧 {m:.1f} s → 片头 510 帧 + 正片 3660 帧 = 4170 帧约 {m*4170/3600:.1f} 小时（单卡单进程）")
+    bf="${BENCH_FRAMES:-300,960,1560,1950,2700,3450}"
+    pre="bench_${spp}spp_${SLOTS}x_"
+    rm -f "$OUT/bench/${pre}"*
+    mon="$OUT/bench/${pre}vram.csv"; mkdir -p "$OUT/bench"
+    nvidia-smi -i "$g" --query-gpu=timestamp,memory.used,utilization.gpu --format=csv,noheader,nounits -l 2 > "$mon" &
+    mp=$!
+    t0=$(date +%s)
+    render_frames "$BLEND" "$g" "$OUT/bench" "$bf" --res "$RES" --samples "$spp" --prefix "$pre" \
+      2>&1 | tee "$LOG/bench_${spp}spp_${SLOTS}x.log" || true
+    t1=$(date +%s); kill "$mp" 2>/dev/null || true; wait "$mp" 2>/dev/null || true
+    python3 - "$OUT/bench" "$pre" "$bf" $((t1 - t0)) "$SLOTS" "$mon" <<'EOF'
+import glob, json, os, sys
+d, pre, bf, wall, slots, mon = sys.argv[1], sys.argv[2], sys.argv[3].split(","), int(sys.argv[4]), int(sys.argv[5]), sys.argv[6]
+items = [i for f in glob.glob(os.path.join(d, pre + "render_log*.json")) for i in json.load(open(f))["items"]]
+done = [f for f in bf if os.path.exists(q := os.path.join(d, f"{pre}{int(f):04d}.png")) and os.path.getsize(q) > 0]
+vram = [int(l.split(",")[1]) for l in open(mon) if l.count(",") >= 2] or [0]
+m = sum(i["seconds"] for i in items) / max(1, len(items))
+print(f"{slots} 个进程：{len(done)}/{len(bf)} 帧完成，墙钟 {wall} s，单帧平均渲染 {m:.1f} s，"
+      f"吞吐 {wall / max(1, len(done)):.1f} s/帧 → 4170 帧约 {wall / max(1, len(done)) * 4170 / 3600:.1f} 小时；显存峰值 {max(vram)} MiB")
 EOF
     ;;
   intro)
@@ -114,10 +147,10 @@ EOF
     ext=""; [ "$FORMAT" = "EXR" ] && ext="--exr"
     intro_blend clay; intro_blend real
     # 白模第 1–270 帧，实景第 181–420 帧：两段在 6–9 s 交叉淡化（encode 时做）
-    run_blend "$INTRO_DIR/_片头_clay.blend" "$g" "$OUT/intro_clay" --frames 1-270 --res "$RES" --samples "$spp" --resume $ext \
-      2>&1 | tee -a "$LOG/render_intro_clay.log"
-    run_blend "$INTRO_DIR/_片头_real.blend" "$g" "$OUT/intro_real" --frames 181-420 --res "$RES" --samples "$spp" --resume $ext \
-      2>&1 | tee -a "$LOG/render_intro_real.log"
+    render_frames "$INTRO_DIR/_片头_clay.blend" "$g" "$OUT/intro_clay" "$(frames_of 1 270)" --res "$RES" --samples "$spp" \
+      --resume $ext 2>&1 | tee -a "$LOG/render_intro_clay.log"
+    render_frames "$INTRO_DIR/_片头_real.blend" "$g" "$OUT/intro_real" "$(frames_of 181 420)" --res "$RES" --samples "$spp" \
+      --resume $ext 2>&1 | tee -a "$LOG/render_intro_real.log"
     # 楼名标注：透明 PNG 序列 420 张，锚点投影来自实景片头工程
     lj="$INTRO_DIR/_片头_real.labels.json"
     if [ "$(countpng "$OUT/intro_labels")" -ne 420 ] || [ "$lj" -nt "$OUT/intro_labels" ]; then
@@ -126,10 +159,11 @@ EOF
     ;;
   shot)
     sid="${2:?镜号 C01–C28}"; g="${3:-1}"; spp="${4:-128}"
-    r=$(shots | awk -v s="$sid" '$1==s{print $2"-"$3}')
+    r=$(shots | awk -v s="$sid" '$1==s{print $2" "$3}')
     [ -n "$r" ] || { echo "没有镜头 $sid（第八轮镜号是 C01–C28，见 $SHOTS_JSON）" >&2; exit 2; }
     ext=""; [ "$FORMAT" = "EXR" ] && ext="--exr"
-    run "$g" "$OUT/$sid" --frames "$r" --res "$RES" --samples "$spp" --resume $ext 2>&1 | tee -a "$LOG/render_$sid.log"
+    render_frames "$BLEND" "$g" "$OUT/$sid" "$(frames_of $r)" --res "$RES" --samples "$spp" --resume $ext \
+      2>&1 | tee -a "$LOG/render_$sid.log"
     ;;
   all)
     g="${2:-1}"; spp="${3:-128}"

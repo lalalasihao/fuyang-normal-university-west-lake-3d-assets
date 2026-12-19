@@ -113,6 +113,7 @@ def main():
     ap.add_argument("--exr", action="store_true")
     ap.add_argument("--resume", action="store_true")
     ap.add_argument("--prefix", default="")
+    ap.add_argument("--log-suffix", default="", help="渲染日志文件名后缀（同一目录多个进程并行时各写各的日志）")
     ap.add_argument("--no-flakes", action="store_true")
     a = ap.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:])
     bpy.ops.wm.open_mainfile(filepath=a.blend)
@@ -185,7 +186,7 @@ def main():
         sec = render(p, a.exr)
         log["items"].append(dict(frame=f, camera=sc.camera.name, file=os.path.basename(p), seconds=sec))
         print("frame", f, sc.camera.name, sec, flush=True)
-    lp = os.path.join(a.outdir, a.prefix + "render_log.json")
+    lp = os.path.join(a.outdir, a.prefix + "render_log" + a.log_suffix + ".json")
     old = json.load(open(lp)) if os.path.exists(lp) else None
     if old and a.resume:
         log["items"] = old.get("items", []) + log["items"]
