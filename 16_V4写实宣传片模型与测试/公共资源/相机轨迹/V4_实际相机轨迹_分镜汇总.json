@@ -2,7 +2,7 @@
  "fps": 30,
  "frames": 3660,
  "seconds": 122.0,
- "note": "截取原 S26 第 3451–3660 帧（逐帧照抄）",
+ "note": "第九轮：C02+C03 改为北门 → 景行楼连续长镜头；其余同第八轮",
  "shots": [
   {
    "id": "C01",
@@ -22,23 +22,23 @@
    "end_frame": 285,
    "seconds": 4.0,
    "lens_mm": 24,
-   "source": "截取原 S02 第 181–300 帧（逐帧照抄）",
-   "subject": "",
-   "min_height_m": 25.0,
-   "max_speed_m_s": 9.8,
-   "mean_speed_m_s": 9.8
+   "source": "第九轮新机位：北门特写 → 穿门 → 景行楼，一个连续长镜头（C02+C03）",
+   "subject": "北门门柱竖向校名牌特写，从门柱西侧穿过大门，沿中轴穿过北广场到景行楼正面",
+   "min_height_m": 6.0,
+   "max_speed_m_s": 15.39,
+   "mean_speed_m_s": 7.67
   },
   {
    "id": "C03",
    "start_frame": 286,
    "end_frame": 405,
    "seconds": 4.0,
-   "lens_mm": 30,
-   "source": "截取原 S05 第 511–630 帧（逐帧照抄）",
-   "subject": "",
-   "min_height_m": 12.0,
-   "max_speed_m_s": 9.95,
-   "mean_speed_m_s": 9.95
+   "lens_mm": 24,
+   "source": "第九轮新机位：北门特写 → 穿门 → 景行楼，一个连续长镜头（C02+C03）",
+   "subject": "接 C02：北广场 → 景行楼正面，边走边抬高",
+   "min_height_m": 6.0,
+   "max_speed_m_s": 15.84,
+   "mean_speed_m_s": 10.86
   },
   {
    "id": "C04",

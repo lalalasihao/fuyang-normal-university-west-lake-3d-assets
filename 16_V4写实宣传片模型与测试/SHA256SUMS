@@ -1,6 +1,6 @@
 e503f85250b54b784bf2f444d3001913031be368e77622836ed94aae1695417d  ./.gitignore
 557263507bb2d927c7d9d495366a7976de4ac0414d0d8c2df299b09e24552379  ./Mac渲染说明.md
-47b301698bb24cf942d8a82f1b8cf7b007c6c7651aa4b86c694ac51494cabf67  ./README.md
+0f9a49619030e0c692910e4e902a7ee456babce76418a16bfd166506af61e9aa  ./README.md
 2bd5636526e0fa85aa8b66bd110cda438493b628a7d4635be28c8f14ee17bb79  ./公共资源/V4_材质贴图映射.csv
 a8f9edebc5c455fa21598cbb8212c345cd0ac20f1219b0b0e36bee4eb058b9ca  ./公共资源/V4_素材使用清单.csv
 7ccf8b70d44ef3b5203af3ab3daa284095b3e0de866344903e969d3b9b91585b  ./公共资源/scripts/animation.py
@@ -9,7 +9,7 @@ a8f9edebc5c455fa21598cbb8212c345cd0ac20f1219b0b0e36bee4eb058b9ca  ./公共资源
 ccb729dc88df9d8ff9251c411cea5739fe4982ea60eb0bd19d98f0e1044d8b1d  ./公共资源/scripts/audio_v4.sh
 be2d4e1f5b2d5e41414b24dd53e962e278975aa6969ec90b1dc8f89e3cc8e0ef  ./公共资源/scripts/build_campus.py
 9524170c856032fa374d0201cc3437c3f89b2588be62311aae03832aa8eace05  ./公共资源/scripts/camera_v4.py
-9400dcdde9e9e80d683beb2bc0938fc102cffb58b3f61a32e1316f51d5a0def6  ./公共资源/scripts/captions_v4.py
+2256618657484e1dd57b1d9504a6ee41c38240da4e71c7baa5ec307fc0c60db3  ./公共资源/scripts/captions_v4.py
 3e3428c3a3f75b546ea5040baa47a99eb9572629f4a030083476b85d70c65add  ./公共资源/scripts/city_v3.py
 9294e2b017dcd17e0816dccf258412629433f834b934ca133e9caf5ca3715a05  ./公共资源/scripts/compare_v4.py
 831ea7da1476675438cfe75efc0985957ba25dc0f751a5af6ae2d4acb751cc8f  ./公共资源/scripts/details_textures_v4.py
@@ -37,6 +37,7 @@ d757f738909e2558b7c55f0f39811250176b90a195a90cefeb6eaa77c55dafaf  ./公共资源
 f3afdade8682f23a61605eaf5849b492e1675129c35d0ca3a517b4b466994253  ./公共资源/scripts/round4_v4.py
 8cecb6f62396a295ae1dc880b45c58ca5137f902bfbe5d00eda5db63157b7349  ./公共资源/scripts/round7_v4.py
 ab7482f26dbbed09016be32eebbcff42d7c499b3ffe24cbb63ed4086323728c6  ./公共资源/scripts/round8_v4.py
+b8366308633e0efb7610dbb8b0fedfa9b1ea67fbda957f0c85e3cf1ae2b19770  ./公共资源/scripts/round9_v4.py
 b10c894d899aca5cd4dedbf715b96a3da93480d3fcae5e0582b878e0bb13611e  ./公共资源/scripts/sky_v3.py
 3de62fdd3bc57c511dcb2404450ebe5fbb436b493f0b6c2973b2f6c8d06d4b72  ./公共资源/scripts/snow.py
 a8c1abe49d8b05c176ba3243794cd46c4fea19e0fcc54363204d6cb5033e97df  ./公共资源/scripts/snow_v3.py
@@ -44,7 +45,7 @@ ea3e63581dd2ea2129c85446e5b26f3305b140c5ed9e82054b4bb2a70ba32c27  ./公共资源
 32174019687d4f7ed73ee05cfc9cc98cb397ba0b9b38bf3a9d24b698ae13bc23  ./公共资源/scripts/surfaces_v4.py
 654ff6b3219ddd96fedf0fe05b51994d32ec0cabf3be13ab4fe266a309c0d9a5  ./公共资源/scripts/tools_v4.py
 19c572ba7129d0a555d04cdaabfb85b09e1f186d9a1d5cd96bfada8f17d8efdf  ./公共资源/scripts/trees_v3.py
-3af312a0a7f7e92497156793e2be4d72258a2b9cb07bc3d5473f63face9eba20  ./公共资源/scripts/upgrade_v4.py
+017205037182ddaa5693e4a17706616f620c2dd3ef85be898120ccc9207bf5ee  ./公共资源/scripts/upgrade_v4.py
 7061e6cdaf9619812cf38048fa8d2b05be616ff2bb6357cf02c221325c6ed17b  ./公共资源/scripts/walkers_v4.py
 2f2e03629c168815db47ac97cc6d416760d3bc43daa2b117a1a7138722ebef82  ./公共资源/scripts/weather_v4.py
 351a3d0f11f80690830a16b65badba3f61632bc68c9b3f341d9915a690fffe4d  ./公共资源/scripts/world_v4.py
@@ -159,7 +160,7 @@ eda26b76c789b95a486f20fab6e94b23ef5099979ea5247b601110025c1b095e  ./公共资源
 173c61d947e9d7d72ad70c55f5e840c5b63061177611a58e0e296cd57db4c4b0  ./公共资源/textures/南门校名_墨迹.png
 81cae2f2e09ad2d1465119715b8c447f1aed5b669cf0afb6193e87fe19ef90f7  ./公共资源/天气/V4_天气关键帧_实际使用.csv
 6f27c1aa85fec0d8738359371a93284aaf41abd59adeed5fc2fff55c2ea478e0  ./公共资源/天气/V4_天气参数与随机种子.json
-e90aafbdfb7654efce53a6963925da18f8fb35e28443a7f35fd2c1ee7574179f  ./公共资源/字幕/V4_字幕.json
+5115692843a130cfddab8010b3517fa5010f3197ff54a31a9b8cf2c07e38d079  ./公共资源/字幕/V4_字幕.json
 a9c5105269ee2ce15fc446c3a090108a4c3d831a748a62a5e44219dc8e7646cd  ./公共资源/字幕/credit.png
 b73216e549041d79910a6b3592baa5c3bf9ed2320e578790e5d2f27e2f0c25ba  ./公共资源/字幕/name_C02.png
 bd3748ea06b3b78bd56115380f507d7e3b33a9f180c3e06a24cb494486459cee  ./公共资源/字幕/name_C03.png
@@ -181,8 +182,8 @@ b95752d39f7ea2e673e858c5025a655c82ecb4fedd7e691599a9cd8633199598  ./公共资源
 bae77e946b832d7efe95b302e90660f8a8df56c23bff5a690c528bab16d404e7  ./公共资源/字幕/title.png
 b2513e38a4e4846d0baff143b5237f14ae144d625999b13af21b7b3585b06cd8  ./公共资源/实景对照/实景对照配对_晴天.json
 e395639bd179b6fc7f19b6de562e09477002cbbb358538417fb64628e3bc2d91  ./公共资源/实景对照/实景对照配对_雪天.json
-f4f0f3dd6ab5dd3ba604db9689e98c74cea97f2a4b24ccb9aee3063eedca17c8  ./公共资源/相机轨迹/V4_实际相机轨迹_分镜汇总.json
-45a50a5ecedc16ce1b1c0dddfce60bfedefc95883915a0f0e2812fb45fc77483  ./公共资源/相机轨迹/V4_实际相机轨迹_逐帧.csv
+bc5376edf01ff7caa3a68204221bbf69a2eab87d052b95387337e2b540fbca75  ./公共资源/相机轨迹/V4_实际相机轨迹_分镜汇总.json
+b5f91cf3787900a33b3b6db27867db2234de7662510bc6a4b3c45a617d1d6f25  ./公共资源/相机轨迹/V4_实际相机轨迹_逐帧.csv
 98689e699fc5b013754bd6bd9bf6f034745569eee27243b155e4da1c673bcea6  ./公共资源/相机轨迹/V4_静帧视角.json
 3dc0e50b06cfdc7259c3cf39da18e43e14314c5d437ed96fc318086c7521e7d7  ./分镜预览/V3对V4/V3对V4_晴天_01_北门.jpg
 1ec7c94db3d25ef9147e6da0da9cbb6d47d22f666d88f342ee76f46ed934c6ec  ./分镜预览/V3对V4/V3对V4_晴天_02_南门.jpg
@@ -350,7 +351,7 @@ cbb15c63a65fce4bc04725f57e1498c93f4424bd962189552f3585356457fa0d  ./日志/渲�
 69f1750cf4ba2b11abec81a61f342fd533f0f5c09c2eff7e3dcc3d7c6ba56ec6  ./日志/相机检查/相机检查说明.md
 ede6bb80a7fdb88fb8cda7b8b75eb6fdd587267f8fec808505aab4b947bf48e4  ./日志/闪烁检查/S11-S12衔接_第1321-1380帧.json
 35e1a6084ecae4217b226abff8801f7513287bd8d6262776c94eae0e67e1bcad  ./日志/闪烁检查/晴转雪20秒_第1501-2100帧.json
-65d6083cc59a65dcdd6a99a36de80549808b867783e73fe6dff029c0c146a706  ./晴天/西湖校区3D模型_V4_晴天.blend
+30d988de9e7d524637fd7762df348cec77ffa5861cd1ee72e4b3a0e8103167ba  ./晴天/西湖校区3D模型_V4_晴天.blend
 1995371d7cbe1723334e216a9254c5fa4e23211c959d456e130ea446e036a5c0  ./晴天/预览图/关键建筑近景/近景01_北门门柱与顶棚.jpg
 fcad467421d5e4a7cc8bfcd90445a045499d3f88bb5afb7db0e95f267e44986d  ./晴天/预览图/关键建筑近景/近景02_景行楼中部.jpg
 013de1ca002a40c0efc995660a7d7f2172d444509fe6208bd0d1eca69b700edb  ./晴天/预览图/关键建筑近景/近景03_正行楼.jpg
@@ -380,12 +381,12 @@ c4aeafdd56ffc1b3f514d25a0f63c21a0e43592b1b2b10167325966ce4fd49da  ./晴天/预�
 88cba9870c8a591404d1a6a9a61c7b5e603e7de06438538cd45c4839bfd3eb7e  ./晴天/预览图/同机位/07_校园全景.jpg
 84c0158f76a8f9d09caae9f2c386a2d6e5df3390d107bc5508d45abfd73d36a6  ./测试视频/V4_S11-S12衔接测试_1080p_第1321-1380帧.mp4
 44eee27a80fa17181f93acf91c9dbda766fff73c5ec2fc61ccaa30bc2fd3e134  ./测试视频/V4_全片低清分镜动画_480p_120秒.mp4
-fc8b09c3351580ed014e32657e4f8ebeb8f3303a72071ca23e092cae8d92ce20  ./测试视频/V4_字幕.srt
+ed7e03c07b818f118bd85a9738a6fb1c9632ddad2e555973d6333cf68517a3db  ./测试视频/V4_字幕.srt
 93209a93f9c722df9bb1c89d54a669f5292cd9381fb6ec37179d433d86d841d7  ./测试视频/V4_晴转雪20秒测试_1080p_第1501-2100帧.mp4
 3b90cac700413d05d14d1d655ab2610ebe0aa427ed3080c0e55225034b9bf5f0  ./测试视频/V4_片头片尾字幕.srt
 6bb68a43be6c39b44c55e57349cf8573b467140e4afb9983b2227b02ba73a9e6  ./测试视频/V4_试听音轨_A01配乐_A02风声.wav
-050e965b32f6145e43316d29d3f37165c3c6d938dac4ac0ddc3cdf1a9ffd5af4  ./连续晴转雪/西湖校区3D模型_V4_连续晴转雪_120秒.blend
-74dd418c24129e12ae3d34ab84d005fb4bc41ceb073aeb4b79c6d33f328835a5  ./雪天/西湖校区3D模型_V4_雪天.blend
+2b45b2655dcf9af30f7a7c2665b405d20dd913d8297fdf870dc05f9dd12df080  ./连续晴转雪/西湖校区3D模型_V4_连续晴转雪_120秒.blend
+292304c44e4199ada0e729ae17d131b83b456a5928387ab41e77650af1051364  ./雪天/西湖校区3D模型_V4_雪天.blend
 84086020da8cbe6f9f41758290e2bdd926d0322fc6dcbe23e53894e78083692c  ./雪天/预览图/关键建筑近景/近景01_北门门柱与顶棚.jpg
 0f2548785000324da98de0a66f8067ad1397d50a995ec5bdd016ffb3832ae5d2  ./雪天/预览图/关键建筑近景/近景02_景行楼中部.jpg
 5619188dcade24730401b8ed902fdb835797b6895215eec7ee89a5b85ad73646  ./雪天/预览图/关键建筑近景/近景03_正行楼.jpg

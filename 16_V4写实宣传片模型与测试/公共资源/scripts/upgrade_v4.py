@@ -14,7 +14,7 @@ import bpy
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
-STEPS = ["walkers", "people_cars", "surfaces", "geometry", "details", "polish", "sunshots", "round3", "round4", "newsites", "plazas", "round7", "round8"]   # walkers 必须在 people_cars 之前（后者会冻结剩下的平移行人）
+STEPS = ["walkers", "people_cars", "surfaces", "geometry", "details", "polish", "sunshots", "round3", "round4", "newsites", "plazas", "round7", "round8", "round9"]   # walkers 必须在 people_cars 之前（后者会冻结剩下的平移行人）
 
 
 def _prepare_pbr():
